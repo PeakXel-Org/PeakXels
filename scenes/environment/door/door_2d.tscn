@@ -1,0 +1,284 @@
+[gd_scene format=3 uid="uid://rmtn52napfri"]
+
+[ext_resource type="Texture2D" uid="uid://dta8v402rbdun" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0001.png" id="2_vakdy"]
+[ext_resource type="Texture2D" uid="uid://bt5jwit63iido" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0002.png" id="3_85xn5"]
+[ext_resource type="Texture2D" uid="uid://cm0feowl25cx" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0003.png" id="4_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://jfefl8glrsmi" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0004.png" id="5_a6tdd"]
+[ext_resource type="Texture2D" uid="uid://da5icae4dnbsy" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0005.png" id="6_038wg"]
+[ext_resource type="Texture2D" uid="uid://b5lc15h7cxip8" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0006.png" id="7_u0ps6"]
+[ext_resource type="Texture2D" uid="uid://23wvwn834bdy" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0007.png" id="8_6oga1"]
+[ext_resource type="Texture2D" uid="uid://cjyqoelgaif4a" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0008.png" id="9_1dyks"]
+[ext_resource type="Texture2D" uid="uid://23plhu7i2r4i" path="res://assets/sprites/environment/door/closing/DoorClosingSN_0009.png" id="10_7ej6b"]
+[ext_resource type="Texture2D" uid="uid://ckw6ocb4vc2t0" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0001.png" id="11_85xn5"]
+[ext_resource type="Texture2D" uid="uid://cw10unydq5vy7" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0002.png" id="12_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://m4obs7frq2x7" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0003.png" id="13_a6tdd"]
+[ext_resource type="Texture2D" uid="uid://c0lekyrkildfv" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0004.png" id="14_038wg"]
+[ext_resource type="Texture2D" uid="uid://ff7b8f4bxca7" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0005.png" id="15_u0ps6"]
+[ext_resource type="Texture2D" uid="uid://cy6ihnj73jsx" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0006.png" id="16_6oga1"]
+[ext_resource type="Texture2D" uid="uid://basqdcfghwfh3" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0007.png" id="17_1dyks"]
+[ext_resource type="Texture2D" uid="uid://drkog31o6bprf" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0008.png" id="18_7ej6b"]
+[ext_resource type="Texture2D" uid="uid://bv0k2letvavny" path="res://assets/sprites/environment/door/idle/DoorIdleSN_0009.png" id="19_vx6km"]
+[ext_resource type="Texture2D" uid="uid://1sxgodffx27g" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0001.png" id="20_85xn5"]
+[ext_resource type="Texture2D" uid="uid://cjxrwe3k2wr3l" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0002.png" id="21_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://csk67eyewc2o" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0003.png" id="22_a6tdd"]
+[ext_resource type="Texture2D" uid="uid://bl1mqyac865f" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0004.png" id="23_038wg"]
+[ext_resource type="Texture2D" uid="uid://d2d8a1toeykgg" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0005.png" id="24_u0ps6"]
+[ext_resource type="Texture2D" uid="uid://q05ruh46lt6c" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0006.png" id="25_6oga1"]
+[ext_resource type="Texture2D" uid="uid://ce412wfp4d2d0" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0007.png" id="26_1dyks"]
+[ext_resource type="Texture2D" uid="uid://dvf48ui47nmi0" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0008.png" id="27_7ej6b"]
+[ext_resource type="Texture2D" uid="uid://blg1uvba5nywg" path="res://assets/sprites/environment/door/opening/DoorOpeningSN_0009.png" id="28_vx6km"]
+[ext_resource type="Texture2D" uid="uid://dsnhh2diwouj3" path="res://assets/sprites/environment/door/arrowindicator/ArrowIndicator.png" id="29_hi5nl"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wt34f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vx6km"]
+atlas = ExtResource("2_vakdy")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o3m11"]
+atlas = ExtResource("3_85xn5")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewwmy"]
+atlas = ExtResource("4_hi5nl")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0j5t"]
+atlas = ExtResource("5_a6tdd")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwlg6"]
+atlas = ExtResource("6_038wg")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ne8w"]
+atlas = ExtResource("7_u0ps6")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktrbl"]
+atlas = ExtResource("8_6oga1")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gj18o"]
+atlas = ExtResource("9_1dyks")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_04fr0"]
+atlas = ExtResource("10_7ej6b")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3grh2"]
+atlas = ExtResource("11_85xn5")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_buqyl"]
+atlas = ExtResource("12_hi5nl")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emoc5"]
+atlas = ExtResource("13_a6tdd")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utsni"]
+atlas = ExtResource("14_038wg")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpndu"]
+atlas = ExtResource("15_u0ps6")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w02y2"]
+atlas = ExtResource("16_6oga1")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ntjcl"]
+atlas = ExtResource("17_1dyks")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2dm0"]
+atlas = ExtResource("18_7ej6b")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hiwy0"]
+atlas = ExtResource("19_vx6km")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbneb"]
+atlas = ExtResource("20_85xn5")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v3lws"]
+atlas = ExtResource("21_hi5nl")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4err"]
+atlas = ExtResource("22_a6tdd")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2pgw"]
+atlas = ExtResource("23_038wg")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kydbs"]
+atlas = ExtResource("24_u0ps6")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1lde2"]
+atlas = ExtResource("25_6oga1")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pbf4"]
+atlas = ExtResource("26_1dyks")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qfl7"]
+atlas = ExtResource("27_7ej6b")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uqjer"]
+atlas = ExtResource("28_vx6km")
+region = Rect2(0, 0, 240, 178)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vx6km")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o3m11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewwmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0j5t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwlg6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ne8w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktrbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gj18o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_04fr0")
+}],
+"loop": 0,
+"name": &"DoorClosingNS",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3grh2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_buqyl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emoc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utsni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpndu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w02y2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ntjcl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2dm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hiwy0")
+}],
+"loop": 1,
+"name": &"DoorIdleNS",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qbneb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v3lws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4err")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2pgw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kydbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1lde2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pbf4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qfl7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uqjer")
+}],
+"loop": 0,
+"name": &"DoorOpeningNS",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vakdy"]
+size = Vector2(50, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
+size = Vector2(43, 5)
+
+[node name="Door2D" type="StaticBody2D" unique_id=1293188110]
+physics_material_override = SubResource("PhysicsMaterial_wt34f")
+
+[node name="DoorAnimations2D" type="AnimatedSprite2D" parent="." unique_id=2129610508]
+position = Vector2(-6, -60)
+scale = Vector2(0.33, 0.33)
+sprite_frames = SubResource("SpriteFrames_u0ya7")
+animation = &"DoorClosingNS"
+autoplay = "DoorIdleNS"
+
+[node name="EntryColliosion2D" type="CollisionShape2D" parent="." unique_id=1630592598]
+visible = false
+position = Vector2(-8, -58.5)
+shape = SubResource("RectangleShape2D_vakdy")
+
+[node name="RightWallCollision2D" type="CollisionPolygon2D" parent="." unique_id=77511039]
+visible = false
+position = Vector2(-9, -20)
+polygon = PackedVector2Array(18, -42, 18, -14, 24, -14, 27, -11, 34, -11, 38, -15, 38, -19, 36, -21, 36, -23, 37, -23, 40, -25, 40, -34, 41, -35, 42, -37, 42, -49, 40, -50, 39, -56, 39, -62, 37, -67, 35, -69, 30, -69, 30, -69, 26, -66, 26, -65, 26, -64, 18, -64)
+
+[node name="LeftWallCollision2D" type="CollisionPolygon2D" parent="." unique_id=1172860304]
+visible = false
+position = Vector2(58.61875, -18)
+scale = Vector2(0.9427082, 1)
+polygon = PackedVector2Array(-87.63979, -50, -87.63979, -40, -87.63979, -16, -95.06521, -16, -97.18675, -13, -104.61217, -13, -107.794495, -16, -107.794495, -20, -105.67294, -26, -108.85526, -56, -110.97681, -58, -108.85526, -68, -105.67294, -71, -100.36908, -71, -96.12598, -68, -96.12598, -66, -87.63979, -66)
+
+[node name="ArrowDisableTrigger2D" type="Area2D" parent="." unique_id=1015384272]
+
+[node name="DisableCollision2D" type="CollisionShape2D" parent="ArrowDisableTrigger2D" unique_id=207713789]
+position = Vector2(-7, -40)
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="ArrowIndicator" type="Sprite2D" parent="." unique_id=876024633]
+position = Vector2(-7, -20)
+scale = Vector2(0.11, 0.11)
+texture = ExtResource("29_hi5nl")
+
+[connection signal="body_entered" from="ArrowDisableTrigger2D" to="." method="_on_disable_arrow"]
