@@ -5,17 +5,16 @@ This document defines the conventions, rules, and procedures that all team membe
 ## 1. General Collaboration Rules
 
 - All team members must work using their assigned feature branches.
-- Do not make direct changes or push commits to the `main` branch.
+- Do not push commits directly to the `main` or `development` branches.
 - The `development` branch serves as the shared integration branch for combining and testing features.
 - The `main` branch serves as the stable branch containing tested and approved versions of the project.
+- All changes intended for `development` or `main` must be submitted through a Pull Request (PR).
 - Always synchronize your local `main` and `development` branches with their respective remote branches.
 - Use the latest `development` branch as the starting point for all new feature branches.
 - Follow the established branch naming and commit message conventions.
 - Keep commits focused on specific changes.
-- Test your changes before pushing them to the repository.
+- Test your changes before creating a PR.
 - Communicate with the team when encountering conflicts, issues, or significant changes.
-- Feature branches may be merged directly into `development` after testing and team coordination.
-- All changes intended for `main` must go through a Pull Request.
 
 ## 2. Branch Naming Convention
 
@@ -138,46 +137,56 @@ git push
 
 ### Pushing Rules
 
-- Never push directly to `main`.
 - Push only to your assigned feature branch during feature development.
+- Never push directly to `main` or `development`; both branches are protected.
 - Do not push unfinished or untested changes to shared branches.
 - Make sure your commits follow the established convention.
 - Review your changes before pushing.
 - Ensure that unnecessary files, temporary files, and generated files are not included.
 - Push regularly to keep your remote feature branch updated.
-- Coordinate with the team before integrating your feature branch into `development`.
+- Use a Pull Request to integrate your feature branch into `development`.
 
 ## 6. Pull Request Guidelines
 
-Pull Requests are required for all changes intended for the stable `main` branch.
+Pull Requests are required for **all changes targeting both `development` and `main`**.
 
-### Development Branch Integration
+### Feature Branch to Development
 
-- Feature branches may be merged directly into `development` after implementation and testing.
-- Developers must coordinate with the team before merging changes.
-- Review the changes before integration to ensure they do not introduce conflicts or break existing functionality.
-- Test the integrated changes after merging.
-- Communicate significant changes to other team members.
+- Submit a PR from your feature branch into `development`.
+- The base branch must be `development`.
+- The source branch must be your assigned feature branch.
+- Include a clear title, summary of changes, and related Linear issue.
+- Include testing and verification details.
+- Attach screenshots or recordings when applicable.
+- Refer to `.github/PULL_REQUEST_TEMPLATE.md` for the required PR format.
 
-### Main Branch Pull Requests
+### Development to Main
 
-All changes from `development` intended for the stable `main` branch must be submitted through a Pull Request.
+- Submit a separate PR from `development` into `main` when changes are ready for the stable branch.
+- The base branch must be `main`.
+- The source branch must be `development`.
+- Include a summary of the changes and relevant Linear issues.
+- Include testing and verification details.
+- Refer to `.github/PULL_REQUEST_TEMPLATE.md` for the required PR format.
 
 ### Pull Request Requirements
 
-- The base branch must be `main`.
-- The source branch must be `development`.
-- Use a clear and meaningful PR title following Conventional Commits.
-- Include a summary of the changes and related Linear issues.
-- Provide a brief description of the important modifications made.
+Every PR targeting `development` or `main` must meet these requirements:
+
+- Use a clear and meaningful PR title following the team's commit convention where appropriate.
+- Explain what changed and why.
+- Identify the related Linear issue.
+- Provide a brief description of important modifications.
 - Include testing and verification details.
 - Attach screenshots or recordings when applicable.
-- Complete the Pull Request checklist.
-- Refer to `.github/PULL_REQUEST_TEMPLATE.md` for the required Pull Request format.
+- Complete the PR checklist.
+- Ensure the required automated CI check, `Validate Godot Project`, passes.
+- Obtain at least two approvals from other team members.
+- Address requested changes and resolve all review conversations before merging.
 
 ## 7. Code Review Guidelines
 
-Every Pull Request to `main` must be reviewed by at least two other team members before merging.
+Every PR targeting `development` or `main` must be reviewed by at least two other team members before merging.
 
 ### Reviewer Responsibilities
 
@@ -196,43 +205,64 @@ Reviewers must check the following:
 - Explain identified problems and suggest improvements when necessary.
 - Ask questions when the implementation is unclear.
 - Do not approve changes that contain unresolved critical issues.
-- Developers must address requested changes before merging into `main`.
+- Developers must address requested changes before merging.
+- Required approvals and review conversations must remain valid at the time of merging.
 
-## 8. Merging Rules
+## 8. CI and Branch Protection
+
+The `main` and `development` branches are protected by repository rulesets.
+
+- Direct pushes to `main` and `development` are not allowed.
+- Changes must be submitted through a PR.
+- The `Validate Godot Project` GitHub Actions check must pass before a PR can be merged.
+- PRs must have at least two approvals from other team members.
+- Stale approvals are dismissed when new reviewable changes are pushed.
+- The most recent reviewable push must receive approval.
+- All review conversations must be resolved.
+- The branch must be up to date with its base branch before merging.
+- Force pushes and deletion of the protected branches are not allowed.
+
+The GitHub Actions workflow runs the Godot project validation for pull requests targeting `main` and `development`. It also runs on pushes according to the workflow configuration. A successful workflow run does not replace the required PR reviews and approvals.
+
+## 9. Merging Rules
 
 All team members must follow the established integration and release procedures to maintain code consistency and project stability.
 
-### Development Branch Merging
+### Feature Branch to Development
 
-Feature branches may be merged directly into `development` when:
+A feature branch may be merged into `development` only through a PR when:
 
 - The assigned feature or task has been implemented.
 - The changes have been tested by the developer.
 - The developer has reviewed the changes for unnecessary files or unrelated modifications.
 - Potential merge conflicts have been addressed.
-- The developer has coordinated with the team before integration.
+- At least two other team members have approved the PR.
+- All review conversations have been resolved.
+- The `Validate Godot Project` CI check has passed.
+- The PR branch is up to date with `development`.
 - The changes do not introduce known critical issues that affect existing functionality.
 
-### Main Branch Merging
+### Development to Main
 
-Changes from `development` can only be merged into `main` through a Pull Request when:
+Changes from `development` may be merged into `main` only through a PR when:
 
-- At least two other team members have approved the Pull Request.
+- The changes have been tested and verified in `development`.
+- At least two other team members have approved the PR.
 - All requested changes have been addressed.
 - All review conversations have been resolved.
-- All required automated checks and CI workflows have passed.
-- The changes have been properly tested and verified.
+- The `Validate Godot Project` CI check has passed.
+- The PR branch is up to date with `main`.
 - No unresolved critical issues or known bugs remain that affect the stable release.
 
 ### Merging Convention
 
-- Use **Squash and merge** as the standard merging method for Pull Requests into `main`.
-- Do not merge your own Pull Request without the required approval.
-- Do not bypass established review and merging requirements.
-- Delete feature branches after their changes have been successfully integrated into `development`, when they are no longer needed.
+- Use **Squash and merge** as the preferred merging method for PRs into both `development` and `main`.
+- Do not merge your own PR without the required approvals.
+- Do not bypass established review, CI, or merging requirements.
+- Delete feature branches after their changes have been successfully merged and the branches are no longer needed.
 - Do not delete the permanent `main` and `development` branches.
 
-## 9. Merge Conflict Resolution
+## 10. Merge Conflict Resolution
 
 All team members must resolve merge conflicts carefully to maintain code consistency and prevent unintended changes.
 
@@ -255,7 +285,7 @@ All team members must resolve merge conflicts carefully to maintain code consist
 - Merge commit messages are exempt from the Conventional Commits format.
 - Conventional Commits must still be followed for regular feature, fix, refactor, and other development commits.
 
-## 10. General Development Expectations
+## 11. General Development Expectations
 
 All team members are expected to:
 
@@ -263,7 +293,7 @@ All team members are expected to:
 - Write readable, organized, and maintainable code.
 - Avoid unnecessary duplication.
 - Keep changes within the scope of the assigned task.
-- Test implemented features before integrating them into `development`.
+- Test implemented features before submitting a PR to `development`.
 - Respect existing implementations and other team members' contributions.
 - Communicate technical decisions that may affect other parts of the project.
 
