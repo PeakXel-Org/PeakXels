@@ -4,18 +4,22 @@ This document defines the conventions, rules, and procedures that all team membe
 
 ## 1. General Collaboration Rules
 
-- All team members must work using their assigned branches.
+- All team members must work using their assigned feature branches.
 - Do not make direct changes or push commits to the `main` branch.
-- Always synchronize your local repository with the latest changes from `main` before starting new work or making changes.
+- The `development` branch serves as the shared integration branch for combining and testing features.
+- The `main` branch serves as the stable branch containing tested and approved versions of the project.
+- Always synchronize your local `main` and `development` branches with their respective remote branches.
+- Use the latest `development` branch as the starting point for all new feature branches.
 - Follow the established branch naming and commit message conventions.
 - Keep commits focused on specific changes.
 - Test your changes before pushing them to the repository.
 - Communicate with the team when encountering conflicts, issues, or significant changes.
+- Feature branches may be merged directly into `development` after testing and team coordination.
 - All changes intended for `main` must go through a Pull Request.
 
 ## 2. Branch Naming Convention
 
-All branches must follow this format:
+All feature branches must follow this format:
 
 `type/linear-issue-id/short-description`
 
@@ -38,6 +42,7 @@ All branches must follow this format:
 - Keep descriptions short, simple, and readable.
 - Create a separate branch for each assigned task or user story.
 - Do not use spaces or special characters in branch names.
+- The permanent `main` and `development` branches are exceptions to the feature branch naming convention.
 
 ## 3. Commit Message Convention
 
@@ -67,35 +72,50 @@ All commit messages must follow the Conventional Commits format:
 
 ## 4. Pulling and Synchronization Rules
 
-Before starting a new task, always synchronize your local repository with the latest version of `main`.
+All team members must keep their local `main` and `development` branches synchronized with their respective remote branches.
 
-### Update the Main Branch
+### Synchronize the Main Branch
 
 ```bash
 git switch main
 git pull origin main
+```
+
+### Synchronize the Development Branch
+
+```bash
+git switch development
+git pull origin development
+```
+
+### Create a New Feature Branch
+
+Always create feature branches from the latest `development` branch.
+
+```bash
+git switch development
+git pull origin development
+git switch -c feat/pea-130-main-challenge-progression
 ```
 
 ### Update an Existing Feature Branch
 
-If `main` receives new changes while you are working:
+If `development` receives new changes while you are working:
 
 ```bash
-git switch main
-git pull origin main
-git switch feat/pea-107-machine-interaction
-git merge main
-```
-If you want to directly get the changes from `main` and automatically merge with your current branch, below is the alternative way:
-
-```bash
-git pull origin main
+git switch development
+git pull origin development
+git switch feat/pea-130-main-challenge-progression
+git merge development
 ```
 
 ### Synchronization Rules
 
-- Always pull the latest changes from `main` before starting a new task.
-- Keep your feature branch updated when necessary.
+- Keep your local `main` synchronized with `origin/main`.
+- Keep your local `development` synchronized with `origin/development`.
+- Always use the latest `development` branch as the starting point for new feature branches.
+- Keep existing feature branches updated with `development` when necessary.
+- Do not merge `main` into feature branches unless specifically required.
 - Resolve merge conflicts carefully.
 - Test your changes after resolving conflicts.
 - Never overwrite another developer's work.
@@ -119,33 +139,45 @@ git push
 ### Pushing Rules
 
 - Never push directly to `main`.
-- Push only to your assigned branch.
+- Push only to your assigned feature branch during feature development.
+- Do not push unfinished or untested changes to shared branches.
 - Make sure your commits follow the established convention.
 - Review your changes before pushing.
 - Ensure that unnecessary files, temporary files, and generated files are not included.
-- Push regularly to keep your remote branch updated.
+- Push regularly to keep your remote feature branch updated.
+- Coordinate with the team before integrating your feature branch into `development`.
 
 ## 6. Pull Request Guidelines
 
-All changes intended for the `main` branch must be submitted through a Pull Request.
+Pull Requests are required for all changes intended for the stable `main` branch.
+
+### Development Branch Integration
+
+- Feature branches may be merged directly into `development` after implementation and testing.
+- Developers must coordinate with the team before merging changes.
+- Review the changes before integration to ensure they do not introduce conflicts or break existing functionality.
+- Test the integrated changes after merging.
+- Communicate significant changes to other team members.
+
+### Main Branch Pull Requests
+
+All changes from `development` intended for the stable `main` branch must be submitted through a Pull Request.
 
 ### Pull Request Requirements
 
 - The base branch must be `main`.
-- The source branch must follow the established branch naming convention.
+- The source branch must be `development`.
 - Use a clear and meaningful PR title following Conventional Commits.
-- Include the related Linear issue.
-- Provide a brief description of the changes.
-- List the important modifications made.
-- Include testing details.
+- Include a summary of the changes and related Linear issues.
+- Provide a brief description of the important modifications made.
+- Include testing and verification details.
 - Attach screenshots or recordings when applicable.
 - Complete the Pull Request checklist.
-
-Refer to `.github/PULL_REQUEST_TEMPLATE.md` for the required Pull Request format.
+- Refer to `.github/PULL_REQUEST_TEMPLATE.md` for the required Pull Request format.
 
 ## 7. Code Review Guidelines
 
-Every Pull Request must be reviewed by at least two other team member before merging.
+Every Pull Request to `main` must be reviewed by at least two other team members before merging.
 
 ### Reviewer Responsibilities
 
@@ -164,33 +196,47 @@ Reviewers must check the following:
 - Explain identified problems and suggest improvements when necessary.
 - Ask questions when the implementation is unclear.
 - Do not approve changes that contain unresolved critical issues.
-- Developers must address requested changes before approval.
+- Developers must address requested changes before merging into `main`.
 
 ## 8. Merging Rules
 
-A Pull Request can only be merged into `main` when all requirements are satisfied.
+All team members must follow the established integration and release procedures to maintain code consistency and project stability.
 
-### Merge Requirements
+### Development Branch Merging
 
-- At least two team member has approved the Pull Request.
+Feature branches may be merged directly into `development` when:
+
+- The assigned feature or task has been implemented.
+- The changes have been tested by the developer.
+- The developer has reviewed the changes for unnecessary files or unrelated modifications.
+- Potential merge conflicts have been addressed.
+- The developer has coordinated with the team before integration.
+- The changes do not introduce known critical issues that affect existing functionality.
+
+### Main Branch Merging
+
+Changes from `development` can only be merged into `main` through a Pull Request when:
+
+- At least two other team members have approved the Pull Request.
 - All requested changes have been addressed.
 - All review conversations have been resolved.
 - All required automated checks and CI workflows have passed.
-- The implemented changes have been properly tested and verified.
-- No unresolved critical issues or known bugs remain that affect the intended functionality.
+- The changes have been properly tested and verified.
+- No unresolved critical issues or known bugs remain that affect the stable release.
 
 ### Merging Convention
 
-- Use **Squash and merge** as the standard merging method.
+- Use **Squash and merge** as the standard merging method for Pull Requests into `main`.
 - Do not merge your own Pull Request without the required approval.
 - Do not bypass established review and merging requirements.
-- Delete the feature branch after successfully merging, when it is no longer needed.
+- Delete feature branches after their changes have been successfully integrated into `development`, when they are no longer needed.
+- Do not delete the permanent `main` and `development` branches.
 
 ## 9. Merge Conflict Resolution
 
 All team members must resolve merge conflicts carefully to maintain code consistency and prevent unintended changes.
 
-### Conflict Resolution Rules
+### Merge Conflict Resolution Rules
 
 - Review all conflicted files before making changes.
 - Understand the differences between the conflicting versions.
@@ -217,7 +263,7 @@ All team members are expected to:
 - Write readable, organized, and maintainable code.
 - Avoid unnecessary duplication.
 - Keep changes within the scope of the assigned task.
-- Test implemented features before requesting a review.
+- Test implemented features before integrating them into `development`.
 - Respect existing implementations and other team members' contributions.
 - Communicate technical decisions that may affect other parts of the project.
 
