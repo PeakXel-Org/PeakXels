@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c07d46jkiy4gr"]
 
-[ext_resource type="Script" uid="uid://ca7y7vajt6ni6" path="res://scripts/touch_controls.gd" id="1_3cjnu"]
+[ext_resource type="Script" uid="uid://ca7y7vajt6ni6" path="res://scripts/player/touch_controls.gd" id="1_3cjnu"]
 [ext_resource type="Texture2D" uid="uid://dbu5nt4rvvt47" path="res://assets/player/controls/buttons/DPad/DpadUp.png" id="2_w742f"]
 [ext_resource type="Texture2D" uid="uid://b0jbpudi6muwy" path="res://assets/player/controls/buttons/DPad/DpadDown.png" id="3_33kyn"]
 [ext_resource type="Texture2D" uid="uid://0uq2kxul2nd5" path="res://assets/player/controls/buttons/DPad/DpadLeft.png" id="4_efujf"]
