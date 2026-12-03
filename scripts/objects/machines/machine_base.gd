@@ -10,6 +10,8 @@ extends StaticBody2D
 #   AVAILABLE   -> all sub-challenges done. Interact opens the main challenge.
 #   CHALLENGE_ACTIVE -> the main challenge is open. Interact re-opens it if the player closed it.
 #   RESTORED    -> the main challenge scene called restore_machine().
+#
+# Animation: the AnimatedSprite2D plays "broken" until the machine is RESTORED, then "activated".
  
 enum MachineState {
 	LOCKED,
@@ -41,6 +43,9 @@ signal main_challenge_completed(machine: MachineBase)
 @export var restored_dialogue: Array[String] = []
 # IDs of this room's sub-challenges that must be cleared to unlock the main challenge.
 @export var required_sub_challenges: Array[StringName] = []
+# Animation names inside the AnimatedSprite2D's SpriteFrames.
+@export var broken_animation: StringName = &"broken"
+@export var activated_animation: StringName = &"activated"
  
 var current_state: MachineState = MachineState.LOCKED
 var completed_sub_challenges: Array[StringName] = []
@@ -48,6 +53,7 @@ var has_been_inspected := false
 var is_player_in_range := false
  
 @onready var interaction_area: Area2D = $InteractionArea
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
  
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -55,6 +61,9 @@ func _ready() -> void:
 	interaction_area.player_exited.connect(_on_player_exited)
  
 	state_changed.connect(_on_state_change)
+ 
+	# Start with the broken animation (the machine starts LOCKED).
+	update_animation()
  
 # The player presses the "interact" action while inside the InteractionArea.
 func _unhandled_input(event: InputEvent) -> void:
@@ -74,6 +83,16 @@ func _on_player_exited() -> void:
 # This needs adjustment in the future regarding actual response
 func _on_state_change(new_state: MachineState) -> void:
 	print("Signal received. New machine state:", MachineState.keys()[new_state])
+	update_animation()
+ 
+# Broken while LOCKED, AVAILABLE or CHALLENGE_ACTIVE; activated once RESTORED.
+func update_animation() -> void:
+	var animation_name := activated_animation if current_state == MachineState.RESTORED else broken_animation
+	if animated_sprite.sprite_frames == null or not animated_sprite.sprite_frames.has_animation(animation_name):
+		push_warning("%s has no '%s' animation in its SpriteFrames." % [machine_id, animation_name])
+		return
+	if animated_sprite.animation != animation_name or not animated_sprite.is_playing():
+		animated_sprite.play(animation_name)
  
 # The room calls this when the player enters, so the narration points to the machine.
 func play_intro_dialogue() -> void:
