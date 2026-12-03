@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 @export var Speed = 200
 
-var idle_frame = "idle_down"
+var idle_frame = "idle_south"
 
 
 func _ready() -> void:
