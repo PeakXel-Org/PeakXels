@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://rmtn52napfri"]
 
 [ext_resource type="Texture2D" uid="uid://cg8d4gu1jwjnv" path="res://assets/sprites/environment/door/closing/DoorClosing_0001.png" id="1_85xn5"]
+[ext_resource type="Script" uid="uid://ciyi1di2xnphg" path="res://scripts/environment/door/door_2d.gd" id="1_hi5nl"]
 [ext_resource type="Texture2D" uid="uid://cli4rlcweo4m3" path="res://assets/sprites/environment/door/closing/DoorClosing_0002.png" id="2_hi5nl"]
 [ext_resource type="Texture2D" uid="uid://dmu00fxaxa3v5" path="res://assets/sprites/environment/door/closing/DoorClosing_0003.png" id="3_a6tdd"]
 [ext_resource type="Texture2D" uid="uid://3hdnytk8dyv4" path="res://assets/sprites/environment/door/closing/DoorClosing_0004.png" id="4_038wg"]
@@ -246,6 +247,7 @@ size = Vector2(64, 5)
 
 [node name="Door" type="StaticBody2D" unique_id=1293188110]
 physics_material_override = SubResource("PhysicsMaterial_wt34f")
+script = ExtResource("1_hi5nl")
 
 [node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
 position = Vector2(-6, -60)

@@ -4,6 +4,10 @@
 
 extends StaticBody2D
 
+@export var IdleAnimation := "DoorIdleNS"
+@export var OpenAnimation := "DoorOpeningNS"
+@export var CloseAnimation := "DoorClosingNS"
+
 @onready var DoorAnimation = $DoorAnimations2D
 @onready var DoorClosedCollision = $EntryColliosion2D
 @onready var ArrowIndicator = $ArrowIndicator
@@ -24,25 +28,25 @@ func doortoggle():   #this for doors that on be opened and closed anytime
 			closing()
 		
 func idle():
-	DoorAnimation.play("DoorIdleNS")
+	DoorAnimation.play(IdleAnimation)
 	
 func opening():
 	if is_door_open:
 		return
 	is_door_open = true
 	ArrowIndicator.visible = true
-	DoorAnimation.play("DoorOpeningNS")
+	DoorAnimation.play(OpenAnimation)
 	DoorClosedCollision.set_deferred("disabled", true)
 	
 func closing():
 	if !is_door_open:
 		return
 	is_door_open = false
-	DoorAnimation.play("DoorClosingNS")
+	DoorAnimation.play(CloseAnimation)
 	DoorClosedCollision.set_deferred("disabled", false)
 	await DoorAnimation.animation_finished
-	if DoorAnimation.animation == "DoorClosingNS":
-		DoorAnimation.play("DoorIdleNS")
+	if DoorAnimation.animation == CloseAnimation:
+		DoorAnimation.play(IdleAnimation)
 
 func _on_disable_arrow(body: Node2D) -> void:
 	if body.name == "Player":  #Update player name here if changed
