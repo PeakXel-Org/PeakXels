@@ -15,7 +15,7 @@ Briefly describe what this Pull Request does and why the changes are needed.
 - [ ] Tested the implemented functionality.
 - [ ] Checked for errors or unexpected behavior.
 - [ ] Verified that existing functionality still works.
-- [ ] Automated CI checks have passed (once configured).
+- [ ] Automated CI checks have passed.
 
 ## Screenshots
 Attach screenshots or videos if the changes affect the game's visuals or gameplay.
