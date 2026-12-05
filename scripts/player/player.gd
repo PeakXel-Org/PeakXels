@@ -27,12 +27,12 @@ func player_movement() -> void:
 	elif Input.is_action_pressed("left"):
 		velocity = Vector2.LEFT * Speed
 		$AnimatedSprite2D.play("walking_west")
-		idle_frame = "idle_east"
+		idle_frame = "idle_west"
 
 	elif Input.is_action_pressed("right"):
 		velocity = Vector2.RIGHT * Speed
 		$AnimatedSprite2D.play("walking_east")
-		idle_frame = "idle_west"
+		idle_frame = "idle_east"
 
 	else:
 		velocity = Vector2.ZERO
