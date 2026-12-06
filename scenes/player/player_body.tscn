@@ -246,11 +246,9 @@
 [ext_resource type="Texture2D" uid="uid://wxp4rgq5b6u0" path="res://assets/player/walking/north/walking_north_02.png" id="244_7byqw"]
 [ext_resource type="Texture2D" uid="uid://3a6ypuyol1qc" path="res://assets/player/walking/north/walking_north_03.png" id="245_sblln"]
 [ext_resource type="Texture2D" uid="uid://bpyt2k578acx" path="res://assets/player/walking/north/walking_north_04.png" id="246_xoh6h"]
-[ext_resource type="Texture2D" uid="uid://bsspjhv4oqna5" path="res://assets/player/walking/north/walking_north_05.png" id="247_8gbpa"]
 [ext_resource type="Texture2D" uid="uid://cm5af76lx7ikc" path="res://assets/player/walking/north/walking_north_06.png" id="248_nnls0"]
 [ext_resource type="Texture2D" uid="uid://dyiedurikxb6q" path="res://assets/player/walking/north/walking_north_07.png" id="249_psh7v"]
 [ext_resource type="Texture2D" uid="uid://dy2wqjoehg08i" path="res://assets/player/walking/north/walking_north_08.png" id="250_ckvrm"]
-[ext_resource type="Texture2D" uid="uid://d223qacx04h01" path="res://assets/player/walking/north/walking_north_09.png" id="251_6niyd"]
 [ext_resource type="Texture2D" uid="uid://utmbfiupox16" path="res://assets/player/walking/south/walking_south_01.png" id="252_3pwf5"]
 [ext_resource type="Texture2D" uid="uid://ewb67vfvew5s" path="res://assets/player/walking/south/walking_south_02.png" id="253_568g1"]
 [ext_resource type="Texture2D" uid="uid://drdjqk0bx6mbe" path="res://assets/player/walking/south/walking_south_03.png" id="254_hbp5d"]
@@ -258,8 +256,6 @@
 [ext_resource type="Texture2D" uid="uid://bcd3qjoemxfr0" path="res://assets/player/walking/south/walking_south_05.png" id="256_cmrcb"]
 [ext_resource type="Texture2D" uid="uid://dfgwyp5me8y5" path="res://assets/player/walking/south/walking_south_06.png" id="257_ju7ve"]
 [ext_resource type="Texture2D" uid="uid://b6054t2petql3" path="res://assets/player/walking/south/walking_south_07.png" id="258_o1pyj"]
-[ext_resource type="Texture2D" uid="uid://1mwjigbf1wkm" path="res://assets/player/walking/south/walking_south_08.png" id="259_ntkst"]
-[ext_resource type="Texture2D" uid="uid://dee3o847iircs" path="res://assets/player/walking/south/walking_south_09.png" id="260_nklhx"]
 [ext_resource type="Texture2D" uid="uid://d4icc50q02vmf" path="res://assets/player/walking/west/walking_left_01.png" id="261_t7xt6"]
 [ext_resource type="Texture2D" uid="uid://cbxqfl0q2vfty" path="res://assets/player/walking/west/walking_left_02.png" id="262_o435w"]
 [ext_resource type="Texture2D" uid="uid://dach4nddi3ul1" path="res://assets/player/walking/west/walking_left_03.png" id="263_04b8e"]
@@ -1095,9 +1091,6 @@ animations = [{
 "texture": ExtResource("246_xoh6h")
 }, {
 "duration": 1.0,
-"texture": ExtResource("247_8gbpa")
-}, {
-"duration": 1.0,
 "texture": ExtResource("248_nnls0")
 }, {
 "duration": 1.0,
@@ -1105,9 +1098,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("250_ckvrm")
-}, {
-"duration": 1.0,
-"texture": ExtResource("251_6niyd")
 }],
 "loop": 1,
 "name": &"walking_north",
@@ -1134,12 +1124,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("258_o1pyj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("259_ntkst")
-}, {
-"duration": 1.0,
-"texture": ExtResource("260_nklhx")
 }],
 "loop": 1,
 "name": &"walking_south",
@@ -1179,8 +1163,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_y77s4"]
-radius = 32.0
-height = 176.0
+radius = 16.0
+height = 66.0
 
 [node name="Player" type="CharacterBody2D" unique_id=45043232 groups=["player"]]
 collision_layer = 2
@@ -1191,11 +1175,13 @@ script = ExtResource("1_hul50")
 position = Vector2(12.874995, -24.875)
 scale = Vector2(1.7073863, 1.7982954)
 sprite_frames = SubResource("SpriteFrames_qr0ht")
-animation = &"idle_west"
+animation = &"walking_south"
+frame_progress = 0.32808247
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=983909089]
 visibility_layer = 4
-position = Vector2(16, -16)
+position = Vector2(8, 40)
+rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_y77s4")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=2145715681]
