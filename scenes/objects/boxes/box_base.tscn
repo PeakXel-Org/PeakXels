@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://b5fx1i7ob0lt4"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_htemk"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eovxu"]
+resource_local_to_scene = true
+size = Vector2(64, 64)
 
 [node name="Box" type="CharacterBody2D" unique_id=867321872]
 collision_layer = 4
 collision_mask = 5
+motion_mode = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1239611284]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1346476173]
-shape = SubResource("RectangleShape2D_htemk")
+shape = SubResource("RectangleShape2D_eovxu")
