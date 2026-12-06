@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bbt6fe5kpwmmp"]
+
+[ext_resource type="PackedScene" uid="uid://55pdu3l3e3hr" path="res://scenes/objects/machines/machine_01.tscn" id="1_63ian"]
+[ext_resource type="PackedScene" uid="uid://dys1d268y83f8" path="res://scenes/player/character_body_2d.tscn" id="2_tyfwh"]
+
+[node name="TestRoom" type="Node2D" unique_id=1213334397]
+
+[node name="Machine" parent="." unique_id=1783957595 instance=ExtResource("1_63ian")]
+position = Vector2(487, 225)
+
+[node name="Player" parent="." unique_id=28858659 instance=ExtResource("2_tyfwh")]
+position = Vector2(145, 277)
+
+[node name="CharacterBody2D" parent="Player" index="0" unique_id=45043232 groups=["player"]]
+collision_mask = 7
+
+[editable path="Player"]
