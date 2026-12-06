@@ -1,15 +1,14 @@
-[gd_scene format=3 uid="uid://8tk01dd8as8p"]
+[gd_scene format=3 uid="uid://6y12av1osqgp"]
 
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_01.tscn" id="1_vfxo6"]
+[ext_resource type="PackedScene" uid="uid://qyulff1j1udd" path="res://scenes/objects/boxes/box_01.tscn" id="1_vfxo6"]
 [ext_resource type="PackedScene" uid="uid://dys1d268y83f8" path="res://scenes/player/character_body_2d.tscn" id="2_5vls5"]
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_02.tscn" id="3_utntb"]
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_03.tscn" id="4_xq11b"]
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_04.tscn" id="5_g5nl3"]
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_05.tscn" id="6_t3v1r"]
-[ext_resource type="PackedScene" path="res://scenes/objects/boxes/box_06.tscn" id="7_iebnk"]
+[ext_resource type="PackedScene" uid="uid://rcn524mofnw5" path="res://scenes/objects/boxes/box_02.tscn" id="3_utntb"]
+[ext_resource type="PackedScene" uid="uid://cxfiym5bhab1n" path="res://scenes/objects/boxes/box_03.tscn" id="4_xq11b"]
+[ext_resource type="PackedScene" uid="uid://ypin65ec83t4" path="res://scenes/objects/boxes/box_04.tscn" id="5_g5nl3"]
+[ext_resource type="PackedScene" uid="uid://2g7f7pr25pvw" path="res://scenes/objects/boxes/box_05.tscn" id="6_t3v1r"]
+[ext_resource type="PackedScene" uid="uid://deya2j7h0fpbf" path="res://scenes/objects/boxes/box_06.tscn" id="7_iebnk"]
 
 [node name="BoxTestRoom" type="Node2D" unique_id=746394019]
-y_sort_enabled = true
 
 [node name="Box" parent="." unique_id=1521281305 instance=ExtResource("1_vfxo6")]
 position = Vector2(404, 218)
