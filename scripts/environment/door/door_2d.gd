@@ -8,17 +8,28 @@ extends StaticBody2D
 @export var OpenAnimation := "DoorOpeningNS"
 @export var CloseAnimation := "DoorClosingNS"
 
-@onready var DoorAnimation = $DoorAnimations2D
-@onready var DoorClosedCollision = $EntryColliosion2D
+@export var is_left_door := false
+@export var is_right_door := false
+
+@onready var DoorAnimation = $DoorAnimations
+@onready var DoorClosedCollision = $EntryColliosion
 @onready var ArrowIndicator = $ArrowIndicator
 
 var is_door_open = false
+var right_arrow_offset = -75
 
 func _ready():
 	ArrowIndicator.hide()
 	
-func _process(delta):
-	$ArrowIndicator.position.y = sin(Time.get_ticks_msec() * 0.005) * 5
+func _process(_delta):
+	var ArrowAnimation = sin(Time.get_ticks_msec() * 0.005) * 5
+	
+	if is_left_door:
+		ArrowIndicator.position.x = ArrowAnimation
+	elif is_right_door:
+		ArrowIndicator.position.x = right_arrow_offset + ArrowAnimation
+	else:
+		ArrowIndicator.position.y = ArrowAnimation
 
 func doortoggle():   #this for doors that on be opened and closed anytime
 	is_door_open = !is_door_open
@@ -48,6 +59,7 @@ func closing():
 	if DoorAnimation.animation == CloseAnimation:
 		DoorAnimation.play(IdleAnimation)
 
-func _on_disable_arrow(body: Node2D) -> void:
-	if body.name == "Player":  #Update player name here if changed
+func _on_disable_arrow(body):
+	print("hide arrow")
+	if body.name == "CharacterBody2D":  #Update player name here if changed
 		ArrowIndicator.hide()
