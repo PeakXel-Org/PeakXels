@@ -246,6 +246,8 @@ size = Vector2(64, 5)
 
 [node name="Door" type="StaticBody2D" unique_id=1293188110]
 scale = Vector2(2, 2)
+collision_layer = 2
+collision_mask = 2
 physics_material_override = SubResource("PhysicsMaterial_wt34f")
 
 [node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
@@ -271,6 +273,8 @@ scale = Vector2(0.9427082, 1)
 polygon = PackedVector2Array(-95.06521, -16, -96.12598, -12, -110.97681, -12, -113.09836, -14, -113.09836, -71, -109.91604, -74, -101.42985, -74, -100.36908, -73, -96.12598, -73)
 
 [node name="ArrowDisableTrigger" type="Area2D" parent="." unique_id=1015384272]
+collision_layer = 2
+collision_mask = 2
 
 [node name="DisableCollision" type="CollisionShape2D" parent="ArrowDisableTrigger" unique_id=207713789]
 position = Vector2(-4, -38)
