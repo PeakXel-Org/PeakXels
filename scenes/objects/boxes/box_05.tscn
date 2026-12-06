@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://2g7f7pr25pvw"]
+
+[ext_resource type="PackedScene" uid="uid://b5fx1i7ob0lt4" path="res://scenes/objects/boxes/box_base.tscn" id="1_d0n4q"]
+[ext_resource type="Texture2D" uid="uid://j0fea7hw8fbd" path="res://assets/objects/boxes/box_05_clockwork_crystal_crate.png" id="2_vlbof"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8bcai"]
+resource_local_to_scene = true
+size = Vector2(64, 64)
+
+[node name="Box" unique_id=867321872 instance=ExtResource("1_d0n4q")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1239611284]
+texture = ExtResource("2_vlbof")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1346476173]
+shape = SubResource("RectangleShape2D_8bcai")
