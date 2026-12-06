@@ -245,6 +245,7 @@ size = Vector2(60, 49)
 size = Vector2(64, 5)
 
 [node name="Door" type="StaticBody2D" unique_id=1293188110]
+scale = Vector2(2, 2)
 physics_material_override = SubResource("PhysicsMaterial_wt34f")
 
 [node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
@@ -257,23 +258,19 @@ frame = 8
 frame_progress = 1.0
 
 [node name="EntryColliosion" type="CollisionShape2D" parent="." unique_id=1630592598]
-visible = false
 position = Vector2(-6, -58.5)
 shape = SubResource("RectangleShape2D_vakdy")
 
 [node name="RightWallCollision" type="CollisionPolygon2D" parent="." unique_id=77511039]
-visible = false
 position = Vector2(-9, -20)
 polygon = PackedVector2Array(29, -10, 43, -10, 45, -12, 45, -69, 42.40884, -71.591156, 42, -72, 34, -72, 33, -71, 29, -71)
 
 [node name="LeftWallCollision" type="CollisionPolygon2D" parent="." unique_id=1172860304]
-visible = false
 position = Vector2(58.61875, -18)
 scale = Vector2(0.9427082, 1)
 polygon = PackedVector2Array(-95.06521, -16, -96.12598, -12, -110.97681, -12, -113.09836, -14, -113.09836, -71, -109.91604, -74, -101.42985, -74, -100.36908, -73, -96.12598, -73)
 
 [node name="ArrowDisableTrigger" type="Area2D" parent="." unique_id=1015384272]
-visible = false
 
 [node name="DisableCollision" type="CollisionShape2D" parent="ArrowDisableTrigger" unique_id=207713789]
 position = Vector2(-4, -38)
