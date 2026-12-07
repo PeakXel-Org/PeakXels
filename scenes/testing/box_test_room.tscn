@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://6y12av1osqgp"]
+
+[ext_resource type="PackedScene" uid="uid://qyulff1j1udd" path="res://scenes/objects/boxes/box_01.tscn" id="1_vfxo6"]
+[ext_resource type="PackedScene" uid="uid://dys1d268y83f8" path="res://scenes/player/character_body_2d.tscn" id="2_5vls5"]
+[ext_resource type="PackedScene" uid="uid://rcn524mofnw5" path="res://scenes/objects/boxes/box_02.tscn" id="3_utntb"]
+[ext_resource type="PackedScene" uid="uid://cxfiym5bhab1n" path="res://scenes/objects/boxes/box_03.tscn" id="4_xq11b"]
+[ext_resource type="PackedScene" uid="uid://ypin65ec83t4" path="res://scenes/objects/boxes/box_04.tscn" id="5_g5nl3"]
+[ext_resource type="PackedScene" uid="uid://2g7f7pr25pvw" path="res://scenes/objects/boxes/box_05.tscn" id="6_t3v1r"]
+[ext_resource type="PackedScene" uid="uid://deya2j7h0fpbf" path="res://scenes/objects/boxes/box_06.tscn" id="7_iebnk"]
+
+[node name="BoxTestRoom" type="Node2D" unique_id=746394019]
+
+[node name="Box" parent="." unique_id=1521281305 instance=ExtResource("1_vfxo6")]
+position = Vector2(404, 218)
+
+[node name="Node2D" parent="." unique_id=28858659 instance=ExtResource("2_5vls5")]
+position = Vector2(116, 288)
+
+[node name="Box2" parent="." unique_id=2113832863 instance=ExtResource("3_utntb")]
+position = Vector2(755, 105)
+
+[node name="Box3" parent="." unique_id=487618582 instance=ExtResource("4_xq11b")]
+position = Vector2(663, 293)
+
+[node name="Box4" parent="." unique_id=867321872 instance=ExtResource("5_g5nl3")]
+position = Vector2(421, 430)
+
+[node name="Box5" parent="." unique_id=1391078084 instance=ExtResource("6_t3v1r")]
+position = Vector2(999, 345)
+
+[node name="Box6" parent="." unique_id=1297068769 instance=ExtResource("7_iebnk")]
+position = Vector2(520, 94)
