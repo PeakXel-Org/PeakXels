@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bofd32lud73yj"]
 
-[ext_resource type="PackedScene" uid="uid://rl3ilucuvxah" path="res://scenes/Observatory/ObservatoryRooftop.tscn" id="1_nxmbh"]
+[ext_resource type="PackedScene" uid="uid://rl3ilucuvxah" path="res://scenes/observatory/ObservatoryRooftop.tscn" id="1_nxmbh"]
 
 [node name="Observatory" type="Node2D" unique_id=1376179648]
 
