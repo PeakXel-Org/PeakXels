@@ -1,36 +1,44 @@
 [gd_scene format=3 uid="uid://c07d46jkiy4gr"]
 
 [ext_resource type="Script" uid="uid://ca7y7vajt6ni6" path="res://scripts/player/touch_controls.gd" id="1_3cjnu"]
-[ext_resource type="Texture2D" uid="uid://dbu5nt4rvvt47" path="res://assets/player/controls/buttons/DPad/DpadUp.png" id="2_w742f"]
-[ext_resource type="Texture2D" uid="uid://b0jbpudi6muwy" path="res://assets/player/controls/buttons/DPad/DpadDown.png" id="3_33kyn"]
-[ext_resource type="Texture2D" uid="uid://0uq2kxul2nd5" path="res://assets/player/controls/buttons/DPad/DpadLeft.png" id="4_efujf"]
-[ext_resource type="Texture2D" uid="uid://bvxb48xtfej87" path="res://assets/player/controls/buttons/DPad/DpadRight.png" id="5_00mc5"]
+[ext_resource type="Texture2D" uid="uid://dbu5nt4rvvt47" path="res://assets/system/controls/buttons/DPad/dpad_north.png" id="2_w742f"]
+[ext_resource type="Texture2D" uid="uid://c0ilbbpeoh6nq" path="res://assets/system/controls/buttons/DPad/dpad_hover_north.png" id="3_00mc5"]
+[ext_resource type="Texture2D" uid="uid://b0jbpudi6muwy" path="res://assets/system/controls/buttons/DPad/dpad_south.png" id="3_33kyn"]
+[ext_resource type="Texture2D" uid="uid://0uq2kxul2nd5" path="res://assets/system/controls/buttons/DPad/dpad_left.png" id="4_efujf"]
+[ext_resource type="Texture2D" uid="uid://bvxb48xtfej87" path="res://assets/system/controls/buttons/DPad/dpad_right.png" id="5_00mc5"]
+[ext_resource type="Texture2D" uid="uid://dx6ahvgtpe4e6" path="res://assets/system/controls/buttons/DPad/dpad_hover_south.png" id="5_vrcs1"]
+[ext_resource type="Texture2D" uid="uid://baywb50fb1uef" path="res://assets/system/controls/buttons/DPad/dpad_hover_left.png" id="7_lcm44"]
+[ext_resource type="Texture2D" uid="uid://bj4m34ghst6rg" path="res://assets/system/controls/buttons/DPad/dpad_hover_right.png" id="9_5c2nh"]
 
 [node name="TouchControls" type="CanvasLayer" unique_id=1861538237]
 script = ExtResource("1_3cjnu")
 
 [node name="Up" type="TouchScreenButton" parent="." unique_id=1061195189]
-position = Vector2(168, 552)
-scale = Vector2(0.26923078, 0.2692306)
+position = Vector2(191.99998, 488)
+scale = Vector2(0.38769722, 0.38769215)
 texture_normal = ExtResource("2_w742f")
+texture_pressed = ExtResource("3_00mc5")
 action = "up"
 
 [node name="Down" type="TouchScreenButton" parent="." unique_id=1477606410]
-position = Vector2(168, 664)
-scale = Vector2(0.26923078, 0.269231)
+position = Vector2(192.00002, 664)
+scale = Vector2(0.3876971, 0.38769233)
 texture_normal = ExtResource("3_33kyn")
+texture_pressed = ExtResource("5_vrcs1")
 action = "down"
 
 [node name="Left" type="TouchScreenButton" parent="." unique_id=2110705238]
-position = Vector2(112, 608)
-scale = Vector2(0.26923078, 0.26923102)
+position = Vector2(112, 576)
+scale = Vector2(0.38769722, 0.3876924)
 texture_normal = ExtResource("4_efujf")
+texture_pressed = ExtResource("7_lcm44")
 action = "left"
 
 [node name="Right" type="TouchScreenButton" parent="." unique_id=2040240009]
-position = Vector2(224, 608.00006)
-scale = Vector2(0.26923078, 0.26923102)
+position = Vector2(272, 576)
+scale = Vector2(0.38769722, 0.3876924)
 texture_normal = ExtResource("5_00mc5")
+texture_pressed = ExtResource("9_5c2nh")
 action = "right"
 
 [connection signal="pressed" from="Up" to="." method="_on_up_pressed"]
