@@ -1,132 +1,57 @@
 [gd_scene format=3 uid="uid://c52vtbke6yj8i"]
 
-[ext_resource type="Texture2D" uid="uid://j3k5t1bnsej2" path="res://assets/sprites/environment/door/closing/DoorTopRC_0001.png" id="1_5h4qn"]
-[ext_resource type="Script" uid="uid://ciyi1di2xnphg" path="res://scripts/environment/door/door_2d.gd" id="1_dtbhs"]
-[ext_resource type="Texture2D" uid="uid://boa8vu1hvvff0" path="res://assets/sprites/environment/door/closing/DoorTopRC_0002.png" id="2_lu1tj"]
-[ext_resource type="Texture2D" uid="uid://bmpg0k6kpu4dt" path="res://assets/sprites/environment/door/closing/DoorTopRC_0003.png" id="3_10abd"]
-[ext_resource type="Texture2D" uid="uid://bmikgq3rncnfj" path="res://assets/sprites/environment/door/closing/DoorTopRC_0004.png" id="4_fxelc"]
-[ext_resource type="Texture2D" uid="uid://drk2otshl5rr" path="res://assets/sprites/environment/door/closing/DoorTopRC_0005.png" id="5_t7vy3"]
-[ext_resource type="Texture2D" uid="uid://cnc13d6wegl5f" path="res://assets/sprites/environment/door/closing/DoorTopRC_0006.png" id="6_wre52"]
-[ext_resource type="Texture2D" uid="uid://qoewjfwf7fo3" path="res://assets/sprites/environment/door/closing/DoorTopRC_0007.png" id="7_m04yu"]
-[ext_resource type="Texture2D" uid="uid://ctiqayp1dp2g" path="res://assets/sprites/environment/door/closing/DoorTopRC_0008.png" id="8_38kc5"]
-[ext_resource type="Texture2D" uid="uid://dmehu3gktpyrw" path="res://assets/sprites/environment/door/closing/DoorTopRC_0009.png" id="9_ie43u"]
-[ext_resource type="Texture2D" uid="uid://jxbsdweltgh0" path="res://assets/sprites/environment/door/opening/DoorTopRO_0001.png" id="19_moo31"]
-[ext_resource type="Texture2D" uid="uid://b1ubmsmq6sxut" path="res://assets/sprites/environment/door/opening/DoorTopRO_0002.png" id="20_wrpfj"]
-[ext_resource type="Texture2D" uid="uid://bfe1t7yjov2hc" path="res://assets/sprites/environment/door/opening/DoorTopRO_0003.png" id="21_yexpc"]
-[ext_resource type="Texture2D" uid="uid://du7vwx6byrswn" path="res://assets/sprites/environment/door/opening/DoorTopRO_0004.png" id="22_axpo2"]
-[ext_resource type="Texture2D" uid="uid://drkwwv4jgsoke" path="res://assets/sprites/environment/door/opening/DoorTopRO_0005.png" id="23_q6a11"]
-[ext_resource type="Texture2D" uid="uid://nhkafdgkpml1" path="res://assets/sprites/environment/door/opening/DoorTopRO_0006.png" id="24_v6k2v"]
-[ext_resource type="Texture2D" uid="uid://diug0xcx3ji0w" path="res://assets/sprites/environment/door/opening/DoorTopRO_0007.png" id="25_xa5hj"]
-[ext_resource type="Texture2D" uid="uid://xj2d8o81gdyj" path="res://assets/sprites/environment/door/opening/DoorTopRO_0008.png" id="26_invvw"]
-[ext_resource type="Texture2D" uid="uid://ejae4dkla0di" path="res://assets/sprites/environment/door/opening/DoorTopRO_0009.png" id="27_iul8n"]
-[ext_resource type="Texture2D" uid="uid://dsnhh2diwouj3" path="res://assets/sprites/environment/door/arrowindicator/ArrowIndicator.png" id="28_lcvps"]
+[ext_resource type="Texture2D" uid="uid://dr33mja5nyo8c" path="res://assets/sprites/environment/door/closing/door_top_rc_01.png" id="1_dtbhs"]
+[ext_resource type="Texture2D" uid="uid://cmq067mwyq3yg" path="res://assets/sprites/environment/door/closing/door_top_rc_02.png" id="2_1jjon"]
+[ext_resource type="Texture2D" uid="uid://b5885rkseoh4y" path="res://assets/sprites/environment/door/closing/door_top_rc_03.png" id="3_0m1s0"]
+[ext_resource type="Texture2D" uid="uid://cvop6o8kjyx4c" path="res://assets/sprites/environment/door/closing/door_top_rc_04.png" id="4_tuxtb"]
+[ext_resource type="Texture2D" uid="uid://csgod0lwt0eh" path="res://assets/sprites/environment/door/closing/door_top_rc_05.png" id="5_ciq1i"]
+[ext_resource type="Texture2D" uid="uid://heexsroffv1k" path="res://assets/sprites/environment/door/closing/door_top_rc_06.png" id="6_7up64"]
+[ext_resource type="Texture2D" uid="uid://c8cwv2xkyfm2k" path="res://assets/sprites/environment/door/closing/door_top_rc_07.png" id="7_fi2tt"]
+[ext_resource type="Texture2D" uid="uid://dkjl4r3r6plvs" path="res://assets/sprites/environment/door/closing/door_top_rc_08.png" id="8_l6wnf"]
+[ext_resource type="Texture2D" uid="uid://b1t2fdqga8cf6" path="res://assets/sprites/environment/door/closing/door_top_rc_09.png" id="9_5h4qn"]
+[ext_resource type="Texture2D" uid="uid://d24cv570y2yan" path="res://assets/sprites/environment/door/idle/door_top_static_r.png" id="10_lu1tj"]
+[ext_resource type="Texture2D" uid="uid://bw8wg7cl216qc" path="res://assets/sprites/environment/door/opening/door_top_ro_01.png" id="11_10abd"]
+[ext_resource type="Texture2D" uid="uid://csty15bh2v868" path="res://assets/sprites/environment/door/opening/door_top_ro_02.png" id="12_fxelc"]
+[ext_resource type="Texture2D" uid="uid://brb0vk8wrniga" path="res://assets/sprites/environment/door/opening/door_top_ro_03.png" id="13_t7vy3"]
+[ext_resource type="Texture2D" uid="uid://dw2qy3m3n3vj2" path="res://assets/sprites/environment/door/opening/door_top_ro_04.png" id="14_wre52"]
+[ext_resource type="Texture2D" uid="uid://gc3thugxnfs7" path="res://assets/sprites/environment/door/opening/door_top_ro_05.png" id="15_m04yu"]
+[ext_resource type="Texture2D" uid="uid://dkmdut73fghg8" path="res://assets/sprites/environment/door/opening/door_top_ro_06.png" id="16_38kc5"]
+[ext_resource type="Texture2D" uid="uid://cvb4rugjhfl7h" path="res://assets/sprites/environment/door/opening/door_top_ro_07.png" id="17_ie43u"]
+[ext_resource type="Texture2D" uid="uid://cdinpmnd4g45u" path="res://assets/sprites/environment/door/opening/door_top_ro_08.png" id="18_moo31"]
+[ext_resource type="Texture2D" uid="uid://dpo6d5u8udf7y" path="res://assets/sprites/environment/door/opening/door_top_ro_09.png" id="19_wrpfj"]
+[ext_resource type="Texture2D" uid="uid://dsnhh2diwouj3" path="res://assets/sprites/environment/door/arrow_indicator/arrow_indicator.png" id="28_lcvps"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wt34f"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ht8da"]
-atlas = ExtResource("1_5h4qn")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yamtr"]
-atlas = ExtResource("2_lu1tj")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0odkh"]
-atlas = ExtResource("3_10abd")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_oyinp"]
-atlas = ExtResource("4_fxelc")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0rvmm"]
-atlas = ExtResource("5_t7vy3")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_akt5y"]
-atlas = ExtResource("6_wre52")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7uuru"]
-atlas = ExtResource("7_m04yu")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_kt5y5"]
-atlas = ExtResource("8_38kc5")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ifqyd"]
-atlas = ExtResource("9_ie43u")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1jjon"]
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_lcvps"]
-atlas = ExtResource("19_moo31")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qshdb"]
-atlas = ExtResource("20_wrpfj")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0fj3f"]
-atlas = ExtResource("21_yexpc")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_uugrl"]
-atlas = ExtResource("22_axpo2")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_t4s4t"]
-atlas = ExtResource("23_q6a11")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_027fr"]
-atlas = ExtResource("24_v6k2v")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nhpr4"]
-atlas = ExtResource("25_xa5hj")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8umxx"]
-atlas = ExtResource("26_invvw")
-region = Rect2(0, 0, 256, 256)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ch7qm"]
-atlas = ExtResource("27_iul8n")
-region = Rect2(0, 0, 256, 256)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ht8da")
+"texture": ExtResource("1_dtbhs")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_yamtr")
+"texture": ExtResource("2_1jjon")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0odkh")
+"texture": ExtResource("3_0m1s0")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_oyinp")
+"texture": ExtResource("4_tuxtb")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0rvmm")
+"texture": ExtResource("5_ciq1i")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_akt5y")
+"texture": ExtResource("6_7up64")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_7uuru")
+"texture": ExtResource("7_fi2tt")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_kt5y5")
+"texture": ExtResource("8_l6wnf")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ifqyd")
+"texture": ExtResource("9_5h4qn")
 }],
 "loop": 0,
 "name": &"DoorClosingR",
@@ -134,7 +59,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1jjon")
+"texture": ExtResource("10_lu1tj")
 }],
 "loop": 1,
 "name": &"DoorIdleR",
@@ -142,31 +67,31 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_lcvps")
+"texture": ExtResource("11_10abd")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_qshdb")
+"texture": ExtResource("12_fxelc")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0fj3f")
+"texture": ExtResource("13_t7vy3")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_uugrl")
+"texture": ExtResource("14_wre52")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_t4s4t")
+"texture": ExtResource("15_m04yu")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_027fr")
+"texture": ExtResource("16_38kc5")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_nhpr4")
+"texture": ExtResource("17_ie43u")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_8umxx")
+"texture": ExtResource("18_moo31")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ch7qm")
+"texture": ExtResource("19_wrpfj")
 }],
 "loop": 0,
 "name": &"DoorOpeningR",
@@ -180,17 +105,16 @@ size = Vector2(11, 59.5)
 size = Vector2(4, 61)
 
 [node name="DoorRight" type="StaticBody2D" unique_id=1293188110]
+scale = Vector2(2, 2)
+collision_layer = 2
+collision_mask = 2
 physics_material_override = SubResource("PhysicsMaterial_wt34f")
-script = ExtResource("1_dtbhs")
-IdleAnimation = "DoorIdleR"
-OpenAnimation = "DoorOpeningR"
-CloseAnimation = "DoorClosingR"
 
 [node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
 position = Vector2(-6, -58)
 scale = Vector2(0.33, 0.33)
 sprite_frames = SubResource("SpriteFrames_u0ya7")
-animation = &"DoorOpeningR"
+animation = &"DoorIdleR"
 autoplay = "DoorIdleR"
 
 [node name="EntryColliosion" type="CollisionShape2D" parent="." unique_id=1630592598]
@@ -212,6 +136,8 @@ polygon = PackedVector2Array(33.514565, -13.533405, 35.22882, -7.6460876, 37.800
 
 [node name="ArrowDisableTrigger" type="Area2D" parent="." unique_id=1015384272]
 visible = false
+collision_layer = 2
+collision_mask = 2
 
 [node name="DisableCollision" type="CollisionShape2D" parent="ArrowDisableTrigger" unique_id=207713789]
 position = Vector2(-42, -58)
