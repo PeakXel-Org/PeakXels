@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://rmtn52napfri"]
 
 [ext_resource type="Texture2D" uid="uid://cncsv616vnxpk" path="res://assets/sprites/environment/door/closing/door_closing_01.png" id="1_85xn5"]
+[ext_resource type="Script" uid="uid://ciyi1di2xnphg" path="res://scripts/environment/door/door_2d.gd" id="1_hi5nl"]
 [ext_resource type="Texture2D" uid="uid://dhwl3vtlm4h7y" path="res://assets/sprites/environment/door/opening/door_opening_01.png" id="1_o8ly3"]
 [ext_resource type="Texture2D" uid="uid://b8ep5iu12l2bl" path="res://assets/sprites/environment/door/opening/door_opening_02.png" id="2_06jjl"]
 [ext_resource type="Texture2D" uid="uid://7clcc2y36qdt" path="res://assets/sprites/environment/door/closing/door_closing_02.png" id="2_hi5nl"]
@@ -27,7 +28,7 @@
 [ext_resource type="Texture2D" uid="uid://bsygn7ivga45i" path="res://assets/sprites/environment/door/idle/door_idle_07.png" id="16_gj18o"]
 [ext_resource type="Texture2D" uid="uid://cmrd143njrp6x" path="res://assets/sprites/environment/door/idle/door_idle_08.png" id="17_04fr0"]
 [ext_resource type="Texture2D" uid="uid://cqkeh6yok48vn" path="res://assets/sprites/environment/door/idle/door_idle_09.png" id="18_3grh2"]
-[ext_resource type="Texture2D" uid="uid://dsnhh2diwouj3" path="res://assets/sprites/environment/door/arrow_indicator/arrow_indicator.png" id="29_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://c3kcsyamjasx4" path="res://assets/sprites/environment/door/arrow_indicator/arrow_indicator.png" id="29_hi5nl"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wt34f"]
 
@@ -141,6 +142,7 @@ scale = Vector2(2, 2)
 collision_layer = 2
 collision_mask = 2
 physics_material_override = SubResource("PhysicsMaterial_wt34f")
+script = ExtResource("1_hi5nl")
 
 [node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
 position = Vector2(-6, -60)
