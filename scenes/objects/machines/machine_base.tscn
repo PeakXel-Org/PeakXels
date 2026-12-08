@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://b4dic26s0ry8d" path="res://assets/objects/machines/orrery/broken/orrery_broken_08.png" id="19_kih0t"]
 [ext_resource type="Texture2D" uid="uid://w4nhma2haco0" path="res://assets/objects/machines/orrery/broken/orrery_broken_09.png" id="20_v1nwr"]
 [ext_resource type="Texture2D" uid="uid://cn2vd83y2bnpv" path="res://assets/objects/machines/orrery/broken/orrery_broken_10.png" id="21_dga70"]
+[ext_resource type="Script" uid="uid://ogisoykk5jja" path="res://scripts/system/challenges/main_challenge.gd" id="23_i6wa7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_htemk"]
 animations = [{
@@ -121,3 +122,6 @@ script = ExtResource("1_76xwr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=208397454]
 shape = SubResource("RectangleShape2D_htemk")
+
+[node name="MainChallenge" type="Node" parent="." unique_id=1462845381]
+script = ExtResource("23_i6wa7")
