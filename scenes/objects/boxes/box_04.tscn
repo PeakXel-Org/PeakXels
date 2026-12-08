@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ypin65ec83t4"]
+
+[ext_resource type="PackedScene" uid="uid://b5fx1i7ob0lt4" path="res://scenes/objects/boxes/box_base.tscn" id="1_o0cac"]
+[ext_resource type="Texture2D" uid="uid://b54cx8rxxfmqx" path="res://assets/objects/boxes/box_04_copper_boiler_crate.png" id="2_krv4j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mxsph"]
+resource_local_to_scene = true
+size = Vector2(64, 64)
+
+[node name="Box" unique_id=867321872 instance=ExtResource("1_o0cac")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1239611284]
+texture = ExtResource("2_krv4j")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1346476173]
+shape = SubResource("RectangleShape2D_mxsph")

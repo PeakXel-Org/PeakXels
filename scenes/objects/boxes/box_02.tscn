@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://rcn524mofnw5"]
+
+[ext_resource type="PackedScene" uid="uid://b5fx1i7ob0lt4" path="res://scenes/objects/boxes/box_base.tscn" id="1_q4gjg"]
+[ext_resource type="Texture2D" uid="uid://v34ppawjq8sb" path="res://assets/objects/boxes/box_02_gear_emblem_crate.png" id="2_pkbse"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mpft"]
+resource_local_to_scene = true
+size = Vector2(64, 64)
+
+[node name="Box" unique_id=1521281305 instance=ExtResource("1_q4gjg")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1239611284]
+texture = ExtResource("2_pkbse")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1346476173]
+shape = SubResource("RectangleShape2D_3mpft")
