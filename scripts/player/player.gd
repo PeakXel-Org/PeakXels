@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var Speed = 200
+@export var Speed = 400
 
 var idle_frame = "idle_south"
 
