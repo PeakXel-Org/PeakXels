@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://qyulff1j1udd"]
+
+[ext_resource type="PackedScene" uid="uid://b5fx1i7ob0lt4" path="res://scenes/objects/boxes/box_base.tscn" id="1_sq1on"]
+[ext_resource type="Texture2D" uid="uid://c82hddss32ct3" path="res://assets/objects/boxes/box_01_wooden_cargo_crate.png" id="2_08xtg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ygre0"]
+resource_local_to_scene = true
+size = Vector2(64, 64)
+
+[node name="Box" unique_id=1521281305 instance=ExtResource("1_sq1on")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1239611284]
+texture = ExtResource("2_08xtg")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1346476173]
+shape = SubResource("RectangleShape2D_ygre0")
