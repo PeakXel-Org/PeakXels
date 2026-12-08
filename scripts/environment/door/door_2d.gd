@@ -61,5 +61,5 @@ func closing():
 
 func _on_disable_arrow(body):
 	print("hide arrow")
-	if body.name == "CharacterBody2D":  #Update player name here if changed
+	if body.name == "Player":  #Update player name here if changed
 		ArrowIndicator.hide()
