@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dys1d268y83f8"]
 
+[ext_resource type="Script" path="res://scripts/player/interaction_controller.gd" id="InteractionController"]
 [ext_resource type="Script" uid="uid://xluca6ef4ptd" path="res://scripts/player/player.gd" id="1_hul50"]
 [ext_resource type="Texture2D" uid="uid://6i6fsf2naiki" path="res://assets/player/bumping/east/bumping_right_01.png" id="2_s864b"]
 [ext_resource type="Texture2D" uid="uid://bl1ib430vrbxd" path="res://assets/player/bumping/east/bumping_right_02.png" id="3_0ppvt"]
@@ -709,9 +710,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("134_6dlbp")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"placing_tablet_east",
-"speed": 5.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -777,9 +778,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("155_l1c6o")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"placing_tablet_north",
-"speed": 5.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -845,9 +846,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("176_aweaj")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"placing_tablet_south",
-"speed": 5.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -913,9 +914,9 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("197_5dlpn")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"placing_tablet_west",
-"speed": 5.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -1187,3 +1188,10 @@ shape = SubResource("CapsuleShape2D_y77s4")
 [node name="UI" type="CanvasLayer" parent="." unique_id=2145715681]
 
 [node name="TouchControls" parent="UI" unique_id=1861538237 instance=ExtResource("270_s864b")]
+
+[node name="InteractionController" type="Node" parent="."]
+script = ExtResource("InteractionController")
+
+[connection signal="availability_changed" from="InteractionController" to="UI/TouchControls" method="set_interaction_available"]
+[connection signal="interaction_pressed" from="UI/TouchControls" to="InteractionController" method="begin_touch"]
+[connection signal="interaction_released" from="UI/TouchControls" to="InteractionController" method="finish_touch"]

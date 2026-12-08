@@ -6,6 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://0uq2kxul2nd5" path="res://assets/player/controls/buttons/DPad/DpadLeft.png" id="4_efujf"]
 [ext_resource type="Texture2D" uid="uid://bvxb48xtfej87" path="res://assets/player/controls/buttons/DPad/DpadRight.png" id="5_00mc5"]
 
+[ext_resource type="Texture2D" path="res://assets/player/controls/buttons/Interact.png" id="Interact"]
+[ext_resource type="Texture2D" path="res://assets/player/controls/buttons/InteractPressed.png" id="InteractPressed"]
+
 [node name="TouchControls" type="CanvasLayer" unique_id=1861538237]
 script = ExtResource("1_3cjnu")
 
@@ -33,6 +36,27 @@ scale = Vector2(0.26923078, 0.26923102)
 texture_normal = ExtResource("5_00mc5")
 action = "right"
 
+[node name="ActionAnchor" type="Control" parent="."]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -204.0
+offset_top = -196.0
+mouse_filter = 2
+
+[node name="Unavailable" type="Sprite2D" parent="ActionAnchor"]
+centered = false
+scale = Vector2(0.5, 0.5)
+modulate = Color(0.65, 0.65, 0.65, 0.75)
+texture = ExtResource("InteractPressed")
+
+[node name="Interact" type="TouchScreenButton" parent="ActionAnchor"]
+visible = false
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("Interact")
+texture_pressed = ExtResource("InteractPressed")
+
 [connection signal="pressed" from="Up" to="." method="_on_up_pressed"]
 [connection signal="released" from="Up" to="." method="_on_up_released"]
 [connection signal="pressed" from="Down" to="." method="_on_down_pressed"]
@@ -41,3 +65,6 @@ action = "right"
 [connection signal="released" from="Left" to="." method="_on_left_released"]
 [connection signal="pressed" from="Right" to="." method="_on_right_pressed"]
 [connection signal="released" from="Right" to="." method="_on_right_released"]
+
+[connection signal="pressed" from="ActionAnchor/Interact" to="." method="emit_signal" binds=["interaction_pressed"]]
+[connection signal="released" from="ActionAnchor/Interact" to="." method="emit_signal" binds=["interaction_released"]]

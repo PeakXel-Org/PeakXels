@@ -57,6 +57,7 @@ var is_player_in_range := false
  
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	interaction_area.interacted.connect(interact)
 	interaction_area.player_entered.connect(_on_player_entered)
 	interaction_area.player_exited.connect(_on_player_exited)
  
@@ -64,12 +65,6 @@ func _ready() -> void:
  
 	# Start with the broken animation (the machine starts LOCKED).
 	update_animation()
- 
-# The player presses the "interact" action while inside the InteractionArea.
-func _unhandled_input(event: InputEvent) -> void:
-	if is_player_in_range and event.is_action_pressed("interact"):
-		interact()
-		get_viewport().set_input_as_handled()
  
 # This is giving notification or message that player enters and exits the range around the machine
 func _on_player_entered() -> void:

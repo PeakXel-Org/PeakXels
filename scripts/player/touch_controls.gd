@@ -1,5 +1,8 @@
 extends CanvasLayer
 
+signal interaction_pressed
+signal interaction_released
+
 @onready var Up = $Up
 @onready var Down = $Down
 @onready var Left = $Left
@@ -34,3 +37,7 @@ func _on_right_pressed() -> void:
 
 func _on_right_released() -> void:
 	Right.modulate.a = 1.0
+
+func set_interaction_available(available: bool) -> void:
+	$ActionAnchor/Unavailable.visible = not available
+	$ActionAnchor/Interact.visible = available

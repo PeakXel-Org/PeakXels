@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @export var Speed = 200
 
+var placing_tablet := false
 var idle_frame = "idle_south"
 
 
@@ -9,6 +10,8 @@ func _ready() -> void:
 	$AnimatedSprite2D.play(idle_frame)
 
 func _process(_delta: float) -> void:
+	if placing_tablet:
+		return
 	move_and_slide()
 	player_movement()
 
@@ -37,3 +40,20 @@ func player_movement() -> void:
 	else:
 		velocity = Vector2.ZERO
 		$AnimatedSprite2D.play(idle_frame)
+
+
+func place_tablet(target_position: Vector2) -> void:
+	var offset := target_position - global_position
+	var direction: String = idle_frame.trim_prefix("idle_")
+	if absf(offset.x) > absf(offset.y):
+		direction = "east" if offset.x > 0 else "west"
+	elif not is_zero_approx(offset.y):
+		direction = "south" if offset.y > 0 else "north"
+
+	idle_frame = "idle_" + direction
+	placing_tablet = true
+	velocity = Vector2.ZERO
+	$AnimatedSprite2D.play("placing_tablet_" + direction)
+	await $AnimatedSprite2D.animation_finished
+	$AnimatedSprite2D.play(idle_frame)
+	placing_tablet = false
