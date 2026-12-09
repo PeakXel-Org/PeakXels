@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://rmtn52napfri"]
+
+[ext_resource type="Texture2D" uid="uid://cncsv616vnxpk" path="res://assets/sprites/environment/door/closing/door_closing_01.png" id="1_85xn5"]
+[ext_resource type="Script" uid="uid://ciyi1di2xnphg" path="res://scripts/environment/door/door_2d.gd" id="1_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://dhwl3vtlm4h7y" path="res://assets/sprites/environment/door/opening/door_opening_01.png" id="1_o8ly3"]
+[ext_resource type="Texture2D" uid="uid://b8ep5iu12l2bl" path="res://assets/sprites/environment/door/opening/door_opening_02.png" id="2_06jjl"]
+[ext_resource type="Texture2D" uid="uid://7clcc2y36qdt" path="res://assets/sprites/environment/door/closing/door_closing_02.png" id="2_hi5nl"]
+[ext_resource type="Texture2D" uid="uid://dxdsw1gdgpl5f" path="res://assets/sprites/environment/door/opening/door_opening_03.png" id="3_63uiy"]
+[ext_resource type="Texture2D" uid="uid://3ckie27xkgd5" path="res://assets/sprites/environment/door/closing/door_closing_03.png" id="3_a6tdd"]
+[ext_resource type="Texture2D" uid="uid://8mqravrn3fvk" path="res://assets/sprites/environment/door/closing/door_closing_04.png" id="4_038wg"]
+[ext_resource type="Texture2D" uid="uid://d3k42uxro3wi0" path="res://assets/sprites/environment/door/opening/door_opening_04.png" id="4_l4sky"]
+[ext_resource type="Texture2D" uid="uid://ujc32o5u64kr" path="res://assets/sprites/environment/door/opening/door_opening_05.png" id="5_53uvk"]
+[ext_resource type="Texture2D" uid="uid://cuxccay0yxmq4" path="res://assets/sprites/environment/door/closing/door_closing_05.png" id="5_u0ps6"]
+[ext_resource type="Texture2D" uid="uid://byhihf6uodjo" path="res://assets/sprites/environment/door/closing/door_closing_06.png" id="6_6oga1"]
+[ext_resource type="Texture2D" uid="uid://d1b817malek6v" path="res://assets/sprites/environment/door/opening/door_opening_06.png" id="6_wo33o"]
+[ext_resource type="Texture2D" uid="uid://c0pkk807t0dty" path="res://assets/sprites/environment/door/closing/door_closing_07.png" id="7_1dyks"]
+[ext_resource type="Texture2D" uid="uid://bm6i84fnocujo" path="res://assets/sprites/environment/door/opening/door_opening_07.png" id="7_ux52w"]
+[ext_resource type="Texture2D" uid="uid://bx7aagmgnifdm" path="res://assets/sprites/environment/door/closing/door_closing_08.png" id="8_7ej6b"]
+[ext_resource type="Texture2D" uid="uid://cn2pkc8kv7y8m" path="res://assets/sprites/environment/door/opening/door_opening_08.png" id="8_xk8o8"]
+[ext_resource type="Texture2D" uid="uid://dpuvm48jqhley" path="res://assets/sprites/environment/door/opening/door_opening_09.png" id="9_v3vtj"]
+[ext_resource type="Texture2D" uid="uid://b5p1jn46ep388" path="res://assets/sprites/environment/door/closing/door_closing_09.png" id="9_vx6km"]
+[ext_resource type="Texture2D" uid="uid://daeojqyv1yhiu" path="res://assets/sprites/environment/door/idle/door_idle_01.png" id="10_o3m11"]
+[ext_resource type="Texture2D" uid="uid://ctsgl6ypv6xks" path="res://assets/sprites/environment/door/idle/door_idle_02.png" id="11_ewwmy"]
+[ext_resource type="Texture2D" uid="uid://dtkhpwjglrs7m" path="res://assets/sprites/environment/door/idle/door_idle_03.png" id="12_m0j5t"]
+[ext_resource type="Texture2D" uid="uid://b6i4jdiixwxn3" path="res://assets/sprites/environment/door/idle/door_idle_04.png" id="13_pwlg6"]
+[ext_resource type="Texture2D" uid="uid://bn5r20aexp2eh" path="res://assets/sprites/environment/door/idle/door_idle_05.png" id="14_7ne8w"]
+[ext_resource type="Texture2D" uid="uid://43qie8ivo5qo" path="res://assets/sprites/environment/door/idle/door_idle_06.png" id="15_ktrbl"]
+[ext_resource type="Texture2D" uid="uid://bsygn7ivga45i" path="res://assets/sprites/environment/door/idle/door_idle_07.png" id="16_gj18o"]
+[ext_resource type="Texture2D" uid="uid://cmrd143njrp6x" path="res://assets/sprites/environment/door/idle/door_idle_08.png" id="17_04fr0"]
+[ext_resource type="Texture2D" uid="uid://cqkeh6yok48vn" path="res://assets/sprites/environment/door/idle/door_idle_09.png" id="18_3grh2"]
+[ext_resource type="Texture2D" uid="uid://c3kcsyamjasx4" path="res://assets/sprites/environment/door/arrow_indicator/arrow_indicator.png" id="29_hi5nl"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wt34f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_85xn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_hi5nl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_a6tdd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_038wg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u0ps6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6oga1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1dyks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7ej6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vx6km")
+}],
+"loop": 0,
+"name": &"DoorClosingNS",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_o3m11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ewwmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_m0j5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pwlg6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7ne8w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ktrbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_gj18o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_04fr0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3grh2")
+}],
+"loop": 1,
+"name": &"DoorIdleNS",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o8ly3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_06jjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_63uiy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l4sky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_53uvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wo33o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ux52w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xk8o8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v3vtj")
+}],
+"loop": 0,
+"name": &"DoorOpeningNS",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vakdy"]
+size = Vector2(60, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u0ya7"]
+size = Vector2(64, 5)
+
+[node name="Door" type="StaticBody2D" unique_id=1293188110]
+scale = Vector2(2, 2)
+collision_layer = 2
+collision_mask = 2
+physics_material_override = SubResource("PhysicsMaterial_wt34f")
+script = ExtResource("1_hi5nl")
+
+[node name="DoorAnimations" type="AnimatedSprite2D" parent="." unique_id=2129610508]
+position = Vector2(-6, -60)
+scale = Vector2(0.33, 0.33)
+sprite_frames = SubResource("SpriteFrames_u0ya7")
+animation = &"DoorOpeningNS"
+autoplay = "DoorIdleNS"
+frame = 8
+frame_progress = 1.0
+
+[node name="EntryColliosion" type="CollisionShape2D" parent="." unique_id=1630592598]
+visible = false
+position = Vector2(-6, -58.5)
+shape = SubResource("RectangleShape2D_vakdy")
+
+[node name="RightWallCollision" type="CollisionPolygon2D" parent="." unique_id=77511039]
+visible = false
+position = Vector2(-9, -20)
+polygon = PackedVector2Array(29, -10, 43, -10, 45, -12, 45, -69, 42.40884, -71.591156, 42, -72, 34, -72, 33, -71, 29, -71)
+
+[node name="LeftWallCollision" type="CollisionPolygon2D" parent="." unique_id=1172860304]
+visible = false
+position = Vector2(58.61875, -18)
+scale = Vector2(0.9427082, 1)
+polygon = PackedVector2Array(-95.06521, -16, -96.12598, -12, -110.97681, -12, -113.09836, -14, -113.09836, -71, -109.91604, -74, -101.42985, -74, -100.36908, -73, -96.12598, -73)
+
+[node name="ArrowDisableTrigger" type="Area2D" parent="." unique_id=1015384272]
+visible = false
+collision_layer = 2
+collision_mask = 2
+
+[node name="DisableCollision" type="CollisionShape2D" parent="ArrowDisableTrigger" unique_id=207713789]
+position = Vector2(-4, -38)
+shape = SubResource("RectangleShape2D_u0ya7")
+
+[node name="ArrowIndicator" type="Sprite2D" parent="." unique_id=876024633]
+position = Vector2(-7, -20)
+scale = Vector2(0.11, 0.11)
+texture = ExtResource("29_hi5nl")
+
+[connection signal="body_entered" from="ArrowDisableTrigger" to="." method="_on_disable_arrow"]
