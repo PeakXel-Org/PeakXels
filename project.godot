@@ -11,8 +11,12 @@ config_version=5
 [application]
 
 config/name="PeakXels"
-run/main_scene="uid://dys1d268y83f8"
+run/main_scene="res://scenes/tutorial/tutorial.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
+
+[autoload]
+
+BackgroundMusic="*res://scenes/audio/background_music.tscn"
 
 [display]
 

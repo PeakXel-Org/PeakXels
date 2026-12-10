@@ -2,16 +2,26 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<<< HEAD:assets/player/icon.svg.import
+uid="uid://bd1mww5yu2lbg"
+path="res://.godot/imported/icon.svg-b699bf470a2a3cf1bc0f7dfac6c5ce6c.ctex"
+========
 uid="uid://b3llkm8e8c3y2"
 path="res://.godot/imported/icon.svg-3175ba368487e4ef6cc399687003abda.ctex"
+>>>>>>>> origin/development:scenes/icon.svg.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<<< HEAD:assets/player/icon.svg.import
+source_file="res://assets/player/icon.svg"
+dest_files=["res://.godot/imported/icon.svg-b699bf470a2a3cf1bc0f7dfac6c5ce6c.ctex"]
+========
 source_file="res://scenes/icon.svg"
 dest_files=["res://.godot/imported/icon.svg-3175ba368487e4ef6cc399687003abda.ctex"]
+>>>>>>>> origin/development:scenes/icon.svg.import
 
 [params]
 

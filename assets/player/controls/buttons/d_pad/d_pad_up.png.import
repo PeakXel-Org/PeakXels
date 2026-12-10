@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0jbpudi6muwy"
-path="res://.godot/imported/DpadDown.png-e1aa512ce46f91c3d8d17387472fcb65.ctex"
+uid="uid://dbu5nt4rvvt47"
+path="res://.godot/imported/d_pad_up.png-ffa1cb218f84ab52a91442dea8724047.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/controls/buttons/DPad/DpadDown.png"
-dest_files=["res://.godot/imported/DpadDown.png-e1aa512ce46f91c3d8d17387472fcb65.ctex"]
+source_file="res://assets/player/controls/buttons/d_pad/d_pad_up.png"
+dest_files=["res://.godot/imported/d_pad_up.png-ffa1cb218f84ab52a91442dea8724047.ctex"]
 
 [params]
 

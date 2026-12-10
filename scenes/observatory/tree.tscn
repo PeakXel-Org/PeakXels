@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b26mk8krn1e2e"]
+
+[ext_resource type="Script" uid="uid://dyqc2r43keyiw" path="res://scripts/observatory/tree.gd" id="GDScript_vplca"]
+[ext_resource type="Shader" uid="uid://cvh76gyoanttx" path="res://assets/shaders/observatory/tree.tres" id="1_viusy"]
+[ext_resource type="Texture2D" uid="uid://qjo4881pk3v6" path="res://assets/art/observatory/foliage/moonlit_pine_tree.png" id="2_qd6xs"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xrivr"]
+shader = ExtResource("1_viusy")
+
+[node name="tree" type="Node2D" unique_id=764841673]
+
+[node name="tree" type="Sprite2D" parent="." unique_id=733268302]
+material = SubResource("ShaderMaterial_xrivr")
+instance_shader_parameters/RandomStrength = -4.6782438811359
+position = Vector2(3.000002, -160.94864)
+scale = Vector2(0.6719178, 0.9002446)
+texture = ExtResource("2_qd6xs")
+script = ExtResource("GDScript_vplca")
