@@ -1,11 +1,11 @@
-[gd_resource type="TileSet" format=3 uid="uid://15ye0vc2n556"]
+[gd_resource type="TileSet" format=3 uid="uid://8n3sdp6kbpnb"]
 
-[ext_resource type="Texture2D" uid="uid://bors6oe23bhdj" path="res://assets/tilesets/observatory/exterior/AerialGrounds.png" id="Tex0"]
-[ext_resource type="Texture2D" uid="uid://cdna8k1m8bhse" path="res://assets/tilesets/observatory/exterior/AerialMasonry.png" id="Tex1"]
-[ext_resource type="Texture2D" uid="uid://otwaa8sblxop" path="res://assets/tilesets/observatory/exterior/AerialSlateRoofs.png" id="Tex2"]
-[ext_resource type="Texture2D" uid="uid://crgtlgvbkx6v4" path="res://assets/tilesets/observatory/exterior/AerialObservatoryDome.png" id="Tex3"]
-[ext_resource type="Texture2D" uid="uid://ceb7v1n63rhj4" path="res://assets/tilesets/observatory/exterior/AerialRoofDetails.png" id="Tex4"]
-[ext_resource type="Texture2D" uid="uid://bkjn3hsh6xp6" path="res://assets/tilesets/observatory/exterior/AerialPaintBrushes.png" id="Tex5"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialGrounds.png" id="Tex0"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialMasonry.png" id="Tex1"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialSlateRoofs.png" id="Tex2"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialObservatoryDome.png" id="Tex3"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialRoofDetails.png" id="Tex4"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/exterior/AerialPaintBrushes.png" id="Tex5"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_m77bf"]
 resource_name = "Observatory Dome"

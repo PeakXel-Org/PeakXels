@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfajrgra4epq4"
-path="res://.godot/imported/Astrologika_Dark_Grass_16px.png-8d182f3bce3bf28818da1604898f32f5.ctex"
+uid="uid://del0xa2hr1cuc"
+path="res://.godot/imported/astrologika_dark_grass_16px.png-0f9c3defeb06aa87056364329e42460a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tilesets/shared/Astrologika_Dark_Grass_16px.png"
-dest_files=["res://.godot/imported/Astrologika_Dark_Grass_16px.png-8d182f3bce3bf28818da1604898f32f5.ctex"]
+source_file="res://assets/tilesets/shared/astrologika_dark_grass_16px.png"
+dest_files=["res://.godot/imported/astrologika_dark_grass_16px.png-0f9c3defeb06aa87056364329e42460a.ctex"]
 
 [params]
 

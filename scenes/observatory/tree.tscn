@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dyqc2r43keyiw" path="res://scripts/observatory/tree.gd" id="GDScript_vplca"]
 [ext_resource type="Shader" uid="uid://cvh76gyoanttx" path="res://assets/shaders/observatory/tree.tres" id="1_viusy"]
-[ext_resource type="Texture2D" uid="uid://qjo4881pk3v6" path="res://assets/art/observatory/foliage/Moonlit Pine Tree.png" id="2_qd6xs"]
+[ext_resource type="Texture2D" uid="uid://qjo4881pk3v6" path="res://assets/art/observatory/foliage/moonlit_pine_tree.png" id="2_qd6xs"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xrivr"]
 shader = ExtResource("1_viusy")

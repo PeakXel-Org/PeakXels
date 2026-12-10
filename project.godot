@@ -16,7 +16,7 @@ config/features=PackedStringArray("4.7", "Mobile")
 
 [autoload]
 
-BackgroundMusic="*res://scenes/audio/BackgroundMusic.tscn"
+BackgroundMusic="*res://scenes/audio/background_music.tscn"
 
 [display]
 

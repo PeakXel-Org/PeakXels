@@ -1,8 +1,8 @@
-[gd_scene format=4 uid="uid://1nikt3bactld"]
+[gd_scene format=4 uid="uid://6e7o411iricf"]
 
 [ext_resource type="Texture2D" uid="uid://dcbdjdfkemgpn" path="res://assets/tilesets/observatory/interior/walls.png" id="2_23ops"]
-[ext_resource type="Texture2D" uid="uid://bejcpsaq4wdth" path="res://assets/art/observatory/interior/Transparent observatory floor map.png" id="3_sc82a"]
-[ext_resource type="PackedScene" path="res://scenes/Observatory/ObservatoryInterior.tscn" id="InteriorMap"]
+[ext_resource type="Texture2D" uid="uid://bejcpsaq4wdth" path="res://assets/art/observatory/interior/transparent_observatory_floor_map.png" id="3_sc82a"]
+[ext_resource type="PackedScene" path="res://scenes/observatory/observatory_interior.tscn" id="InteriorMap"]
 
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kmpr6"]

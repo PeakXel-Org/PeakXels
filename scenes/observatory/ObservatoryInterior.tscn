@@ -1,9 +1,9 @@
-[gd_scene format=4 uid="uid://bqdldo7qj3kh1"]
+[gd_scene format=4 uid="uid://clrwm08nbaore"]
 
-[ext_resource type="PackedScene" path="res://scenes/player/player_body.tscn" id="PlayerScene"]
-[ext_resource type="TileSet" uid="uid://bwmut6m4y65ym" path="res://assets/tilesets/observatory/interior/ObservatoryInterior.tres" id="1_fxv6j"]
-[ext_resource type="TileSet" uid="uid://d8luf5umw88g" path="res://assets/tilesets/observatory/interior/BlueCarpet.tres" id="2_ldi13"]
-[ext_resource type="Texture2D" uid="uid://dfajrgra4epq4" path="res://assets/tilesets/shared/Astrologika_Dark_Grass_16px.png" id="3_1lf2c"]
+[ext_resource type="TileSet" uid="uid://bwmut6m4y65ym" path="res://assets/tilesets/observatory/interior/observatory_interior.tres" id="1_fxv6j"]
+[ext_resource type="TileSet" uid="uid://d8luf5umw88g" path="res://assets/tilesets/observatory/interior/blue_carpet.tres" id="2_ldi13"]
+[ext_resource type="Texture2D" uid="uid://del0xa2hr1cuc" path="res://assets/tilesets/shared/Astrologika_Dark_Grass_16px.png" id="3_1lf2c"]
+[ext_resource type="PackedScene" uid="uid://dys1d268y83f8" path="res://scenes/player/player_body.tscn" id="PlayerScene"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gw0ky"]
 texture = ExtResource("3_1lf2c")
@@ -14,16 +14,16 @@ sources/0 = SubResource("TileSetAtlasSource_gw0ky")
 
 [node name="ObservatoryInterior" type="Node2D" unique_id=902382936]
 
-[node name="Player" parent="." instance=ExtResource("PlayerScene")]
+[node name="Player" parent="." unique_id=493882366 instance=ExtResource("PlayerScene")]
+z_index = 3
 position = Vector2(766, 936)
 scale = Vector2(0.25, 0.25)
-z_index = 3
 Speed = 125
 
-[node name="FollowCamera" type="Camera2D" parent="Player"]
+[node name="FollowCamera" type="Camera2D" parent="Player" unique_id=698671421]
 zoom = Vector2(2.5, 2.5)
 
-[node name="Environment" type="Node2D" parent="."]
+[node name="Environment" type="Node2D" parent="." unique_id=144200043]
 position = Vector2(-383, -468)
 scale = Vector2(1.5, 1.5)
 
