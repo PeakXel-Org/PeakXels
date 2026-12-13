@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0uq2kxul2nd5"
-path="res://.godot/imported/DpadLeft.png-ecb267145e3002d19b687c3f82326733.ctex"
+uid="uid://del0xa2hr1cuc"
+path="res://.godot/imported/astrologika_dark_grass_16px.png-0f9c3defeb06aa87056364329e42460a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/controls/buttons/DPad/DpadLeft.png"
-dest_files=["res://.godot/imported/DpadLeft.png-ecb267145e3002d19b687c3f82326733.ctex"]
+source_file="res://assets/tilesets/shared/astrologika_dark_grass_16px.png"
+dest_files=["res://.godot/imported/astrologika_dark_grass_16px.png-0f9c3defeb06aa87056364329e42460a.ctex"]
 
 [params]
 

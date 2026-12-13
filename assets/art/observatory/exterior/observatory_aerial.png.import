@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvxb48xtfej87"
-path="res://.godot/imported/DpadRight.png-e91d4776acd852aa183403a85a06f88e.ctex"
+uid="uid://dtxa7442224m4"
+path="res://.godot/imported/observatory_aerial.png-1c96779311895ede45b9e392441a2d26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/controls/buttons/DPad/DpadRight.png"
-dest_files=["res://.godot/imported/DpadRight.png-e91d4776acd852aa183403a85a06f88e.ctex"]
+source_file="res://assets/art/observatory/exterior/observatory_aerial.png"
+dest_files=["res://.godot/imported/observatory_aerial.png-1c96779311895ede45b9e392441a2d26.ctex"]
 
 [params]
 
