@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbu5nt4rvvt47"
-path="res://.godot/imported/DpadUp.png-dab8f0f2d3ab050c561b502b32dfdcb3.ctex"
+uid="uid://b5885rkseoh4y"
+path="res://.godot/imported/door_top_rc_03.png-b720610fb017df7e14d9a2415e2d6b95.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/controls/buttons/DPad/DpadUp.png"
-dest_files=["res://.godot/imported/DpadUp.png-dab8f0f2d3ab050c561b502b32dfdcb3.ctex"]
+source_file="res://assets/sprites/environment/door/closing/door_top_rc_03.png"
+dest_files=["res://.godot/imported/door_top_rc_03.png-b720610fb017df7e14d9a2415e2d6b95.ctex"]
 
 [params]
 
