@@ -13,39 +13,53 @@
 [node name="TouchControls" type="CanvasLayer" unique_id=1861538237]
 script = ExtResource("1_3cjnu")
 
-[node name="Up" type="TouchScreenButton" parent="." unique_id=1061195189]
-position = Vector2(191.99998, 488)
-scale = Vector2(0.38769722, 0.38769215)
-texture_normal = ExtResource("2_w742f")
-texture_pressed = ExtResource("3_00mc5")
-action = "up"
+[node name="Control" type="Control" parent="." unique_id=814741914]
+layout_mode = 3
+anchor_left = 0.39600003
+anchor_top = 0.53000003
+anchor_right = 0.44400004
+anchor_bottom = 0.56
+offset_left = -640.80005
+offset_top = -440.00003
+offset_right = -287.20007
+offset_bottom = 304.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
 
-[node name="Down" type="TouchScreenButton" parent="." unique_id=1477606410]
-position = Vector2(192.00002, 664)
-scale = Vector2(0.3876971, 0.38769233)
-texture_normal = ExtResource("3_33kyn")
-texture_pressed = ExtResource("5_vrcs1")
-action = "down"
-
-[node name="Left" type="TouchScreenButton" parent="." unique_id=2110705238]
-position = Vector2(112, 576)
-scale = Vector2(0.38769722, 0.3876924)
-texture_normal = ExtResource("4_efujf")
-texture_pressed = ExtResource("7_lcm44")
-action = "left"
-
-[node name="Right" type="TouchScreenButton" parent="." unique_id=2040240009]
+[node name="Right" type="TouchScreenButton" parent="Control" unique_id=2040240009]
 position = Vector2(272, 576)
 scale = Vector2(0.38769722, 0.3876924)
 texture_normal = ExtResource("5_00mc5")
 texture_pressed = ExtResource("9_5c2nh")
 action = "right"
 
-[connection signal="pressed" from="Up" to="." method="_on_up_pressed"]
-[connection signal="released" from="Up" to="." method="_on_up_released"]
-[connection signal="pressed" from="Down" to="." method="_on_down_pressed"]
-[connection signal="released" from="Down" to="." method="_on_down_released"]
-[connection signal="pressed" from="Left" to="." method="_on_left_pressed"]
-[connection signal="released" from="Left" to="." method="_on_left_released"]
-[connection signal="pressed" from="Right" to="." method="_on_right_pressed"]
-[connection signal="released" from="Right" to="." method="_on_right_released"]
+[node name="Left" type="TouchScreenButton" parent="Control" unique_id=2110705238]
+position = Vector2(112, 576)
+scale = Vector2(0.38769722, 0.3876924)
+texture_normal = ExtResource("4_efujf")
+texture_pressed = ExtResource("7_lcm44")
+action = "left"
+
+[node name="Down" type="TouchScreenButton" parent="Control" unique_id=1477606410]
+position = Vector2(192.00002, 664)
+scale = Vector2(0.38769713, 0.38769233)
+texture_normal = ExtResource("3_33kyn")
+texture_pressed = ExtResource("5_vrcs1")
+action = "down"
+
+[node name="Up" type="TouchScreenButton" parent="Control" unique_id=1061195189]
+position = Vector2(191.99998, 488)
+scale = Vector2(0.38769722, 0.38769215)
+texture_normal = ExtResource("2_w742f")
+texture_pressed = ExtResource("3_00mc5")
+action = "up"
+
+[connection signal="pressed" from="Control/Right" to="." method="_on_right_pressed"]
+[connection signal="released" from="Control/Right" to="." method="_on_right_released"]
+[connection signal="pressed" from="Control/Left" to="." method="_on_left_pressed"]
+[connection signal="released" from="Control/Left" to="." method="_on_left_released"]
+[connection signal="pressed" from="Control/Down" to="." method="_on_down_pressed"]
+[connection signal="released" from="Control/Down" to="." method="_on_down_released"]
+[connection signal="pressed" from="Control/Up" to="." method="_on_up_pressed"]
+[connection signal="released" from="Control/Up" to="." method="_on_up_released"]

@@ -1,9 +1,9 @@
 extends CanvasLayer
 
-@onready var Up = $Up
-@onready var Down = $Down
-@onready var Left = $Left
-@onready var Right = $Right
+@onready var Up = $Control/Up
+@onready var Down = $Control/Down
+@onready var Left = $Control/Left
+@onready var Right = $Control/Right
 
 func _ready():
 	Up.action = "up"
