@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqrmhxemsppnn"
-path="res://.godot/imported/Astrologika_Dark_Ground_Compact.png-36b9abdaaadaf7edf3f970e50b1bff90.ctex"
+uid="uid://y5e4o3esarut"
+path="res://.godot/imported/astrologika_dark_ground_compact.png-94e822fa818bdfe2ef414be6cee6787f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tilesets/tutorial/Astrologika_Dark_Ground_Compact.png"
-dest_files=["res://.godot/imported/Astrologika_Dark_Ground_Compact.png-36b9abdaaadaf7edf3f970e50b1bff90.ctex"]
+source_file="res://assets/tilesets/tutorial/astrologika_dark_ground_compact.png"
+dest_files=["res://.godot/imported/astrologika_dark_ground_compact.png-94e822fa818bdfe2ef414be6cee6787f.ctex"]
 
 [params]
 
