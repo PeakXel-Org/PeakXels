@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/discovery.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/intro.wav" id="2"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/cinematic.tscn" id="3"]
+
+[node name="Discovery" instance=ExtResource("3")]
+script = ExtResource("1")
+next_scene = "res://scenes/tutorial/tutorial.tscn"
+
+[node name="Chimes" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2")

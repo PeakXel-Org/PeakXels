@@ -11,8 +11,10 @@ config_version=5
 [application]
 
 config/name="PeakXels"
-run/main_scene="res://scenes/tutorial/tutorial.tscn"
+run/main_scene="res://scenes/ui/startup_intro.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/bg_color=Color(0.024, 0.031, 0.067, 1)
+boot_splash/show_image=false
 
 [autoload]
 

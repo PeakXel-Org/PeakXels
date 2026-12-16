@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/observatory_sky.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/system/menus/main/buttons/button_normal.png" id="normal"]
+[ext_resource type="Texture2D" path="res://assets/system/menus/main/buttons/button_hover.png" id="hover"]
+[ext_resource type="Texture2D" path="res://assets/system/menus/main/buttons/button_pressed.png" id="pressed"]
+
+[sub_resource type="StyleBoxTexture" id="normal"]
+texture = ExtResource("normal")
+
+[sub_resource type="StyleBoxTexture" id="hover"]
+texture = ExtResource("hover")
+
+[sub_resource type="StyleBoxTexture" id="pressed"]
+texture = ExtResource("pressed")
+
+[sub_resource type="SystemFont" id="Serif"]
+font_names = PackedStringArray("Georgia", "Noto Serif", "serif")
+font_weight = 700
+
+[sub_resource type="Theme" id="Menu"]
+default_font = SubResource("Serif")
+default_font_size = 34
+Button/colors/font_color = Color(1, 0.87, 0.64, 1)
+Button/colors/font_hover_color = Color(1, 0.96, 0.82, 1)
+Button/colors/font_focus_color = Color(1, 0.96, 0.82, 1)
+Button/styles/normal = SubResource("normal")
+Button/styles/hover = SubResource("hover")
+Button/styles/focus = SubResource("hover")
+Button/styles/pressed = SubResource("pressed")
+
+[node name="MainMenu" instance=ExtResource("1")]
+theme = SubResource("Menu")
+script = ExtResource("2")
+
+[node name="Panel" type="Control" parent="."]
+offset_right = 720.0
+offset_bottom = 640.0
+
+[node name="Choices" type="VBoxContainer" parent="Panel"]
+offset_left = 115.0
+offset_top = 226.0
+offset_right = 605.0
+theme_override_constants/separation = 18
+
+[node name="NewGame" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "New Game"
+
+[node name="Music" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Music On"
+
+[node name="Credits" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Credits"
+
+[node name="Quit" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Quit"
+
+[node name="Team" type="VBoxContainer" parent="Panel"]
+visible = false
+offset_top = 216.0
+offset_right = 720.0
+theme_override_constants/separation = 20
+
+[node name="Names" type="Label" parent="Panel/Team"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.73, 1)
+theme_override_constants/outline_size = 8
+theme_override_constants/line_spacing = 10
+text = "PeakXels\nJoshua Ulimer Demerin\nPaul Andrei Ardiente\nPaul Ian Capanas\nJustine Marie Altar"
+horizontal_alignment = 1
+
+[node name="Back" type="Button" parent="Panel/Team"]
+custom_minimum_size = Vector2(380, 82)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Back"
+
+[connection signal="pressed" from="Panel/Choices/NewGame" to="." method="_start"]
+[connection signal="pressed" from="Panel/Choices/Music" to="." method="_toggle_music"]
+[connection signal="pressed" from="Panel/Choices/Credits" to="." method="_credits" binds=[true]]
+[connection signal="pressed" from="Panel/Choices/Quit" to="." method="_quit"]
+[connection signal="pressed" from="Panel/Team/Back" to="." method="_credits" binds=[false]]
