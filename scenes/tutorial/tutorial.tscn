@@ -1,12 +1,12 @@
 [gd_scene format=4 uid="uid://c0bg0q2rkvg2s"]
 
 [ext_resource type="PackedScene" uid="uid://bofd32lud73yj" path="res://scenes/observatory/observatory_aerial_view.tscn" id="1_g40di"]
-[ext_resource type="Texture2D" uid="uid://dqrmhxemsppnn" path="res://assets/tilesets/tutorial/astrologika_dark_ground_compact.png" id="2_r23bs"]
-[ext_resource type="Texture2D" uid="uid://dfajrgra4epq4" path="res://assets/tilesets/shared/astrologika_dark_grass_16px.png" id="3_pq3l0"]
-[ext_resource type="Texture2D" uid="uid://bpwu6yntf7ql7" path="res://assets/tilesets/tutorial/tall_pines_32x48.png" id="4_g7eoy"]
+[ext_resource type="Texture2D" uid="uid://y5e4o3esarut" path="res://assets/tilesets/tutorial/Astrologika_Dark_Ground_Compact.png" id="2_r23bs"]
+[ext_resource type="Texture2D" uid="uid://del0xa2hr1cuc" path="res://assets/tilesets/shared/Astrologika_Dark_Grass_16px.png" id="3_pq3l0"]
+[ext_resource type="Texture2D" uid="uid://pxuthnoshw0m" path="res://assets/tilesets/tutorial/Tall_Pines_32x48.png" id="4_g7eoy"]
 [ext_resource type="Script" uid="uid://bu2go0qagxqan" path="res://scripts/tutorial/cliff_face.gd" id="CliffFace"]
 [ext_resource type="Shader" uid="uid://b4ht0kwpwcbxr" path="res://assets/shaders/tutorial/cloud_shadows.gdshader" id="CloudShader"]
-[ext_resource type="Script" path="res://scripts/tutorial/observatory_door.gd" id="DoorScript"]
+[ext_resource type="Script" uid="uid://5f1fvhqkgls2" path="res://scripts/tutorial/observatory_door.gd" id="DoorScript"]
 [ext_resource type="Shader" uid="uid://bmv01n7dxkgrv" path="res://assets/shaders/tutorial/overgrown_trail.gdshader" id="GrassGrowth"]
 [ext_resource type="PackedScene" uid="uid://bqdldo7qj3kh1" path="res://scenes/observatory/observatory_interior.tscn" id="Interior"]
 [ext_resource type="PackedScene" uid="uid://dys1d268y83f8" path="res://scenes/player/player_body.tscn" id="PlayerScene"]
@@ -597,10 +597,10 @@ shape = SubResource("SignBase")
 [node name="CloudShadows" type="ColorRect" parent="Environment" unique_id=354740607]
 z_index = 100
 material = SubResource("MovingShade")
-offset_left = -2159.0
-offset_top = -2132.0
-offset_right = 2449.0
-offset_bottom = 1964.0
+offset_left = -2155.0
+offset_top = -2113.0
+offset_right = 2453.0
+offset_bottom = 1983.0
 mouse_filter = 2
 
 [node name="ObservatoryDoor" type="Area2D" parent="Environment" unique_id=1295337987]

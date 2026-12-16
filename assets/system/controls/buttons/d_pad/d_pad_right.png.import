@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0ilbbpeoh6nq"
-path="res://.godot/imported/dpad_hover_north.png-d38e29fa7ce451d261b0206ead941ef5.ctex"
+uid="uid://bw7yvlure5ru7"
+path="res://.godot/imported/d_pad_right.png-e338fbdabbbe88f5791d051b4ff90035.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/system/controls/buttons/DPad/dpad_hover_north.png"
-dest_files=["res://.godot/imported/dpad_hover_north.png-d38e29fa7ce451d261b0206ead941ef5.ctex"]
+source_file="res://assets/system/controls/buttons/d_pad/d_pad_right.png"
+dest_files=["res://.godot/imported/d_pad_right.png-e338fbdabbbe88f5791d051b4ff90035.ctex"]
 
 [params]
 
