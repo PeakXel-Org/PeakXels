@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dys1d268y83f8"]
 
+[ext_resource type="AudioStream" uid="uid://d30y5lwd1k8v8" path="res://assets/audio/sfx/player/walking_sfx/walking_sfx.wav" id="WalkingSound"]
 [ext_resource type="Script" uid="uid://xluca6ef4ptd" path="res://scripts/player/player.gd" id="1_hul50"]
 [ext_resource type="Texture2D" uid="uid://bl1ib430vrbxd" path="res://assets/player/bumping/east/bumping_right_02.png" id="3_0ppvt"]
 [ext_resource type="Texture2D" uid="uid://c33cut1n7q5sa" path="res://assets/player/bumping/east/bumping_right_03.png" id="4_p00u5"]
@@ -241,45 +242,21 @@
 [ext_resource type="Texture2D" uid="uid://4tjbvdmuw4ni" path="res://assets/player/walking/west/walking_left_09.png" id="251_4bpis"]
 [ext_resource type="Texture2D" uid="uid://ewb67vfvew5s" path="res://assets/player/walking/south/walking_south_01.png" id="252_3pwf5"]
 [ext_resource type="Texture2D" uid="uid://drdjqk0bx6mbe" path="res://assets/player/walking/south/walking_south_02.png" id="253_568g1"]
-[ext_resource type="Texture2D" uid="uid://cwvscenlgswxb" path="res://assets/system/controls/buttons/pause_button/pause_button_normal.png" id="253_mn7fw"]
 [ext_resource type="Texture2D" uid="uid://de4vtoacsedqn" path="res://assets/player/walking/south/walking_south_03.png" id="254_hbp5d"]
-[ext_resource type="Texture2D" uid="uid://syk0seec8rn3" path="res://assets/system/controls/buttons/pause_button/pause_button_pressed.png" id="254_honrb"]
-[ext_resource type="Texture2D" uid="uid://cw02yjpiwarwn" path="res://assets/system/menus/pause/panel/pause_pannel_reference.png" id="255_2bsh5"]
+[ext_resource type="PackedScene" path="res://scenes/player/pause_menu.tscn" id="PauseMenu"]
+[ext_resource type="Texture2D" path="res://assets/system/controls/buttons/pause_button/pause_button.svg" id="PauseIcon"]
+[ext_resource type="Texture2D" path="res://assets/system/controls/buttons/pause_button/pause_button_pressed.png" id="PauseDown"]
 [ext_resource type="Script" uid="uid://dqfjbmv2e0j5r" path="res://scripts/player/pause_button.gd" id="255_l3k3d"]
 [ext_resource type="Texture2D" uid="uid://bcd3qjoemxfr0" path="res://assets/player/walking/south/walking_south_04.png" id="255_x2wyy"]
-[ext_resource type="Texture2D" uid="uid://wfj7hmmo3s0a" path="res://assets/system/menus/pause/buttons/resume_normal.png" id="256_0ppvt"]
 [ext_resource type="Texture2D" uid="uid://dfgwyp5me8y5" path="res://assets/player/walking/south/walking_south_05.png" id="256_cmrcb"]
 [ext_resource type="Texture2D" uid="uid://b6054t2petql3" path="res://assets/player/walking/south/walking_south_06.png" id="257_ju7ve"]
-[ext_resource type="Texture2D" uid="uid://cj6ssjaibt525" path="res://assets/system/menus/pause/buttons/resume_pressed.png" id="257_p00u5"]
-[ext_resource type="Texture2D" uid="uid://cn2h1tj7mpi0i" path="res://assets/system/menus/pause/buttons/resume_hover.png" id="258_1i3e2"]
 [ext_resource type="Texture2D" uid="uid://1mwjigbf1wkm" path="res://assets/player/walking/south/walking_south_07.png" id="258_o1pyj"]
-[ext_resource type="Texture2D" uid="uid://bxxj326qovv86" path="res://assets/system/menus/pause/buttons/checkpoint_disabled.png" id="259_0vj4d"]
-[ext_resource type="Texture2D" uid="uid://c6ahaan73dllq" path="res://assets/system/menus/pause/buttons/resume_disabled.png" id="259_eydqp"]
-[ext_resource type="Texture2D" uid="uid://by88pd7jtvms2" path="res://assets/system/menus/pause/buttons/checkpoint_normal.png" id="260_txkuc"]
-[ext_resource type="Texture2D" uid="uid://dyv50sprfovhf" path="res://assets/system/menus/pause/buttons/checkpoint_pressed.png" id="261_k4463"]
-[ext_resource type="Texture2D" uid="uid://f7gpgrl5b24p" path="res://assets/system/menus/pause/buttons/checkpoint_hover.png" id="262_almn3"]
 [ext_resource type="Texture2D" uid="uid://cbxqfl0q2vfty" path="res://assets/player/walking/west/walking_left_02.png" id="262_o435w"]
 [ext_resource type="Texture2D" uid="uid://dach4nddi3ul1" path="res://assets/player/walking/west/walking_left_03.png" id="263_04b8e"]
 [ext_resource type="Texture2D" uid="uid://7eu2e00eso8a" path="res://assets/player/walking/west/walking_left_04.png" id="264_5ljag"]
-[ext_resource type="Texture2D" uid="uid://bl5v0taq7ds1c" path="res://assets/system/menus/pause/buttons/main_menu_normal.png" id="264_kidqk"]
-[ext_resource type="Texture2D" uid="uid://3i3pt04mq7vb" path="res://assets/system/menus/pause/buttons/main_menu_pressed.png" id="265_2bsh5"]
 [ext_resource type="Texture2D" uid="uid://c6b7edkxd0ysc" path="res://assets/player/walking/west/walking_left_05.png" id="265_boohe"]
 [ext_resource type="Texture2D" uid="uid://cckrvc2ywkhso" path="res://assets/player/walking/west/walking_left_06.png" id="266_0mjlj"]
-[ext_resource type="Texture2D" uid="uid://ce6m0khw8e6qy" path="res://assets/system/menus/pause/buttons/main_menu_hover.png" id="266_l3k3d"]
-[ext_resource type="Texture2D" uid="uid://beadprrfsbs2q" path="res://assets/system/menus/pause/buttons/main_menu_disabled.png" id="267_g4yth"]
-[ext_resource type="Texture2D" uid="uid://d1s31jow11t7w" path="res://assets/system/menus/pause/buttons/quit_normal.png" id="268_8uw6q"]
-[ext_resource type="Texture2D" uid="uid://c40h578oxjtru" path="res://assets/system/menus/pause/buttons/quit_pressed.png" id="269_wbi27"]
-[ext_resource type="Texture2D" uid="uid://bblegkbxk7asl" path="res://assets/system/menus/pause/buttons/quit_hover.png" id="270_lg87o"]
 [ext_resource type="PackedScene" uid="uid://c07d46jkiy4gr" path="res://scenes/player/touch_controls.tscn" id="270_s864b"]
-[ext_resource type="Texture2D" uid="uid://dcht034m534xl" path="res://assets/system/menus/pause/buttons/quit_disabled.png" id="271_vwwx3"]
-[ext_resource type="Texture2D" uid="uid://cruneocun57ov" path="res://assets/system/menus/pause/panel/sfx_normal.png" id="272_2bsh5"]
-[ext_resource type="Texture2D" uid="uid://cy0bmhxs55qbt" path="res://assets/system/menus/pause/sound_settings/slider_grabber.png" id="273_eydqp"]
-[ext_resource type="Texture2D" uid="uid://cu5dulg8glkx0" path="res://assets/system/menus/pause/sound_settings/slider_grabber_highlight.png" id="274_txkuc"]
-[ext_resource type="Texture2D" uid="uid://efctnylg8ag8" path="res://assets/system/menus/pause/sound_settings/slider_grabber_disabled.png" id="275_kidqk"]
-[ext_resource type="Texture2D" uid="uid://c1a4ule7k01mw" path="res://assets/system/menus/pause/sound_settings/slider_background.png" id="276_2bsh5"]
-[ext_resource type="Texture2D" uid="uid://kcljpaoijoaj" path="res://assets/system/menus/pause/sound_settings/slider_fill.png" id="277_l3k3d"]
-[ext_resource type="Texture2D" uid="uid://bej5ai1kd3m50" path="res://assets/system/menus/pause/sound_settings/slider_fill_highlight.png" id="278_g4yth"]
-[ext_resource type="Texture2D" uid="uid://bncseouw25osd" path="res://assets/system/menus/pause/buttons/music_normal.png" id="279_l3k3d"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qr0ht"]
 animations = [{
@@ -1133,67 +1110,6 @@ animations = [{
 radius = 16.0
 height = 66.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3ouhj"]
-texture = ExtResource("255_2bsh5")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k4463"]
-content_margin_top = 12.0
-content_margin_bottom = 12.0
-texture = ExtResource("276_2bsh5")
-texture_margin_left = 10.0
-texture_margin_right = 10.0
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_almn3"]
-texture = ExtResource("277_l3k3d")
-texture_margin_left = 10.0
-texture_margin_right = 10.0
-expand_margin_left = 12.0
-expand_margin_right = 12.0
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8uw6q"]
-texture = ExtResource("278_g4yth")
-texture_margin_left = 10.0
-texture_margin_right = 10.0
-expand_margin_left = 12.0
-expand_margin_right = 12.0
-
-[sub_resource type="Animation" id="Animation_l3k3d"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PanelContainer:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0.35),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(576, -500)]
-}
-
-[sub_resource type="Animation" id="Animation_2bsh5"]
-resource_name = "SettingsPanelAnimation"
-length = 0.45
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PanelContainer:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.45),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(576, -1240), Vector2(576, -475)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_l3k3d"]
-_data = {
-&"RESET": SubResource("Animation_l3k3d"),
-&"SettingsPanelAnimation": SubResource("Animation_2bsh5")
-}
-
 [node name="Player" type="CharacterBody2D" unique_id=45043232 groups=["player"]]
 collision_layer = 2
 collision_mask = 5
@@ -1211,143 +1127,28 @@ position = Vector2(8, 40)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_y77s4")
 
+[node name="WalkingSound" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"
+stream = ExtResource("WalkingSound")
+
 [node name="UI" type="CanvasLayer" parent="." unique_id=2145715681]
 
 [node name="TouchControls" parent="UI" unique_id=1861538237 instance=ExtResource("270_s864b")]
 
 [node name="PauseButton" type="TextureButton" parent="UI" unique_id=1976184579]
-offset_left = 1648.0
-offset_top = 16.0
-offset_right = 1776.0
-offset_bottom = 144.0
-texture_normal = ExtResource("253_mn7fw")
-texture_pressed = ExtResource("254_honrb")
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -136.0
+offset_top = 18.0
+offset_right = -24.0
+offset_bottom = 130.0
+ignore_texture_size = true
+stretch_mode = 0
+texture_normal = ExtResource("PauseIcon")
+texture_pressed = ExtResource("PauseDown")
 script = ExtResource("255_l3k3d")
 
-[node name="SettingsPanel" type="Control" parent="UI" unique_id=180016847]
-process_mode = 2
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="ColorRect" type="ColorRect" parent="UI/SettingsPanel" unique_id=999033673]
-layout_mode = 0
-offset_right = 1792.0
-offset_bottom = 800.0
-color = Color(0.16206557, 0.1620656, 0.16206554, 0.5019608)
-
-[node name="PanelContainer" type="PanelContainer" parent="UI/SettingsPanel" unique_id=1155778198]
-layout_mode = 0
-offset_left = 576.0
-offset_top = -500.0
-offset_right = 1070.1997
-offset_bottom = 287.29785
-scale = Vector2(1.4285723, 1.6588386)
-theme_override_styles/panel = SubResource("StyleBoxTexture_3ouhj")
-
-[node name="ButtonArea" type="Control" parent="UI/SettingsPanel/PanelContainer" unique_id=2110436113]
-layout_mode = 2
-
-[node name="ResumeButton" type="TextureButton" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=1173143406]
-layout_mode = 0
-offset_left = 125.299934
-offset_top = 449.71222
-offset_right = 383.29993
-offset_bottom = 500.71222
-scale = Vector2(0.9259099, 0.7242125)
-texture_normal = ExtResource("256_0ppvt")
-texture_pressed = ExtResource("257_p00u5")
-texture_hover = ExtResource("258_1i3e2")
-texture_disabled = ExtResource("259_eydqp")
-
-[node name="ReturnToLastCheckpoint" type="TextureButton" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=620966252]
-layout_mode = 0
-offset_left = 123.89991
-offset_top = 490.70477
-offset_right = 381.8999
-offset_bottom = 548.7048
-scale = Vector2(0.93715024, 0.6166604)
-texture_normal = ExtResource("260_txkuc")
-texture_pressed = ExtResource("261_k4463")
-texture_hover = ExtResource("262_almn3")
-texture_disabled = ExtResource("259_0vj4d")
-
-[node name="ReturnToMainMenu" type="TextureButton" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=402002061]
-layout_mode = 0
-offset_left = 121.79993
-offset_top = 609.4625
-offset_right = 379.79993
-offset_bottom = 665.4625
-scale = Vector2(0.95732284, 0.6034422)
-texture_normal = ExtResource("264_kidqk")
-texture_pressed = ExtResource("265_2bsh5")
-texture_hover = ExtResource("266_l3k3d")
-texture_disabled = ExtResource("267_g4yth")
-
-[node name="QuitGame" type="TextureButton" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=11557544]
-layout_mode = 0
-offset_left = 123.89991
-offset_top = 647.44086
-offset_right = 381.8999
-offset_bottom = 698.44086
-scale = Vector2(0.95299727, 0.69287115)
-texture_normal = ExtResource("268_8uw6q")
-texture_pressed = ExtResource("269_wbi27")
-texture_hover = ExtResource("270_lg87o")
-texture_disabled = ExtResource("271_vwwx3")
-
-[node name="SfxRow" type="TextureRect" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=451851997]
-layout_mode = 0
-offset_left = 125.29992
-offset_top = 567.8672
-offset_right = 703.41064
-offset_bottom = 679.8672
-scale = Vector2(0.4141073, 0.33120018)
-texture = ExtResource("272_2bsh5")
-
-[node name="HSlider" type="HSlider" parent="UI/SettingsPanel/PanelContainer/ButtonArea/SfxRow" unique_id=43969928]
-layout_mode = 0
-offset_left = 273.842
-offset_top = 38.222885
-offset_right = 538.2711
-offset_bottom = 79.59532
-scale = Vector2(0.93970793, 0.96786976)
-theme_override_icons/grabber = ExtResource("273_eydqp")
-theme_override_icons/grabber_highlight = ExtResource("274_txkuc")
-theme_override_icons/grabber_disabled = ExtResource("275_kidqk")
-theme_override_styles/slider = SubResource("StyleBoxTexture_k4463")
-theme_override_styles/grabber_area = SubResource("StyleBoxTexture_almn3")
-theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_8uw6q")
-
-[node name="MusicRow" type="TextureRect" parent="UI/SettingsPanel/PanelContainer/ButtonArea" unique_id=1653539305]
-layout_mode = 0
-offset_left = 124.59994
-offset_top = 528.68317
-offset_right = 770.701
-offset_bottom = 630.81525
-scale = Vector2(0.37269685, 0.3541479)
-texture = ExtResource("279_l3k3d")
-
-[node name="HSlider" type="HSlider" parent="UI/SettingsPanel/PanelContainer/ButtonArea/MusicRow" unique_id=1765636563]
-layout_mode = 0
-offset_left = 309.9033
-offset_top = 32.341736
-offset_right = 597.1815
-offset_bottom = 73.86322
-scale = Vector2(0.94145995, 0.9429004)
-theme_override_icons/grabber = ExtResource("273_eydqp")
-theme_override_icons/grabber_highlight = ExtResource("274_txkuc")
-theme_override_icons/grabber_disabled = ExtResource("275_kidqk")
-theme_override_styles/slider = SubResource("StyleBoxTexture_k4463")
-theme_override_styles/grabber_area = SubResource("StyleBoxTexture_almn3")
-theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_8uw6q")
-
-[node name="SettingsPanelAnimation" type="AnimationPlayer" parent="UI/SettingsPanel/PanelContainer" unique_id=421761308]
-process_mode = 2
-root_node = NodePath("../..")
-libraries/ = SubResource("AnimationLibrary_l3k3d")
-speed_scale = 0.45
+[node name="SettingsPanel" parent="UI" instance=ExtResource("PauseMenu")]
 
 [connection signal="pressed" from="UI/PauseButton" to="UI/PauseButton" method="_on_pause_pressed"]
-[connection signal="pressed" from="UI/SettingsPanel/PanelContainer/ButtonArea/ResumeButton" to="UI/PauseButton" method="_on_resume_button_pressed"]

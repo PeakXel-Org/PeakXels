@@ -597,10 +597,10 @@ shape = SubResource("SignBase")
 [node name="CloudShadows" type="ColorRect" parent="Environment" unique_id=354740607]
 z_index = 100
 material = SubResource("MovingShade")
-offset_left = -2155.0
-offset_top = -2113.0
-offset_right = 2453.0
-offset_bottom = 1983.0
+offset_left = -2205.6665
+offset_top = -2177.0
+offset_right = 2402.3335
+offset_bottom = 1919.0
 mouse_filter = 2
 
 [node name="ObservatoryDoor" type="Area2D" parent="Environment" unique_id=1295337987]
