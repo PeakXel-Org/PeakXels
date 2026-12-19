@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dee3o847iircs"
-path="res://.godot/imported/walking_south_09.png-cc0f044418b97051ff95dbdfe7c191b5.ctex"
+uid="uid://cicslo56i7tlt"
+path="res://.godot/imported/place_tablet_west_21.png-29e84e837ad8be6291679c67d3e3f0bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/walking/south/walking_south_09.png"
-dest_files=["res://.godot/imported/walking_south_09.png-cc0f044418b97051ff95dbdfe7c191b5.ctex"]
+source_file="res://assets/player/placing/placing_tablet/west/place_tablet_west_21.png"
+dest_files=["res://.godot/imported/place_tablet_west_21.png-29e84e837ad8be6291679c67d3e3f0bc.ctex"]
 
 [params]
 

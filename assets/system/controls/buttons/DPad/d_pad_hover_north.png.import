@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d223qacx04h01"
-path="res://.godot/imported/walking_north_09.png-f7531756a4ba011b55b2e1a749537b44.ctex"
+uid="uid://c0ilbbpeoh6nq"
+path="res://.godot/imported/dpad_hover_north.png-d38e29fa7ce451d261b0206ead941ef5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/walking/north/walking_north_09.png"
-dest_files=["res://.godot/imported/walking_north_09.png-f7531756a4ba011b55b2e1a749537b44.ctex"]
+source_file="res://assets/system/controls/buttons/DPad/dpad_hover_north.png"
+dest_files=["res://.godot/imported/dpad_hover_north.png-d38e29fa7ce451d261b0206ead941ef5.ctex"]
 
 [params]
 

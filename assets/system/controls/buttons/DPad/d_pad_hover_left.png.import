@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dn6itnm5pc1v6"
-path="res://.godot/imported/place_tablet_south_00.png-70df0adecfe17fc76d85b2f2e3b738ae.ctex"
+uid="uid://baywb50fb1uef"
+path="res://.godot/imported/dpad_hover_left.png-2fe459cf474ab15f42183ab344026562.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/placing/placing_tablet/south/place_tablet_south_00.png"
-dest_files=["res://.godot/imported/place_tablet_south_00.png-70df0adecfe17fc76d85b2f2e3b738ae.ctex"]
+source_file="res://assets/system/controls/buttons/DPad/dpad_hover_left.png"
+dest_files=["res://.godot/imported/dpad_hover_left.png-2fe459cf474ab15f42183ab344026562.ctex"]
 
 [params]
 

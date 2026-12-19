@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2awsj72psumy"
-path="res://.godot/imported/place_tablet_west_00.png-f862f958938f86f6b03d7903db80a1df.ctex"
+uid="uid://bpl1w36q1tk7v"
+path="res://.godot/imported/place_tablet_east_21.png-357f6d1c2e3809f473ff1df7bd5e0c50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/player/placing/placing_tablet/west/place_tablet_west_00.png"
-dest_files=["res://.godot/imported/place_tablet_west_00.png-f862f958938f86f6b03d7903db80a1df.ctex"]
+source_file="res://assets/player/placing/placing_tablet/east/place_tablet_east_21.png"
+dest_files=["res://.godot/imported/place_tablet_east_21.png-357f6d1c2e3809f473ff1df7bd5e0c50.ctex"]
 
 [params]
 
