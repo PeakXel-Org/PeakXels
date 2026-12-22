@@ -125,3 +125,6 @@ shape = SubResource("RectangleShape2D_htemk")
 
 [node name="MainChallenge" type="Node" parent="." unique_id=1462845381]
 script = ExtResource("23_i6wa7")
+challenge_id = null
+challenge_name = null
+required_sub_challenges = null
