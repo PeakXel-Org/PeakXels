@@ -3,15 +3,24 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0uq2kxul2nd5"
+<<<<<<<< HEAD:assets/system/controls/buttons/DPad/d pad_left.png.import
+path="res://.godot/imported/dpad_left.png-7a1ff2597219566a99ef2e04fdf0afe7.ctex"
+========
 path="res://.godot/imported/d_pad_left.png-6d15d8b6b18650c1638243ef8f2722f1.ctex"
+>>>>>>>> origin/development:assets/player/controls/buttons/d_pad/d_pad_left.png.import
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<<< HEAD:assets/system/controls/buttons/DPad/d pad_left.png.import
+source_file="res://assets/system/controls/buttons/DPad/dpad_left.png"
+dest_files=["res://.godot/imported/dpad_left.png-7a1ff2597219566a99ef2e04fdf0afe7.ctex"]
+========
 source_file="res://assets/player/controls/buttons/d_pad/d_pad_left.png"
 dest_files=["res://.godot/imported/d_pad_left.png-6d15d8b6b18650c1638243ef8f2722f1.ctex"]
+>>>>>>>> origin/development:assets/player/controls/buttons/d_pad/d_pad_left.png.import
 
 [params]
 

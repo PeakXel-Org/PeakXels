@@ -10,27 +10,31 @@
 script = ExtResource("1_3cjnu")
 
 [node name="Up" type="TouchScreenButton" parent="." unique_id=1061195189]
-position = Vector2(168, 552)
-scale = Vector2(0.26923078, 0.2692306)
+position = Vector2(191.99998, 488)
+scale = Vector2(0.38769722, 0.38769215)
 texture_normal = ExtResource("2_w742f")
+texture_pressed = ExtResource("3_00mc5")
 action = "up"
 
 [node name="Down" type="TouchScreenButton" parent="." unique_id=1477606410]
-position = Vector2(168, 664)
-scale = Vector2(0.26923078, 0.269231)
+position = Vector2(192.00002, 664)
+scale = Vector2(0.3876971, 0.38769233)
 texture_normal = ExtResource("3_33kyn")
+texture_pressed = ExtResource("5_vrcs1")
 action = "down"
 
 [node name="Left" type="TouchScreenButton" parent="." unique_id=2110705238]
-position = Vector2(112, 608)
-scale = Vector2(0.26923078, 0.26923102)
+position = Vector2(112, 576)
+scale = Vector2(0.38769722, 0.3876924)
 texture_normal = ExtResource("4_efujf")
+texture_pressed = ExtResource("7_lcm44")
 action = "left"
 
 [node name="Right" type="TouchScreenButton" parent="." unique_id=2040240009]
-position = Vector2(224, 608.00006)
-scale = Vector2(0.26923078, 0.26923102)
+position = Vector2(272, 576)
+scale = Vector2(0.38769722, 0.3876924)
 texture_normal = ExtResource("5_00mc5")
+texture_pressed = ExtResource("9_5c2nh")
 action = "right"
 
 [connection signal="pressed" from="Up" to="." method="_on_up_pressed"]
