@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c38tnwqlinn12"]
+
+[ext_resource type="PackedScene" uid="uid://d32oo3fngqw11" path="res://scenes/system/challenges/main_challenges/main_challenge_base.tscn" id="1_8juvf"]
+
+[node name="MainChallenge" unique_id=14273103 instance=ExtResource("1_8juvf")]
+challenge_id = &"level_05_main"
+challenge_name = "Level 05 - Main Challenge"
