@@ -3,3 +3,5 @@
 [ext_resource type="PackedScene" uid="uid://wqjlhigo6g2c" path="res://scenes/system/challenges/sub_challenge/level_01/sub_challenge_01.tscn" id="1_0b0wn"]
 
 [node name="SubChallengeBase" unique_id=1146325161 instance=ExtResource("1_0b0wn")]
+sub_challenge_id = &"level_01_sub_02"
+sub_challenge_name = "Level 01 - Sub Challenge 02"
