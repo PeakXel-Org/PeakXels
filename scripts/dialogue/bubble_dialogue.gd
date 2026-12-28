@@ -1,5 +1,5 @@
 # Reusable bubble dialogue
-# IMPORTANT: The player should be assigned to the dialogue via the inspector
+# IMPORTANT: The dialogue should be under the player node and the player should be assigned to the dialogue via the inspector
 # How it works: Player interacts with the machine -> dialogue reads the machine state -> outputs proper dialogue
 # To connect: add a @export to the machine and target the "Bubble Dialogue" node
 #			add "dialogue_bubble.show_[type of dialogue]_dialogue(current_machine)" 
