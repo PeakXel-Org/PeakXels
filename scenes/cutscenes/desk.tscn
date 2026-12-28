@@ -1,0 +1,265 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cutscenes/shot.gd" id="shot"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/desk.svg" id="Desk"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glow.tres" id="Lamplight"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glow.tres" id="Halo"]
+[ext_resource type="Texture2D" path="res://assets/intro/astrascope.png" id="Case"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/dial.png" id="dial"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/wine_journal.svg" id="LeftJournal"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/blue_journal.svg" id="RightJournal"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/reaching_hand.svg" id="Hand"]
+
+[ext_resource type="AudioStream" path="res://assets/audio/intro.wav" id="Chime"]
+
+[sub_resource type="Animation" id="Animation_shot"]
+resource_name = "shot"
+length = 5.6
+tracks/0/type = "value"
+tracks/0/path = NodePath("Astrascope/Halo:modulate:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0,2.75,3.14),
+"transitions": PackedFloat32Array(1,1,1),
+"update": 0,
+"values": [0, 0, 0.44]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Astrascope/Case:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0,2.75,3.14),
+"transitions": PackedFloat32Array(1,1,1),
+"update": 0,
+"values": [Color(0.54, 0.52, 0.66, 1), Color(0.54, 0.52, 0.66, 1), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Astrascope/Dial:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(2.75,5.6),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [0, 46]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Astrascope:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [Vector2(0.82, 0.82), Vector2(0.96, 0.96)]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Astrascope:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [-0.08, 0]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("LeftJournal:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = false
+tracks/5/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [Vector2(736, 286), Vector2(294, 286)]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("LeftJournal:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = false
+tracks/6/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [-0.06, -0.27]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("RightJournal:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = false
+tracks/7/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [Vector2(1064, 350), Vector2(1506, 350)]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("RightJournal:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = false
+tracks/8/keys = {
+"times": PackedFloat32Array(0.85,2.55),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [0.06, 0.27]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("Hand:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = false
+tracks/9/keys = {
+"times": PackedFloat32Array(2.1,2.75,2.91,3.6),
+"transitions": PackedFloat32Array(-2,-2,-2,-2),
+"update": 0,
+"values": [Vector2(1280, 820), Vector2(900, 315), Vector2(900, 315), Vector2(1280, 820)]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("Ticking:modulate:a")
+tracks/10/interp = 1
+tracks/10/loop_wrap = false
+tracks/10/keys = {
+"times": PackedFloat32Array(2.7,3),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [1, 0]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("Message:modulate:a")
+tracks/11/interp = 1
+tracks/11/loop_wrap = false
+tracks/11/keys = {
+"times": PackedFloat32Array(3,3.3),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [0, 1]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("Fade:modulate:a")
+tracks/12/interp = 1
+tracks/12/loop_wrap = false
+tracks/12/keys = {
+"times": PackedFloat32Array(0,0.32,5.279999999999999,5.6),
+"transitions": PackedFloat32Array(1,1,1,1),
+"update": 0,
+"values": [1, 0, 0, 1]
+}
+
+tracks/13/type = "audio"
+tracks/13/path = NodePath("Chimes")
+tracks/13/keys = {
+"times": PackedFloat32Array(2.75),
+"clips": [{"stream": ExtResource("Chime"), "start_offset": 4.46, "end_offset": 0.0}]
+}
+
+[sub_resource type="AnimationLibrary" id="Library"]
+_data = {&"shot": SubResource("Animation_shot")}
+
+[node name="Desk" type="Node2D"]
+script = ExtResource("shot")
+
+[node name="Desk" type="Sprite2D" parent="."]
+position = Vector2(900, 400)
+scale = Vector2(1, 1)
+texture = ExtResource("Desk")
+
+[node name="Lamplight" type="Sprite2D" parent="."]
+metadata/_edit_lock_ = true
+position = Vector2(1330, 170)
+scale = Vector2(5.1953125, 4.4921875)
+texture = ExtResource("Lamplight")
+modulate = Color(1, 0.55, 0.18, 0.32)
+
+[node name="Astrascope" type="Node2D" parent="."]
+position = Vector2(900, 315)
+
+[node name="Halo" type="Sprite2D" parent="Astrascope"]
+metadata/_edit_lock_ = true
+position = Vector2(0, 0)
+scale = Vector2(4.53125, 3.18359375)
+texture = ExtResource("Halo")
+modulate = Color(0.18, 0.52, 0.83, 0.44)
+
+[node name="Case" type="Sprite2D" parent="Astrascope"]
+position = Vector2(0, 0)
+scale = Vector2(0.430622009569378, 0.4250797024442083)
+texture = ExtResource("Case")
+
+[node name="Dial" type="Sprite2D" parent="Astrascope"]
+scale = Vector2(0.86, 0.86)
+texture = ExtResource("dial")
+hframes = 6
+vframes = 8
+
+[node name="LeftJournal" type="Sprite2D" parent="."]
+position = Vector2(736, 286)
+scale = Vector2(1, 1)
+texture = ExtResource("LeftJournal")
+rotation = -0.06
+
+[node name="RightJournal" type="Sprite2D" parent="."]
+position = Vector2(1064, 350)
+scale = Vector2(1, 1)
+texture = ExtResource("RightJournal")
+rotation = 0.06
+
+[node name="Hand" type="Sprite2D" parent="."]
+position = Vector2(1280, 820)
+scale = Vector2(1, 1)
+texture = ExtResource("Hand")
+offset = Vector2(33, 332)
+rotation = -0.58
+
+[node name="SubtitleBar" type="ColorRect" parent="."]
+offset_left = 0
+offset_top = 665
+offset_right = 1800
+offset_bottom = 800
+mouse_filter = 2
+color = Color(0.024, 0.031, 0.067, 0.94)
+
+[node name="Ticking" type="Label" parent="."]
+offset_left = 0
+offset_top = 663
+offset_right = 1800
+offset_bottom = 798
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.74, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.02, 0.05, 0.9)
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 43
+text = "Something was ticking beneath her journals."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Label" parent="."]
+modulate = Color(1,1,1,0)
+offset_left = 0
+offset_top = 663
+offset_right = 1800
+offset_bottom = 798
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.74, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.02, 0.05, 0.9)
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 43
+text = "Grandma had left me one last message."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Fade" type="ColorRect" parent="."]
+metadata/_edit_lock_ = true
+offset_left = 0
+offset_top = 0
+offset_right = 1800
+offset_bottom = 800
+mouse_filter = 2
+color = Color(0.024, 0.031, 0.067, 1)
+modulate = Color(1, 1, 1, 0)
+
+[node name="Chimes" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library")}

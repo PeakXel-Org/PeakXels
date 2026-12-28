@@ -1,13 +1,30 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://c0g1o4gi4ka83"]
 
-[ext_resource type="Script" path="res://scripts/ui/startup_intro.gd" id="1"]
-[ext_resource type="AudioStream" path="res://assets/audio/intro.wav" id="2"]
-
+[ext_resource type="Script" uid="uid://dqfso80b452hy" path="res://scripts/ui/startup_intro.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://cf4ke0rx66vsk" path="res://assets/audio/intro.wav" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/ui/cinematic.tscn" id="3"]
 
-[node name="StartupIntro" instance=ExtResource("3")]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/team.tscn" id="team"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/town.tscn" id="town"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/astrascope.tscn" id="astrascope"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/title.tscn" id="title"]
+
+[node name="StartupIntro" unique_id=27747170 instance=ExtResource("3")]
 script = ExtResource("1")
 next_scene = "res://scenes/ui/main_menu.tscn"
 
-[node name="Chimes" type="AudioStreamPlayer" parent="."]
+[node name="Chimes" type="AudioStreamPlayer" parent="." index="1" unique_id=827806892]
 stream = ExtResource("2")
+
+[node name="Shots" type="Node2D" parent="."]
+
+[node name="Team" parent="Shots" instance=ExtResource("team")]
+
+[node name="Town" parent="Shots" instance=ExtResource("town")]
+visible = false
+
+[node name="Astrascope" parent="Shots" instance=ExtResource("astrascope")]
+visible = false
+
+[node name="Title" parent="Shots" instance=ExtResource("title")]
+visible = false

@@ -1,0 +1,179 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cutscenes/shot.gd" id="shot"]
+[ext_resource type="Texture2D" path="res://assets/intro/study_top_down.png" id="Background"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glow.tres" id="Lamp"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_01.png" id="walk0"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_02.png" id="walk1"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_03.png" id="walk2"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_04.png" id="walk3"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_05.png" id="walk4"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_06.png" id="walk5"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_07.png" id="walk6"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_08.png" id="walk7"]
+[ext_resource type="Texture2D" path="res://assets/player/walking/east/walking_right_09.png" id="walk8"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glint.svg" id="JournalGlint"]
+
+[sub_resource type="SpriteFrames" id="Walk"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("walk0")},
+{"duration": 1.0, "texture": ExtResource("walk1")},
+{"duration": 1.0, "texture": ExtResource("walk2")},
+{"duration": 1.0, "texture": ExtResource("walk3")},
+{"duration": 1.0, "texture": ExtResource("walk4")},
+{"duration": 1.0, "texture": ExtResource("walk5")},
+{"duration": 1.0, "texture": ExtResource("walk6")},
+{"duration": 1.0, "texture": ExtResource("walk7")},
+{"duration": 1.0, "texture": ExtResource("walk8")}], "loop": true, "name": &"east", "speed": 10.0}]
+
+[sub_resource type="Animation" id="Animation_shot"]
+resource_name = "shot"
+length = 4
+tracks/0/type = "value"
+tracks/0/path = NodePath("Framing:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0,4),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.06, 1.06)]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Framing:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0,4),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-105.84, -24.96)]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Framing/Lamp:modulate:a")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(0,0.25,0.5,0.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3,3.25,3.5,3.75,4),
+"transitions": PackedFloat32Array(1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1),
+"update": 0,
+"values": [0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29, 0.42, 0.29]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Framing/Player:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0.15, 0.25, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 0.95, 1.05, 1.15, 1.25, 1.35, 1.45, 1.55, 1.65, 1.75, 1.85, 1.95, 2.05, 2.15, 2.25, 2.35, 2.45, 2.55, 2.65, 2.75, 2.85),
+"transitions": PackedFloat32Array(1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8, 0, 1, 2, 3, 4, 5, 6, 7, 8, 0]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Framing/Player:position")
+tracks/4/interp = 2
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0.15, 0.5, 2.4, 2.85),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(360, 510), Vector2(408, 510), Vector2(973, 510), Vector2(1040, 510)]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Framing/JournalGlint:modulate:a")
+tracks/5/interp = 1
+tracks/5/loop_wrap = false
+tracks/5/keys = {
+"times": PackedFloat32Array(2.6,3.2),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [0, 1]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Framing/JournalGlint:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = false
+tracks/6/keys = {
+"times": PackedFloat32Array(2.6,3.2,3.55,4),
+"transitions": PackedFloat32Array(-2,-2,-2,-2),
+"update": 0,
+"values": [Vector2(0.22, 0.22), Vector2(0.66, 0.66), Vector2(0.27, 0.27), Vector2(0.55, 0.55)]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("Fade:modulate:a")
+tracks/7/interp = 1
+tracks/7/loop_wrap = false
+tracks/7/keys = {
+"times": PackedFloat32Array(0,0.4,3.68,4),
+"transitions": PackedFloat32Array(1,1,1,1),
+"update": 0,
+"values": [1, 0, 0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="Library"]
+_data = {&"shot": SubResource("Animation_shot")}
+
+[node name="Study" type="Node2D"]
+script = ExtResource("shot")
+
+[node name="Framing" type="Node2D" parent="."]
+
+[node name="Background" type="Sprite2D" parent="Framing"]
+texture_filter = 1
+position = Vector2(900, 400)
+scale = Vector2(0.96256685, 0.96256685)
+texture = ExtResource("Background")
+
+[node name="Lamp" type="Sprite2D" parent="Framing"]
+metadata/_edit_lock_ = true
+position = Vector2(1406, 330)
+scale = Vector2(1.6015625, 1.6015625)
+texture = ExtResource("Lamp")
+modulate = Color(1, 0.62, 0.19, 0.35)
+
+[node name="Player" type="AnimatedSprite2D" parent="Framing"]
+position = Vector2(360, 510)
+scale = Vector2(2.15, 2.15)
+offset = Vector2(0, -56)
+sprite_frames = SubResource("Walk")
+animation = &"east"
+texture_filter = 1
+
+[node name="JournalGlint" type="Sprite2D" parent="Framing"]
+position = Vector2(1209, 357)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("JournalGlint")
+
+[node name="SubtitleBar" type="ColorRect" parent="."]
+offset_left = 0
+offset_top = 665
+offset_right = 1800
+offset_bottom = 800
+mouse_filter = 2
+color = Color(0.024, 0.031, 0.067, 0.94)
+
+[node name="Narration" type="Label" parent="."]
+offset_left = 0
+offset_top = 663
+offset_right = 1800
+offset_bottom = 798
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.74, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.02, 0.05, 0.9)
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 43
+text = "After Grandma's funeral, I went back to her study."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Fade" type="ColorRect" parent="."]
+metadata/_edit_lock_ = true
+offset_left = 0
+offset_top = 0
+offset_right = 1800
+offset_bottom = 800
+mouse_filter = 2
+color = Color(0.024, 0.031, 0.067, 1)
+modulate = Color(1, 1, 1, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library")}

@@ -1,9 +1,18 @@
 [gd_scene format=3]
 
 [ext_resource type="AudioStream" path="res://assets/audio/music/under_the_brass_dome.ogg" id="Theme"]
+[ext_resource type="Script" path="res://scripts/audio/audio_settings.gd" id="Settings"]
 
 [node name="BackgroundMusic" type="AudioStreamPlayer"]
 process_mode = 3
 stream = ExtResource("Theme")
 volume_db = -8.0
 autoplay = true
+bus = &"Music"
+script = ExtResource("Settings")
+
+[node name="SaveDelay" type="Timer" parent="."]
+wait_time = 0.35
+one_shot = true
+
+[connection signal="timeout" from="SaveDelay" to="." method="_save"]

@@ -1,13 +1,27 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://73pxh8t06w56"]
 
-[ext_resource type="Script" path="res://scripts/ui/discovery.gd" id="1"]
-[ext_resource type="AudioStream" path="res://assets/audio/intro.wav" id="2"]
-
+[ext_resource type="Script" uid="uid://bnn80oipev0q6" path="res://scripts/ui/discovery.gd" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/ui/cinematic.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/blackout.tscn" id="blackout"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/desk.tscn" id="desk"]
+[ext_resource type="AudioStream" uid="uid://cpff0pyy036ru" path="res://assets/audio/last_light.wav" id="LastLight"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/study.tscn" id="study"]
 
-[node name="Discovery" instance=ExtResource("3")]
+[node name="Discovery" unique_id=828186069 instance=ExtResource("3")]
 script = ExtResource("1")
 next_scene = "res://scenes/tutorial/tutorial.tscn"
 
-[node name="Chimes" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("2")
+[node name="LastLight" type="AudioStreamPlayer" parent="." index="1" unique_id=42733629]
+stream = ExtResource("LastLight")
+autoplay = true
+bus = &"SFX"
+
+[node name="Shots" type="Node2D" parent="." index="2" unique_id=1358054589]
+
+[node name="Study" parent="Shots" index="0" unique_id=1722938984 instance=ExtResource("study")]
+
+[node name="Desk" parent="Shots" index="1" unique_id=15840255 instance=ExtResource("desk")]
+visible = false
+
+[node name="Blackout" parent="Shots" index="2" unique_id=1432878223 instance=ExtResource("blackout")]
+visible = false

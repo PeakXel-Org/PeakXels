@@ -1,0 +1,88 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/tutorial/tutorial.tscn" id="Map"]
+[ext_resource type="PackedScene" path="res://scenes/tutorial/arrival.tscn" id="Overlay"]
+
+[sub_resource type="Animation" id="Approach"]
+resource_name = "arrival"
+length = 6.8
+tracks/0/type = "value"
+tracks/0/path = NodePath("Environment/TutorialOverview:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.4, 2.15, 3.2, 4.3, 5.25, 6.35, 6.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(438, -531), Vector2(438, -348), Vector2(438, -299), Vector2(438, -206), Vector2(441, -25), Vector2(487, 267), Vector2(530, 525), Vector2(533, 545)]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Environment/TutorialOverview:zoom")
+tracks/1/interp = 2
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.4, 2.15, 3.2, 4.3, 5.25, 6.35, 6.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.89, 0.89), Vector2(0.55, 0.55), Vector2(0.52, 0.52), Vector2(0.79, 0.79), Vector2(1.25, 1.25), Vector2(1.83, 1.83), Vector2(2.46, 2.46), Vector2(2.5, 2.5)]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Arrival/View:trail")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(4.3,6.8),
+"transitions": PackedFloat32Array(-2,-2),
+"update": 0,
+"values": [0, 1]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Arrival/View/Hint:modulate:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(1.35,2.1,5.5,6.15),
+"transitions": PackedFloat32Array(1,1,1,1),
+"update": 0,
+"values": [0, 1, 1, 0]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Arrival/View/Curtain:modulate:a")
+tracks/4/interp = 1
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0,0.55),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [1, 0]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Arrival/View/TopBar:modulate:a")
+tracks/5/interp = 1
+tracks/5/loop_wrap = false
+tracks/5/keys = {
+"times": PackedFloat32Array(5.6,6.8),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [1, 0]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Arrival/View/BottomBar:modulate:a")
+tracks/6/interp = 1
+tracks/6/loop_wrap = false
+tracks/6/keys = {
+"times": PackedFloat32Array(5.6,6.8),
+"transitions": PackedFloat32Array(1,1),
+"update": 0,
+"values": [1, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="Library"]
+_data = {&"arrival": SubResource("Approach")}
+
+[node name="Tutorial" instance=ExtResource("Map")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library")}
+
+[node name="Arrival" parent="." instance=ExtResource("Overlay")]
