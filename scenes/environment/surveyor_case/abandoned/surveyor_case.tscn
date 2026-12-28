@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bebgmwnsee4as"]
+
+[ext_resource type="Texture2D" uid="uid://ce5ik7d6mq6w0" path="res://assets/sprites/environment/surveyor_case/abandoned/surveyor_case.png" id="1_sprite"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_base"]
+
+[node name="Node2D" type="Node2D" unique_id=298146581]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=233354415]
+physics_material_override = SubResource("PhysicsMaterial_base")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=186231416]
+texture_filter = 1
+texture = ExtResource("1_sprite")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=43723618]
+polygon = PackedVector2Array(42, -45, -42, -45, -44, -44, -45, -43, -46, -42, -47, -41, -48, -39, -48, -36, -49, -36, -49, -29, -48, -21, -47, -16, -46, -12, -46, -8, -47, -6, -47, 13, -48, 13, -48, 37, -47, 39, -46, 41, -45, 43, -43, 44, -35, 44, -34, 42, -34, 41, 34, 41, 34, 42, 35, 43, 37, 44, 43, 44, 45, 43, 46, 42, 47, 41, 48, 38, 49, 34, 49, 26, 48, 26, 48, 8, 47, 8, 47, -6, 46, -8, 46, -16, 47, -16, 48, -22, 49, -29, 49, -36, 48, -39, 47, -41, 46, -42, 45, -43, 44, -44)

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://jnhw8wv3mbss"]
+
+[ext_resource type="Texture2D" uid="uid://dvmwaj6jop3lt" path="res://assets/sprites/environment/telescope_case/restored/telescope_case.png" id="1_sprite"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_base"]
+
+[node name="Node2D" type="Node2D" unique_id=1361815771]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=96640202]
+physics_material_override = SubResource("PhysicsMaterial_base")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=754192068]
+texture_filter = 1
+texture = ExtResource("1_sprite")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=518842608]
+polygon = PackedVector2Array(-32, -46, -39, -46, -41, -45, -43, -44, -44, -43, -45, -41, -46, -38, -46, -28, -45, -16, -44, -12, -44, -9, -45, -7, -46, 1, -46, 18, -47, 18, -47, 29, -46, 40, -45, 42, -44, 43, -43, 44, -41, 45, -34, 45, -12, 45, 12, 45, 34, 45, 41, 45, 43, 44, 44, 43, 45, 41, 46, 40, 46, 28, 47, 28, 47, 20, 46, 20, 46, 6, 45, -6, 44, -9, 44, -12, 45, -14, 46, -29, 46, -40, 45, -42, 44, -43, 43, -44, 42, -45, 40, -46, 33, -46, -8, -46, -8, -45, -32, -45)

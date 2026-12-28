@@ -42,6 +42,7 @@ func _play_walk(animation: StringName) -> void:
 	if last_walk_frame != -1:
 		sprite.set_frame_and_progress(frame, progress)
 
+# player directions 
 func player_movement() -> void:
 	if Input.is_action_pressed("up"):
 		velocity = Vector2.UP * Speed

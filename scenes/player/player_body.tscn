@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://dys1d268y83f8"]
 
-[ext_resource type="AudioStream" uid="uid://d30y5lwd1k8v8" path="res://assets/audio/sfx/player/walking_sfx/walking_sfx.wav" id="WalkingSound"]
 [ext_resource type="Script" uid="uid://xluca6ef4ptd" path="res://scripts/player/player.gd" id="1_hul50"]
 [ext_resource type="Texture2D" uid="uid://bl1ib430vrbxd" path="res://assets/player/bumping/east/bumping_right_02.png" id="3_0ppvt"]
 [ext_resource type="Texture2D" uid="uid://c33cut1n7q5sa" path="res://assets/player/bumping/east/bumping_right_03.png" id="4_p00u5"]
@@ -243,9 +242,6 @@
 [ext_resource type="Texture2D" uid="uid://ewb67vfvew5s" path="res://assets/player/walking/south/walking_south_01.png" id="252_3pwf5"]
 [ext_resource type="Texture2D" uid="uid://drdjqk0bx6mbe" path="res://assets/player/walking/south/walking_south_02.png" id="253_568g1"]
 [ext_resource type="Texture2D" uid="uid://de4vtoacsedqn" path="res://assets/player/walking/south/walking_south_03.png" id="254_hbp5d"]
-[ext_resource type="PackedScene" path="res://scenes/player/pause_menu.tscn" id="PauseMenu"]
-[ext_resource type="Texture2D" path="res://assets/system/controls/buttons/pause_button/pause_button.svg" id="PauseIcon"]
-[ext_resource type="Texture2D" path="res://assets/system/controls/buttons/pause_button/pause_button_pressed.png" id="PauseDown"]
 [ext_resource type="Script" uid="uid://dqfjbmv2e0j5r" path="res://scripts/player/pause_button.gd" id="255_l3k3d"]
 [ext_resource type="Texture2D" uid="uid://bcd3qjoemxfr0" path="res://assets/player/walking/south/walking_south_04.png" id="255_x2wyy"]
 [ext_resource type="Texture2D" uid="uid://dfgwyp5me8y5" path="res://assets/player/walking/south/walking_south_05.png" id="256_cmrcb"]
@@ -257,6 +253,10 @@
 [ext_resource type="Texture2D" uid="uid://c6b7edkxd0ysc" path="res://assets/player/walking/west/walking_left_05.png" id="265_boohe"]
 [ext_resource type="Texture2D" uid="uid://cckrvc2ywkhso" path="res://assets/player/walking/west/walking_left_06.png" id="266_0mjlj"]
 [ext_resource type="PackedScene" uid="uid://c07d46jkiy4gr" path="res://scenes/player/touch_controls.tscn" id="270_s864b"]
+[ext_resource type="Texture2D" uid="uid://syk0seec8rn3" path="res://assets/system/controls/buttons/pause_button/pause_button_pressed.png" id="PauseDown"]
+[ext_resource type="Texture2D" uid="uid://i1os36ymqcc3" path="res://assets/system/controls/buttons/pause_button/pause_button.svg" id="PauseIcon"]
+[ext_resource type="PackedScene" uid="uid://5u6f36s8wk3s" path="res://scenes/player/pause_menu.tscn" id="PauseMenu"]
+[ext_resource type="AudioStream" uid="uid://d30y5lwd1k8v8" path="res://assets/audio/sfx/player/walking_sfx/walking_sfx.wav" id="WalkingSound"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qr0ht"]
 animations = [{
@@ -1127,9 +1127,9 @@ position = Vector2(8, 40)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_y77s4")
 
-[node name="WalkingSound" type="AudioStreamPlayer" parent="."]
-bus = &"SFX"
+[node name="WalkingSound" type="AudioStreamPlayer" parent="." unique_id=844893824]
 stream = ExtResource("WalkingSound")
+bus = &"SFX"
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=2145715681]
 
@@ -1143,12 +1143,12 @@ offset_left = -136.0
 offset_top = 18.0
 offset_right = -24.0
 offset_bottom = 130.0
-ignore_texture_size = true
-stretch_mode = 0
 texture_normal = ExtResource("PauseIcon")
 texture_pressed = ExtResource("PauseDown")
+ignore_texture_size = true
+stretch_mode = 0
 script = ExtResource("255_l3k3d")
 
-[node name="SettingsPanel" parent="UI" instance=ExtResource("PauseMenu")]
+[node name="SettingsPanel" parent="UI" unique_id=2095057019 instance=ExtResource("PauseMenu")]
 
 [connection signal="pressed" from="UI/PauseButton" to="UI/PauseButton" method="_on_pause_pressed"]

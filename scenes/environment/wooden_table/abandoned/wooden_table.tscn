@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://6k8u8t52w1he"]
+
+[ext_resource type="Texture2D" uid="uid://do0pow7hcrnl0" path="res://assets/sprites/environment/wooden_table/abandoned/wooden_table.png" id="1_sprite"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_base"]
+
+[node name="Node2D" type="Node2D" unique_id=761888029]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1345172374]
+physics_material_override = SubResource("PhysicsMaterial_base")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1044107148]
+texture_filter = 1
+texture = ExtResource("1_sprite")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=512601395]
+polygon = PackedVector2Array(71, -59, -71, -59, -73, -58, -73, -57, -75, -57, -76, -56, -77, -53, -77, -50, -78, -50, -78, -25, -79, -25, -79, 0, -80, 0, -80, 15, -79, 17, -77, 19, -75, 21, -74, 22, -73, 22, -73, 41, -74, 41, -74, 51, -73, 53, -72, 55, -71, 57, -70, 58, -68, 59, -58, 59, -57, 58, -55, 56, -54, 53, -53, 51, -53, 41, -52, 41, -52, 37, -51, 37, -51, 32, -50, 32, -49, 31, -49, 30, 48, 30, 48, 33, 49, 33, 49, 34, 50, 34, 50, 36, 51, 36, 51, 38, 52, 38, 52, 42, 53, 42, 53, 51, 54, 54, 55, 56, 56, 57, 57, 58, 58, 59, 67, 59, 69, 58, 70, 57, 71, 56, 72, 53, 73, 51, 73, 41, 73, 21, 75, 21, 75, 20, 76, 20, 76, 19, 77, 19, 77, 18, 78, 18, 78, 17, 79, 17, 79, 15, 79, 14, 80, 14, 80, 1, 79, 1, 79, -17, 78, -17, 78, -40, 77, -40, 77, -53, 76, -55, 75, -56, 74, -57, 73, -58, 71, -58)
