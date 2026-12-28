@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d32oo3fngqw11"]
+
+[ext_resource type="Script" uid="uid://ogisoykk5jja" path="res://scripts/system/challenges/main_challenge.gd" id="1_rhday"]
+
+[node name="MainChallenge" type="Node" unique_id=14273103]
+script = ExtResource("1_rhday")
