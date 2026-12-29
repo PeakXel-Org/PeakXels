@@ -1,7 +1,16 @@
 [gd_scene format=3 uid="uid://c38tnwqlinn12"]
 
 [ext_resource type="PackedScene" uid="uid://d32oo3fngqw11" path="res://scenes/system/challenges/main_challenges/main_challenge_base.tscn" id="1_8juvf"]
+[ext_resource type="PackedScene" uid="uid://cbrwd3h5tpfrv" path="res://scenes/system/challenges/sub_challenge/level_05/sub_challenge_01.tscn" id="2_gfr6b"]
+[ext_resource type="PackedScene" uid="uid://biq37q6dx6e6u" path="res://scenes/system/challenges/sub_challenge/level_05/sub_challenge_02.tscn" id="3_ytokp"]
+[ext_resource type="PackedScene" uid="uid://c83lufc5c8i32" path="res://scenes/system/challenges/sub_challenge/level_05/sub_challenge_03.tscn" id="4_84j1f"]
 
 [node name="MainChallenge" unique_id=14273103 instance=ExtResource("1_8juvf")]
 challenge_id = &"level_05_main"
 challenge_name = "Level 05 - Main Challenge"
+
+[node name="SubChallengeBase" parent="." index="0" unique_id=1146325161 instance=ExtResource("2_gfr6b")]
+
+[node name="SubChallengeBase2" parent="." index="1" unique_id=1341557293 instance=ExtResource("3_ytokp")]
+
+[node name="SubChallengeBase3" parent="." index="2" unique_id=992017171 instance=ExtResource("4_84j1f")]
