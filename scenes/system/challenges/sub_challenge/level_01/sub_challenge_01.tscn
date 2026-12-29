@@ -4,4 +4,4 @@
 
 [node name="SubChallengeBase" unique_id=1146325161 instance=ExtResource("1_mnf45")]
 sub_challenge_id = &"level_01_sub_01"
-sub_challenge_name = "Level 01 - Sub Challenge 01"
+sub_challenge_name = "Level 01 Sub-Challenge 01"

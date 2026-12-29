@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c83lufc5c8i32"]
+
+[ext_resource type="PackedScene" uid="uid://d132fetbib5me" path="res://scenes/system/challenges/sub_challenge/sub_challenge_base.tscn" id="1_i8gyb"]
+
+[node name="SubChallengeBase" unique_id=1146325161 instance=ExtResource("1_i8gyb")]
+sub_challenge_id = &"level_05_sub_03"
+sub_challenge_name = "Level 05 Sub-Challenge 03"
