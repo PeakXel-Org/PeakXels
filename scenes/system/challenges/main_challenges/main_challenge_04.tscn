@@ -7,7 +7,8 @@
 [node name="MainChallenge" unique_id=14273103 instance=ExtResource("1_nadic")]
 challenge_id = &"level_04_main"
 challenge_name = "Level 04 - Main Challenge"
+required_sub_challenges = Array[StringName]([&"level_04_sub_01", &"level_04_sub_02"])
 
-[node name="SubChallengeBase" parent="." index="0" unique_id=1146325161 instance=ExtResource("2_okelq")]
+[node name="SubChallenge_01" parent="." index="0" unique_id=1146325161 instance=ExtResource("2_okelq")]
 
-[node name="SubChallengeBase2" parent="." index="1" unique_id=1800735110 instance=ExtResource("3_ythom")]
+[node name="SubChallenge_02" parent="." index="1" unique_id=1800735110 instance=ExtResource("3_ythom")]
