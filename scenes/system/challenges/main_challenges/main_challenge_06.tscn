@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d3nidaudib0xq"]
+
+[ext_resource type="PackedScene" uid="uid://d32oo3fngqw11" path="res://scenes/system/challenges/main_challenges/main_challenge_base.tscn" id="1_i1nri"]
+[ext_resource type="PackedScene" uid="uid://q37216t3giye" path="res://scenes/system/challenges/sub_challenge/level_06/sub_challenge_01.tscn" id="2_pggpl"]
+[ext_resource type="PackedScene" uid="uid://34vi82hm0pn1" path="res://scenes/system/challenges/sub_challenge/level_06/sub_challenge_02.tscn" id="3_2q71g"]
+[ext_resource type="PackedScene" uid="uid://ce0h60xo3ta4t" path="res://scenes/system/challenges/sub_challenge/level_06/sub_challenge_03.tscn" id="4_0smi6"]
+[ext_resource type="PackedScene" uid="uid://bnx6av7t5ehe4" path="res://scenes/system/challenges/sub_challenge/level_06/sub_challenge_04.tscn" id="5_tg1b2"]
+
+[node name="MainChallenge" unique_id=14273103 instance=ExtResource("1_i1nri")]
+challenge_id = &"level_06_main"
+challenge_name = "Level 06 - Main Challenge"
+required_sub_challenges = Array[StringName]([&"level_06_sub_01", &"level_06_sub_02", &"level_06_sub_03", &"level_06_sub_04"])
+
+[node name="SubChallenge_01" parent="." index="0" unique_id=1146325161 instance=ExtResource("2_pggpl")]
+
+[node name="SubChallenge_02" parent="." index="1" unique_id=1435153837 instance=ExtResource("3_2q71g")]
+
+[node name="SubChallenge_03" parent="." index="2" unique_id=348489355 instance=ExtResource("4_0smi6")]
+
+[node name="SubChallenge_04" parent="." index="3" unique_id=1194716729 instance=ExtResource("5_tg1b2")]

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c2ipx8y8h0yea"]
+
+[ext_resource type="PackedScene" uid="uid://d32oo3fngqw11" path="res://scenes/system/challenges/main_challenges/main_challenge_base.tscn" id="1_1f378"]
+[ext_resource type="PackedScene" uid="uid://pk8liktbada5" path="res://scenes/system/challenges/sub_challenge/level_02/sub_challenge_01.tscn" id="2_jqdoo"]
+
+[node name="MainChallenge" unique_id=14273103 instance=ExtResource("1_1f378")]
+challenge_id = &"level_02_main"
+challenge_name = "Level 02 - Main Challenge"
+required_sub_challenges = Array[StringName]([&"level_02_sub_01"])
+
+[node name="SubChallenge_01" parent="." index="0" unique_id=1146325161 instance=ExtResource("2_jqdoo")]

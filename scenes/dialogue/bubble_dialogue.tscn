@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cxlpa2c26wko3"]
+
+[ext_resource type="Script" uid="uid://d2b1pwkte0be4" path="res://scripts/dialogue/bubble_dialogue.gd" id="1_sxqv1"]
+[ext_resource type="Texture2D" uid="uid://cm2kmh45jxmq1" path="res://assets/dialogue/bubble/box_body_left.png" id="2_goc31"]
+[ext_resource type="Texture2D" uid="uid://dda8w2j04kv5g" path="res://assets/dialogue/bubble/box_arrow.png" id="2_sxqv1"]
+[ext_resource type="FontFile" uid="uid://todxq64oim67" path="res://assets/dialogue/font/pixelon/Pixelon.ttf" id="3_paniu"]
+[ext_resource type="Texture2D" uid="uid://bcia6f66tnwo8" path="res://assets/dialogue/bubble/box_body_center.png" id="3_q5wsl"]
+[ext_resource type="Texture2D" uid="uid://cxfbliccgcnit" path="res://assets/dialogue/bubble/box_body _right.png" id="4_paniu"]
+
+[node name="BubbleDialogue" type="Node2D" unique_id=1447625200]
+z_index = 3
+scale = Vector2(0.1, 0.1)
+script = ExtResource("1_sxqv1")
+
+[node name="BoxBody" type="Node2D" parent="." unique_id=188577315]
+
+[node name="Left" type="Sprite2D" parent="BoxBody" unique_id=906714277]
+position = Vector2(49.999996, 109.99999)
+texture = ExtResource("2_goc31")
+
+[node name="ScriptText" type="Label" parent="BoxBody" unique_id=1766780785]
+offset_left = 180.0
+offset_top = 110.0
+offset_right = 625.0
+offset_bottom = 232.00003
+theme_override_colors/font_color = Color(0.21960784, 0.14117648, 0.08627451, 1)
+theme_override_fonts/font = ExtResource("3_paniu")
+theme_override_font_sizes/font_size = 90
+text = "Text"
+
+[node name="Center" type="Sprite2D" parent="BoxBody" unique_id=1105368943]
+position = Vector2(100, 110)
+texture = ExtResource("3_q5wsl")
+
+[node name="Right" type="Sprite2D" parent="BoxBody" unique_id=800036839]
+position = Vector2(149.99998, 109.99999)
+texture = ExtResource("4_paniu")
+
+[node name="BoxArrow" type="Sprite2D" parent="." unique_id=711527142]
+position = Vector2(19.118164, 39.000004)
+scale = Vector2(1.071, 1)
+texture = ExtResource("2_sxqv1")

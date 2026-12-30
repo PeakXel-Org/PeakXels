@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://bmaokvghw0gnm"]
 
 [ext_resource type="PackedScene" uid="uid://b7twmv304ixb5" path="res://scenes/objects/machines/machine_base.tscn" id="1_mivt8"]
+[ext_resource type="PackedScene" uid="uid://haktknefh2kg" path="res://scenes/system/challenges/main_challenges/main_challenge_04.tscn" id="2_pf6oy"]
 
 [node name="Machine" unique_id=1783957595 instance=ExtResource("1_mivt8")]
+
+[node name="MainChallenge" parent="." index="3" unique_id=14273103 instance=ExtResource("2_pf6oy")]
