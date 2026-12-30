@@ -1,6 +1,6 @@
 
 class_name SubChallenge
-extends Node
+extends Node2D
 
 
 # Sub-Challenge lifecycle
