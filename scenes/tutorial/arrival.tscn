@@ -1,0 +1,90 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/tutorial/arrival.gd" id="1"]
+
+[sub_resource type="Shader" id="Mist"]
+code = "shader_type canvas_item;
+uniform float density;
+void fragment() {
+	vec2 p = UV * 2.0 - 1.0;
+	float edge = smoothstep(0.48, 1.0, length(p * vec2(1.25, 0.88)));
+	float haze = sin(p.y * 13.0 + TIME) * sin(p.x * 9.0 - TIME * 0.6);
+	COLOR = vec4(0.02, 0.04, 0.10, density * edge * (0.93 + 0.07 * haze));
+}"
+
+[sub_resource type="ShaderMaterial" id="Shade"]
+shader = SubResource("Mist")
+
+[node name="Arrival" type="CanvasLayer"]
+layer = 12
+
+[node name="View" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Mist" type="ColorRect" parent="View"]
+material = SubResource("Shade")
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopBar" type="ColorRect" parent="View"]
+anchor_right = 1.0
+offset_bottom = 48.0
+mouse_filter = 2
+color = Color(0.024, 0.043, 0.106, 1)
+
+[node name="BottomBar" type="ColorRect" parent="View"]
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -110.0
+mouse_filter = 2
+color = Color(0.024, 0.043, 0.106, 1)
+
+[node name="Hint" type="Label" parent="View"]
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -110.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.855, 0.549, 1)
+theme_override_font_sizes/font_size = 38
+text = "Follow the trail north to the observatory."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Curtain" type="ColorRect" parent="View"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+modulate = Color(1, 1, 1, 0)
+color = Color(0.024, 0.043, 0.106, 1)
+metadata/_edit_lock_ = true
+
+[node name="Skip" type="Button" parent="View"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -178.0
+offset_top = -98.0
+offset_right = -30.0
+offset_bottom = -30.0
+theme_override_colors/font_color = Color(0.96, 0.84, 0.58, 1)
+theme_override_font_sizes/font_size = 27
+text = "Skip"
+flat = true
+
+[connection signal="pressed" from="View/Skip" to="View" method="_finish"]
