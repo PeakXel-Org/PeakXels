@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://tadwb0h3q1o4"]
+
+[ext_resource type="Texture2D" uid="uid://bsuh20bdloerp" path="res://assets/dialogue/static/static_main_01.png" id="1_rx3mi"]
+[ext_resource type="Texture2D" uid="uid://pm3kw1qvlpip" path="res://assets/dialogue/static/static_main_02.png" id="2_kyk7d"]
+[ext_resource type="Texture2D" uid="uid://wwwa0lfhvoqm" path="res://assets/dialogue/static/static_main_03.png" id="3_rml28"]
+[ext_resource type="Texture2D" uid="uid://bvj2eyyrphbg2" path="res://assets/dialogue/static/static_main_04.png" id="4_0ha1p"]
+[ext_resource type="Texture2D" uid="uid://bqtwesurygxw2" path="res://assets/dialogue/static/static_main_05.png" id="5_4jwd5"]
+[ext_resource type="Texture2D" uid="uid://cwdi80ou3omal" path="res://assets/dialogue/static/static_main_06.png" id="6_wbndc"]
+[ext_resource type="Texture2D" uid="uid://codrsdctlg7et" path="res://assets/dialogue/static/static_main_07.png" id="7_kjkdo"]
+[ext_resource type="Texture2D" uid="uid://c2nfw8uuaey44" path="res://assets/dialogue/static/static_main_08.png" id="8_elne6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rx3mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_kyk7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rml28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0ha1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4jwd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wbndc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kjkdo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_elne6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=734451947]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=851459127]
+sprite_frames = SubResource("SpriteFrames_u0ya7")
