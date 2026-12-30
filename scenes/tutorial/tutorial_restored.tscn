@@ -1,0 +1,13 @@
+[gd_scene format=4]
+
+[ext_resource type="PackedScene" path="res://scenes/tutorial/tutorial.tscn" id="base"]
+[ext_resource type="Texture2D" path="res://assets/art/observatory/exterior/starfall_observatory_restored.png" id="restored"]
+[ext_resource type="PackedScene" path="res://scenes/observatory/observatory_interior_restored.tscn" id="interior"]
+
+[node name="TutorialRestored" instance=ExtResource("base")]
+
+[node name="Observatory" parent="Environment" index="1"]
+texture = ExtResource("restored")
+
+[node name="ObservatoryDoor" parent="Environment" index="8"]
+destination = ExtResource("interior")

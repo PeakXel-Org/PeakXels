@@ -112,7 +112,7 @@ func _update_feedback(duration: int, demo: bool, aligned: bool) -> void:
 		feedback.text = success_text
 	elif aligned:
 		feedback.add_theme_color_override("font_color", Color("#80ecc0"))
-		feedback.text = "On target! Press Launch to unlock the door."
+		feedback.text = "On target! Tap Launch to unlock the door."
 	elif selection > answer:
 		feedback.add_theme_color_override("font_color", Color("#ffc18d"))
 		feedback.text = "%d m too far. Tap - to slow down." % ((selection - answer) * duration)
@@ -120,4 +120,4 @@ func _update_feedback(duration: int, demo: bool, aligned: bool) -> void:
 		feedback.add_theme_color_override("font_color", Color("#ffc18d"))
 		feedback.text = "%d m short. Tap + to go farther." % ((answer - selection) * duration)
 	else:
-		feedback.text = "Line up the spark with the gear, then press Launch."
+		feedback.text = "Line up the spark with the gear, then tap Launch."

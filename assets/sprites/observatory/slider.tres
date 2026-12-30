@@ -1,39 +1,39 @@
-[gd_resource type="Theme" format=3]
+[gd_resource type="Theme" format=3 uid="uid://ccfbrl4rij3x7"]
 
-[ext_resource type="Texture2D" path="res://assets/sprites/observatory/handle.svg" id="handle"]
-[ext_resource type="Texture2D" path="res://assets/sprites/observatory/track.svg" id="track"]
-
-[sub_resource type="StyleBoxTexture" id="base"]
-texture = ExtResource("track")
-texture_margin_left = 5.0
-texture_margin_right = 5.0
-content_margin_top = 5.0
-content_margin_bottom = 5.0
-modulate_color = Color(0.15, 0.21, 0.33, 1)
-
-[sub_resource type="StyleBoxTexture" id="fill"]
-texture = ExtResource("track")
-texture_margin_left = 5.0
-texture_margin_right = 5.0
-content_margin_top = 5.0
-content_margin_bottom = 5.0
-modulate_color = Color(0.38, 0.74, 0.8, 1)
-
-[sub_resource type="StyleBoxTexture" id="active"]
-texture = ExtResource("track")
-texture_margin_left = 5.0
-texture_margin_right = 5.0
-content_margin_top = 5.0
-content_margin_bottom = 5.0
-modulate_color = Color(0.52, 0.9, 0.96, 1)
+[ext_resource type="Texture2D" uid="uid://b6fdfkx456mi5" path="res://assets/sprites/observatory/handle.svg" id="handle"]
+[ext_resource type="Texture2D" uid="uid://802w2g680oht" path="res://assets/sprites/observatory/track.svg" id="track"]
 
 [sub_resource type="StyleBoxEmpty" id="empty"]
 
+[sub_resource type="StyleBoxTexture" id="fill"]
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+texture = ExtResource("track")
+texture_margin_left = 5.0
+texture_margin_right = 5.0
+modulate_color = Color(0.38, 0.74, 0.8, 1)
+
+[sub_resource type="StyleBoxTexture" id="active"]
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+texture = ExtResource("track")
+texture_margin_left = 5.0
+texture_margin_right = 5.0
+modulate_color = Color(0.52, 0.9, 0.96, 1)
+
+[sub_resource type="StyleBoxTexture" id="base"]
+content_margin_top = 5.0
+content_margin_bottom = 5.0
+texture = ExtResource("track")
+texture_margin_left = 5.0
+texture_margin_right = 5.0
+modulate_color = Color(0.15, 0.21, 0.33, 1)
+
 [resource]
 HSlider/icons/grabber = ExtResource("handle")
-HSlider/icons/grabber_highlight = ExtResource("handle")
 HSlider/icons/grabber_disabled = ExtResource("handle")
-HSlider/styles/slider = SubResource("base")
+HSlider/icons/grabber_highlight = ExtResource("handle")
+HSlider/styles/focus = SubResource("empty")
 HSlider/styles/grabber_area = SubResource("fill")
 HSlider/styles/grabber_area_highlight = SubResource("active")
-HSlider/styles/focus = SubResource("empty")
+HSlider/styles/slider = SubResource("base")

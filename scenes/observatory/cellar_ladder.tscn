@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/observatory/ladder.gd" id="ladder"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/cellar_ladder.png" id="sheet"]
+
+[sub_resource type="RectangleShape2D" id="reach"]
+size = Vector2(42, 46)
+
+[sub_resource type="RectangleShape2D" id="stone"]
+size = Vector2(30, 24)
+
+[sub_resource type="StyleBoxFlat" id="plate"]
+bg_color = Color(0.025, 0.06, 0.13, 0.96)
+border_color = Color(0.84, 0.62, 0.28, 1)
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[node name="CellarLadder" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("ladder")
+
+[node name="LadderSprite" type="Sprite2D" parent="."]
+texture_filter = 2
+texture = ExtResource("sheet")
+position = Vector2(0, -42)
+region_enabled = true
+region_rect = Rect2(268, 0, 348, 887)
+scale = Vector2(0.1, 0.1)
+
+[node name="Reach" type="CollisionShape2D" parent="."]
+position = Vector2(0, 12)
+shape = SubResource("reach")
+
+[node name="Stone" type="StaticBody2D" parent="."]
+
+[node name="Barrier" type="CollisionShape2D" parent="Stone"]
+position = Vector2(0, -14)
+shape = SubResource("stone")
+
+[node name="Landing" type="Marker2D" parent="."]
+position = Vector2(0, 42)
+
+[node name="Rung" type="Marker2D" parent="."]
+position = Vector2(0, -45)
+
+[node name="Hint" type="Button" parent="."]
+visible = false
+z_index = 6
+offset_left = 24.0
+offset_top = -50.0
+offset_right = 264.0
+offset_bottom = 4.0
+scale = Vector2(0.333333, 0.333333)
+texture_filter = 2
+focus_mode = 0
+theme_override_styles/normal = SubResource("plate")
+theme_override_styles/hover = SubResource("plate")
+theme_override_styles/pressed = SubResource("plate")
+theme_override_colors/font_color = Color(1,0.87,0.59,1)
+theme_override_font_sizes/font_size = 27
+text = "Climb up"

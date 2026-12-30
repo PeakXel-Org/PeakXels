@@ -68,7 +68,9 @@ func interact_with(target: Area2D) -> void:
 	interacting = true
 	held_target = null
 	availability_changed.emit(false)
-	await get_parent().place_tablet(target.get_facing_position())
+	# Only devices need the tablet animation. Ladders handle their own travel.
+	if target.has_method("get_facing_position"):
+		await get_parent().place_tablet(target.get_facing_position())
 	if is_instance_valid(target) and target in targets and not target.is_queued_for_deletion():
 		target.emit_signal("interacted")
 	interacting = false
