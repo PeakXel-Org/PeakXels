@@ -220,10 +220,10 @@ func _question_for(_demo: bool) -> String:
 func _update_content(demo: bool) -> void:
 	$Tablet/Prompt.text = example if demo else ""
 	if demo:
-		feedback.text = "Tap Skip to return to the challenge."
+		feedback.text = ""
 	elif mode == Mode.SUCCESS:
 		feedback.text = success_text
 	elif missed:
 		feedback.text = "Try another value."
 	else:
-		feedback.text = "Choose a value and tap %s." % submit_text
+		feedback.text = ""

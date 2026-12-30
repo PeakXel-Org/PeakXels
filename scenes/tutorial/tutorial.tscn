@@ -638,27 +638,6 @@ destination = ExtResource("Interior")
 [node name="Approach" type="CollisionShape2D" parent="Environment/ObservatoryDoor" unique_id=1446367984]
 shape = SubResource("DoorReach")
 
-[node name="Hint" type="CanvasLayer" parent="Environment/ObservatoryDoor" unique_id=219768041]
-visible = false
-
-[node name="Instruction" type="Label" parent="Environment/ObservatoryDoor/Hint" unique_id=988442747]
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -420.0
-offset_top = -103.0
-offset_right = 420.0
-offset_bottom = -36.0
-theme_override_colors/font_color = Color(1, 0.85, 0.54, 1)
-theme_override_colors/font_outline_color = Color(0.02, 0.04, 0.1, 1)
-theme_override_constants/outline_size = 10
-theme_override_font_sizes/font_size = 31
-text = "Tap the door or the hand icon."
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="DoorButton" type="TextureButton" parent="Environment/ObservatoryDoor"]
 visible = false
 offset_left = -34.0

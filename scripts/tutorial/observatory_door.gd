@@ -7,7 +7,6 @@ const TABLET_LOCK := preload("res://scenes/tutorial/tablet_lock.tscn")
 @export var destination: PackedScene
 
 @onready var threshold := $Threshold
-@onready var hint: CanvasLayer = $Hint
 
 var challenge: CanvasLayer
 var actor: CharacterBody2D
@@ -40,7 +39,6 @@ func _on_body_entered(body: Node2D) -> void:
 		var controller := body.get_node_or_null("InteractionController")
 		if controller:
 			actor = body
-			hint.visible = not opening
 			$DoorButton.visible = not opening
 			controller.add_target(self)
 
@@ -49,7 +47,6 @@ func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		var controller := body.get_node_or_null("InteractionController")
 		if controller:
-			hint.hide()
 			$DoorButton.hide()
 			controller.remove_target(self)
 
@@ -61,7 +58,6 @@ func _inspect_lock() -> void:
 	previous_disable_mode = actor.disable_mode
 	actor.disable_mode = CollisionObject2D.DISABLE_MODE_KEEP_ACTIVE
 	actor.process_mode = Node.PROCESS_MODE_DISABLED
-	hint.hide()
 	$DoorButton.hide()
 	actor.get_node("UI/TouchControls").hide()
 	if threshold.is_door_open:
@@ -71,8 +67,7 @@ func _inspect_lock() -> void:
 
 
 func _resume() -> void:
-	hint.visible = overlaps_body(actor)
-	$DoorButton.visible = hint.visible
+	$DoorButton.visible = overlaps_body(actor)
 	actor.process_mode = Node.PROCESS_MODE_INHERIT
 	actor.disable_mode = previous_disable_mode
 	actor.get_node("UI/TouchControls").show()
