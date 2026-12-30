@@ -1,0 +1,361 @@
+[gd_scene format=3 uid="uid://5u6f36s8wk3s"]
+
+[ext_resource type="Script" path="res://scripts/player/pause/controls/quit_confirmation.gd" id="quit_confirmation"]
+[ext_resource type="Script" path="res://scripts/player/pause/controls/volume.gd" id="volume"]
+[ext_resource type="Script" path="res://scripts/player/pause/controls/preview.gd" id="preview"]
+[ext_resource type="Texture2D" path="res://assets/system/menus/pause/astral/gear.svg" id="gear"]
+[ext_resource type="AudioStream" uid="uid://bs353h2fngfms" path="res://assets/audio/sfx/pause_menu/chime.wav" id="chime"]
+[ext_resource type="Texture2D" uid="uid://bhmb1v3l3ow61" path="res://assets/system/menus/pause/astral/frame.svg" id="frame"]
+[ext_resource type="Texture2D" uid="uid://7jk11a7wehby" path="res://assets/system/menus/pause/astral/gem.svg" id="gem"]
+[ext_resource type="Texture2D" uid="uid://dudmc7bpvsamf" path="res://assets/system/menus/pause/astral/spark.svg" id="spark"]
+
+[sub_resource type="SystemFont" id="serif"]
+font_names = PackedStringArray("Georgia", "Noto Serif", "serif")
+font_weight = 700
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxFlat" id="quiet"]
+bg_color = Color(0.075, 0.115, 0.206, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.31, 0.36, 0.48, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="over"]
+bg_color = Color(0.15, 0.3, 0.39, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.99, 0.84, 0.52, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="fill"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.4, 0.75, 0.81, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="track"]
+content_margin_top = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.15, 0.2, 0.32, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="Theme" id="theme"]
+default_font_size = 23
+Button/colors/font_color = Color(0.86, 0.88, 0.95, 1)
+Button/colors/font_disabled_color = Color(0.57, 0.62, 0.73, 1)
+Button/colors/font_focus_color = Color(1, 0.91, 0.69, 1)
+Button/colors/font_hover_color = Color(0.86, 0.88, 0.95, 1)
+Button/font_sizes/font_size = 27
+Button/fonts/font = SubResource("serif")
+Button/styles/disabled = SubResource("quiet")
+Button/styles/focus = SubResource("over")
+Button/styles/hover = SubResource("quiet")
+Button/styles/normal = SubResource("quiet")
+Button/styles/pressed = SubResource("over")
+Button/styles/hover_pressed = SubResource("over")
+Button/colors/font_pressed_color = Color(1, 0.91, 0.69, 1)
+Button/colors/font_hover_pressed_color = Color(1, 0.91, 0.69, 1)
+HSlider/icons/grabber = ExtResource("gem")
+HSlider/icons/grabber_highlight = ExtResource("gem")
+HSlider/styles/grabber_area = SubResource("fill")
+HSlider/styles/grabber_area_highlight = SubResource("fill")
+HSlider/styles/slider = SubResource("track")
+
+[node name="SettingsPanel" type="ColorRect" unique_id=1708352600]
+process_mode = 2
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("theme")
+color = Color(0.01, 0.02, 0.075, 0.76)
+
+[node name="ReactionSound" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"
+
+[node name="Chime" type="AudioStreamPlayer" parent="." unique_id=1972813795]
+bus = &"SFX"
+stream = ExtResource("chime")
+
+[node name="PanelContainer" type="TextureRect" parent="." unique_id=709275983]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 88.0
+offset_right = 1392.0
+offset_bottom = 712.0
+texture = ExtResource("frame")
+
+[node name="Gears" type="Node2D" parent="PanelContainer"]
+texture_filter = 2
+
+[node name="TopLarge" type="Sprite2D" parent="PanelContainer/Gears"]
+position = Vector2(30, 30)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("gear")
+
+[node name="TopSmall" type="Sprite2D" parent="PanelContainer/Gears"]
+position = Vector2(57, 24)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("gear")
+rotation = 0.226893
+
+[node name="BottomLarge" type="Sprite2D" parent="PanelContainer/Gears"]
+position = Vector2(954, 594)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("gear")
+
+[node name="BottomSmall" type="Sprite2D" parent="PanelContainer/Gears"]
+position = Vector2(927, 600)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("gear")
+rotation = 0.226893
+
+
+[node name="IdlePreview" type="AnimatedSprite2D" parent="PanelContainer" unique_id=1368738430]
+script = ExtResource("preview")
+texture_filter = 1
+position = Vector2(215, 207)
+scale = Vector2(2.2, 2.2)
+
+[node name="GoalTitle" type="Label" parent="PanelContainer" unique_id=1903382043]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 391.0
+offset_right = 410.0
+offset_bottom = 437.0
+theme_override_colors/font_color = Color(0.99, 0.86, 0.62, 1)
+theme_override_fonts/font = SubResource("serif")
+theme_override_font_sizes/font_size = 29
+text = "Goal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Goal" type="Label" parent="PanelContainer" unique_id=592528936]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 447.0
+offset_right = 398.0
+offset_bottom = 556.0
+theme_override_colors/font_color = Color(0.86, 0.9, 0.98, 1)
+theme_override_font_sizes/font_size = 24
+text = "Restore the observatory
+and light up the town again."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Star0" type="TextureRect" parent="PanelContainer" unique_id=1002643255]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 100.0
+offset_right = 100.0
+offset_bottom = 126.0
+mouse_filter = 2
+texture = ExtResource("spark")
+
+[node name="Star1" type="TextureRect" parent="PanelContainer" unique_id=1097632222]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 78.0
+offset_right = 352.0
+offset_bottom = 104.0
+mouse_filter = 2
+texture = ExtResource("spark")
+
+[node name="Star2" type="TextureRect" parent="PanelContainer" unique_id=246303116]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 212.0
+offset_right = 78.0
+offset_bottom = 238.0
+mouse_filter = 2
+texture = ExtResource("spark")
+
+[node name="Star3" type="TextureRect" parent="PanelContainer" unique_id=1698102563]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 257.0
+offset_right = 378.0
+offset_bottom = 283.0
+mouse_filter = 2
+texture = ExtResource("spark")
+
+[node name="Star4" type="TextureRect" parent="PanelContainer" unique_id=884532195]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 330.0
+offset_right = 119.0
+offset_bottom = 356.0
+mouse_filter = 2
+texture = ExtResource("spark")
+
+[node name="TapPlayer" type="Button" parent="PanelContainer" unique_id=444392734]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 128.0
+offset_top = 69.0
+offset_right = 302.0
+offset_bottom = 335.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Title" type="Label" parent="PanelContainer" unique_id=314915085]
+layout_mode = 0
+offset_left = 430.0
+offset_top = 68.0
+offset_right = 964.0
+offset_bottom = 150.0
+theme_override_colors/font_color = Color(0.99, 0.86, 0.62, 1)
+theme_override_fonts/font = SubResource("serif")
+theme_override_font_sizes/font_size = 56
+text = "Paused"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Actions" type="Control" parent="PanelContainer" unique_id=1913965651]
+script = ExtResource("volume")
+anchors_preset = 0
+offset_left = 480.0
+offset_top = 172.0
+offset_right = 914.0
+offset_bottom = 574.0
+
+[node name="Resume" type="Button" parent="PanelContainer/Actions" unique_id=1863563911]
+layout_mode = 0
+offset_right = 434.0
+offset_bottom = 56.0
+text = "Resume"
+
+[node name="ReturnToLastCheckpoint" type="Button" parent="PanelContainer/Actions" unique_id=167672945]
+layout_mode = 0
+offset_top = 66.0
+offset_right = 434.0
+offset_bottom = 122.0
+focus_mode = 0
+disabled = true
+text = "Return to Last Checkpoint"
+
+[node name="ReturnToMainMenu" type="Button" parent="PanelContainer/Actions" unique_id=1007317766]
+layout_mode = 0
+offset_top = 132.0
+offset_right = 434.0
+offset_bottom = 188.0
+focus_mode = 0
+disabled = true
+text = "Return to Main Menu"
+
+[node name="Quit" type="Button" parent="PanelContainer/Actions" unique_id=1066101308]
+layout_mode = 0
+offset_top = 198.0
+offset_right = 434.0
+offset_bottom = 254.0
+text = "Quit Game"
+
+[node name="MusicLabel" type="Label" parent="PanelContainer/Actions" unique_id=416027830]
+layout_mode = 0
+offset_top = 268.0
+offset_right = 88.0
+offset_bottom = 320.0
+theme_override_font_sizes/font_size = 23
+text = "Music"
+vertical_alignment = 1
+
+[node name="Music" type="HSlider" parent="PanelContainer/Actions" unique_id=507705121]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 268.0
+offset_right = 354.0
+offset_bottom = 320.0
+value = 100.0
+
+[node name="MusicValue" type="Label" parent="PanelContainer/Actions" unique_id=1308082246]
+layout_mode = 0
+offset_left = 354.0
+offset_top = 268.0
+offset_right = 434.0
+offset_bottom = 320.0
+theme_override_colors/font_color = Color(0.59, 0.86, 0.91, 1)
+theme_override_font_sizes/font_size = 21
+text = "100%"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="SFXLabel" type="Label" parent="PanelContainer/Actions" unique_id=1262476547]
+layout_mode = 0
+offset_top = 334.0
+offset_right = 88.0
+offset_bottom = 386.0
+theme_override_font_sizes/font_size = 23
+text = "SFX"
+vertical_alignment = 1
+
+[node name="SFX" type="HSlider" parent="PanelContainer/Actions" unique_id=1129533737]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 334.0
+offset_right = 354.0
+offset_bottom = 386.0
+value = 100.0
+
+[node name="SFXValue" type="Label" parent="PanelContainer/Actions" unique_id=2120670373]
+layout_mode = 0
+offset_left = 354.0
+offset_top = 334.0
+offset_right = 434.0
+offset_bottom = 386.0
+theme_override_colors/font_color = Color(0.59, 0.86, 0.91, 1)
+theme_override_font_sizes/font_size = 21
+text = "100%"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Confirm" type="Control" parent="PanelContainer" unique_id=274807867]
+script = ExtResource("quit_confirmation")
+visible = false
+anchors_preset = 0
+offset_left = 480.0
+offset_top = 176.0
+offset_right = 914.0
+offset_bottom = 556.0
+
+[node name="Prompt" type="Label" parent="PanelContainer/Confirm" unique_id=1773612814]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 434.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 24
+text = "Unsaved progress will be lost."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cancel" type="Button" parent="PanelContainer/Confirm" unique_id=989597182]
+layout_mode = 0
+offset_top = 128.0
+offset_right = 434.0
+offset_bottom = 194.0
+text = "Cancel"
+
+[node name="Accept" type="Button" parent="PanelContainer/Confirm" unique_id=921276520]
+layout_mode = 0
+offset_top = 212.0
+offset_right = 434.0
+offset_bottom = 278.0
+text = "Quit Game"

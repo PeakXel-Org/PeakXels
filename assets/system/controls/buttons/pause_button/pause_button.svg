@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112">
+<defs>
+  <linearGradient id="gold" x2="0" y2="1">
+    <stop stop-color="#fff1a4"/><stop offset=".22" stop-color="#f6ae31"/><stop offset=".6" stop-color="#b66a1c"/><stop offset="1" stop-color="#ffcb4e"/>
+  </linearGradient>
+</defs>
+<circle cx="56" cy="56" r="48" fill="#1b2038" stroke="#100d17" stroke-width="12"/>
+<circle cx="56" cy="56" r="48" fill="none" stroke="url(#gold)" stroke-width="7"/>
+<circle cx="56" cy="56" r="40" fill="none" stroke="#df9634" stroke-width="2"/>
+<g transform="rotate(0 56 56)"><path d="M56 1L66 11 56 21 46 11Z" fill="url(#gold)" stroke="#100d17" stroke-width="2"/><path d="M56 6L61 11 56 16 51 11Z" fill="#51b3f8" stroke="#142039" stroke-width="2"/></g>
+<g transform="rotate(90 56 56)"><path d="M56 1L66 11 56 21 46 11Z" fill="url(#gold)" stroke="#100d17" stroke-width="2"/><path d="M56 6L61 11 56 16 51 11Z" fill="#51b3f8" stroke="#142039" stroke-width="2"/></g>
+<g transform="rotate(180 56 56)"><path d="M56 1L66 11 56 21 46 11Z" fill="url(#gold)" stroke="#100d17" stroke-width="2"/><path d="M56 6L61 11 56 16 51 11Z" fill="#51b3f8" stroke="#142039" stroke-width="2"/></g>
+<g transform="rotate(270 56 56)"><path d="M56 1L66 11 56 21 46 11Z" fill="url(#gold)" stroke="#100d17" stroke-width="2"/><path d="M56 6L61 11 56 16 51 11Z" fill="#51b3f8" stroke="#142039" stroke-width="2"/></g>
+<path d="M39 36h12v41H39zM61 36h12v41H61z" fill="#eca731" stroke="#100d17" stroke-width="3"/>
+<path d="M41 73V38h7M63 73V38h7" fill="none" stroke="#ffe58e" stroke-width="2"/>
+</svg>

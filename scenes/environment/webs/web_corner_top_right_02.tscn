@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://depfubxnl8ie7"]
+
+[ext_resource type="Texture2D" uid="uid://becl16ops04uw" path="res://assets/sprites/environment/webs/web_corner_top_right_02.png" id="1_silk"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_web"]
+points = PackedVector2Array(-31, 2, -28, 1, -2, 1, -1, 2, -1, 31, -2, 31, -31, 3)
+
+[node name="Node2D" type="Node2D" unique_id=512241137]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=140353721]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1247387874]
+texture_filter = 1
+texture = ExtResource("1_silk")
+offset = Vector2(-16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=62492235]
+shape = SubResource("ConvexPolygonShape2D_web")
+disabled = true

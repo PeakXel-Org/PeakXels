@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/environment/webs/web_wall_top_01.png" id="1_silk"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_web"]
+points = PackedVector2Array(-39, 1, 39, 1, 39, 2, 34, 10, 1, 31, 0, 31, -33, 17, -34, 16, -39, 3)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+texture_filter = 1
+texture = ExtResource("1_silk")
+offset = Vector2(0, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("ConvexPolygonShape2D_web")
+disabled = true

@@ -1,4 +1,3 @@
-
 class_name MachineBase
 extends StaticBody2D
 
@@ -66,9 +65,10 @@ func _ready() -> void:
 
 	interaction_area.player_entered.connect(_on_player_entered)
 	interaction_area.player_exited.connect(_on_player_exited)
-
+ 
 	state_changed.connect(_on_state_change)
-
+ 
+	# Start with the broken animation (the machine starts LOCKED).
 	update_animation()
 
 
@@ -259,3 +259,4 @@ func get_inspection_info() -> Dictionary:
 		"sub_challenges_completed": completed,
 		"sub_challenges_required": required,
 	}
+ 

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dppydm6boh83c"]
+
+[ext_resource type="Texture2D" uid="uid://br2wvocomscsr" path="res://assets/sprites/environment/winch/restored/winch.png" id="1_sprite"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_base"]
+
+[node name="Node2D" type="Node2D" unique_id=1075547652]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1639524873]
+physics_material_override = SubResource("PhysicsMaterial_base")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=983774199]
+texture_filter = 1
+texture = ExtResource("1_sprite")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1494325319]
+polygon = PackedVector2Array(-47, -74, -49, -76, -50, -77, -51, -77, -51, -79, -52, -80, -54, -81, -62, -81, -64, -79, -65, -77, -66, -76, -67, -75, -68, -73, -69, -72, -70, -70, -70, -60, -69, -58, -67, -56, -66, -56, -66, -37, -68, -37, -68, -35, -70, -35, -71, -33, -72, -32, -72, -24, -70, -22, -69, -20, -67, -20, -67, 4, -68, 4, -69, 5, -69, 8, -71, 8, -72, 9, -73, 10, -74, 11, -74, 23, -73, 25, -72, 26, -70, 27, -69, 28, -68, 28, -68, 33, -66, 35, -53, 35, -52, 34, -51, 32, -50, 31, -49, 29, -49, 28, 19, 28, 19, 31, 20, 33, 22, 34, 23, 35, 35, 35, 37, 34, 38, 28, 39, 24, 42, 21, 43, 19, 43, 12, 42, 12, 42, 5, 42, -4, 56, -4, 56, -3, 71, -3, 73, -4, 74, -6, 74, -11, 73, -11, 73, -13, 71, -14, 70, -15, 61, -15, 50, -15, 50, -35, 51, -35, 52, -36, 52, -44, 51, -45, 50, -46, 44, -46, 44, -48, 43, -49, 42, -50, 39, -50, 37, -49, 37, -72, 35, -74, 34, -75, 33, -76, 32, -76, 32, -79, 30, -81, 20, -81, 17, -78, 17, -77, 5, -77, 3, -76, 2, -75, 1, -74, 1, -73, 0, -73, -1, -72, -5, -71, -5, -69, -47, -69)

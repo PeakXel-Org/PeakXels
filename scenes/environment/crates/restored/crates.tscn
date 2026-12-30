@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ckfqd4ucdqti5"]
+
+[ext_resource type="Texture2D" uid="uid://csljaojipvirr" path="res://assets/sprites/environment/crates/restored/crates.png" id="1_sprite"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_base"]
+
+[node name="Node2D" type="Node2D" unique_id=445414545]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1401708350]
+physics_material_override = SubResource("PhysicsMaterial_base")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1967410767]
+texture_filter = 1
+texture = ExtResource("1_sprite")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1398982432]
+polygon = PackedVector2Array(-38, -89, -38, -51, -61, -51, -62, -50, -64, -48, -65, -48, -65, -41, -66, -41, -66, -38, -66, -23, -66, 21, -65, 23, -63, 24, -3, 24, -3, 9, -2, 9, -2, 8, 2, 8, 2, 25, 4, 25, 4, 26, 11, 26, 11, 25, 56, 25, 56, 26, 57, 27, 63, 27, 64, 26, 65, 25, 66, 23, 66, 13, 65, 13, 65, 3, 66, 3, 66, -34, 65, -34, 65, -47, 62, -50, 60, -51, 46, -51, 45, -51, 45, -81, 44, -81, 44, -85, 43, -87, 42, -89, 41, -90, 40, -91, 38, -92, -4, -92, -4, -93, -6, -94, -8, -95, -10, -96, -17, -96, -19, -95, -21, -94, -22, -93, -22, -92, -35, -92)
