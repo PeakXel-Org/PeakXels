@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cutscenes/starlight.gd" id="motion"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glint.svg" id="star"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glow.tres" id="glow"]
+
+[node name="Starlight" type="Node2D"]
+script = ExtResource("motion")
+
+[node name="Lens" type="Sprite2D" parent="."]
+texture = ExtResource("star")
+position = Vector2(1106, 178)
+
+[node name="Windows" type="Node2D" parent="."]
+
+[node name="Window1" type="Sprite2D" parent="Windows"]
+position = Vector2(1400, 405)
+texture = ExtResource("glow")
+scale = Vector2(0.6, 0.77)
+modulate = Color(1, 0.79, 0.46, 0.46)
+
+[node name="Window2" type="Sprite2D" parent="Windows"]
+position = Vector2(1500, 355)
+texture = ExtResource("glow")
+scale = Vector2(0.6, 0.77)
+modulate = Color(1, 0.79, 0.46, 0.46)
+
+[node name="Window3" type="Sprite2D" parent="Windows"]
+position = Vector2(1207, 470)
+texture = ExtResource("glow")
+scale = Vector2(0.6, 0.77)
+modulate = Color(1, 0.79, 0.46, 0.46)
+
+[node name="Dust" type="Node2D" parent="."]

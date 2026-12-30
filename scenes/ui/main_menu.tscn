@@ -1,0 +1,267 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/loading_screen.tscn" id="Loader"]
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/system/menus/main/buttons/astral.png" id="Frame"]
+[ext_resource type="Theme" path="res://assets/sprites/observatory/slider.tres" id="SliderTheme"]
+[ext_resource type="AudioStream" path="res://assets/audio/intro.wav" id="Preview"]
+[ext_resource type="Texture2D" path="res://assets/intro/observatory.png" id="Panorama"]
+[ext_resource type="Texture2D" path="res://assets/intro/astrologika.png" id="Logo"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glint.svg" id="Glint"]
+[ext_resource type="Texture2D" path="res://assets/intro/props/glow.tres" id="Glow"]
+[ext_resource type="PackedScene" path="res://scenes/cutscenes/starlight.tscn" id="Light"]
+
+
+[sub_resource type="StyleBoxTexture" id="normal"]
+texture = ExtResource("Frame")
+region_rect = Rect2(0, 174, 2172, 360)
+modulate_color = Color(0.84, 0.78, 0.9, 1)
+
+[sub_resource type="StyleBoxTexture" id="hover"]
+texture = ExtResource("Frame")
+region_rect = Rect2(0, 174, 2172, 360)
+expand_margin_left = 14.0
+expand_margin_right = 14.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+modulate_color = Color(1.3, 1.25, 1.4, 1)
+
+[sub_resource type="StyleBoxTexture" id="pressed"]
+texture = ExtResource("Frame")
+region_rect = Rect2(0, 174, 2172, 360)
+modulate_color = Color(0.65, 0.83, 1.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="SettingsPanel"]
+bg_color = Color(0.055, 0.081, 0.16, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.76, 0.59, 0.32, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 32.0
+content_margin_right = 32.0
+content_margin_top = 18.0
+content_margin_bottom = 22.0
+
+
+
+[sub_resource type="SystemFont" id="Serif"]
+font_names = PackedStringArray("Georgia", "Noto Serif", "serif")
+font_weight = 700
+
+[sub_resource type="Theme" id="Menu"]
+default_font = SubResource("Serif")
+default_font_size = 34
+Button/colors/font_color = Color(1, 0.87, 0.64, 1)
+Button/colors/font_hover_color = Color(1, 0.96, 0.82, 1)
+Button/colors/font_focus_color = Color(1, 0.96, 0.82, 1)
+Button/colors/font_pressed_color = Color(0.6, 0.94, 1, 1)
+Button/styles/normal = SubResource("normal")
+Button/styles/hover = SubResource("hover")
+Button/styles/focus = SubResource("hover")
+Button/styles/pressed = SubResource("pressed")
+
+
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Menu")
+texture_filter = 2
+script = ExtResource("2")
+
+[node name="Landscape" type="Node2D" parent="."]
+
+[node name="Panorama" type="TextureRect" parent="Landscape"]
+offset_right = 1800.0
+offset_bottom = 800.0
+texture = ExtResource("Panorama")
+expand_mode = 1
+mouse_filter = 2
+
+[node name="Starlight" parent="Landscape" instance=ExtResource("Light")]
+menu_loop = true
+
+[node name="Panel" type="Control" parent="."]
+offset_right = 720.0
+offset_bottom = 720.0
+
+[node name="Shade" type="Sprite2D" parent="Panel"]
+texture = ExtResource("Glow")
+position = Vector2(360, 454)
+scale = Vector2(4.73, 4.88)
+modulate = Color(0.012, 0.016, 0.063, 0.85)
+
+[node name="Logo" type="TextureRect" parent="Panel"]
+offset_left = -18.0
+offset_right = 738.0
+offset_bottom = 302.4
+texture = ExtResource("Logo")
+expand_mode = 1
+mouse_filter = 2
+
+[node name="Star" type="Sprite2D" parent="Panel/Logo"]
+position = Vector2(378, 242)
+texture = ExtResource("Glint")
+
+[node name="Error" type="Label" parent="Panel"]
+offset_left = 0.0
+offset_top = 712.0
+offset_right = 720.0
+offset_bottom = 760.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.55, 1)
+theme_override_font_sizes/font_size = 27
+text = "Could not start the game."
+horizontal_alignment = 1
+vertical_alignment = 1
+visible = false
+
+[node name="Choices" type="VBoxContainer" parent="Panel"]
+offset_left = 115.0
+offset_top = 332.0
+offset_right = 605.0
+theme_override_constants/separation = 14
+
+[node name="NewGame" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "New Game"
+
+[node name="Settings" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Settings"
+
+[node name="Credits" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Credits"
+
+[node name="Quit" type="Button" parent="Panel/Choices"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+text = "Quit"
+
+[node name="Team" type="VBoxContainer" parent="Panel"]
+visible = false
+offset_top = 326.0
+offset_right = 720.0
+theme_override_constants/separation = 20
+
+[node name="Names" type="Label" parent="Panel/Team"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.73, 1)
+theme_override_constants/outline_size = 8
+theme_override_constants/line_spacing = 10
+text = "PeakXels\nJoshua Ulimer Demerin\nPaul Andrei Ardiente\nPaul Ian Capanas\nJustine Marie Altar"
+horizontal_alignment = 1
+
+[node name="Back" type="Button" parent="Panel/Team"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Back"
+
+[node name="Loading" parent="." instance=ExtResource("Loader")]
+visible = false
+
+[node name="Fade" type="ColorRect" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+visible = false
+mouse_filter = 2
+color = Color(0.012, 0.016, 0.063, 1)
+
+[node name="Preview" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("Preview")
+bus = &"SFX"
+
+[node name="Settings" type="PanelContainer" parent="Panel"]
+visible = false
+offset_left = 42.0
+offset_top = 321.0
+offset_right = 678.0
+theme_override_styles/panel = SubResource("SettingsPanel")
+
+[node name="Rows" type="VBoxContainer" parent="Panel/Settings"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Heading" type="Label" parent="Panel/Settings/Rows"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.58, 1)
+theme_override_font_sizes/font_size = 41
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="Music" type="HBoxContainer" parent="Panel/Settings/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Label" type="Label" parent="Panel/Settings/Rows/Music"]
+custom_minimum_size = Vector2(108, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Music"
+
+[node name="Slider" type="HSlider" parent="Panel/Settings/Rows/Music"]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("SliderTheme")
+
+[node name="Percent" type="Label" parent="Panel/Settings/Rows/Music"]
+custom_minimum_size = Vector2(92, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.86, 0.94, 1)
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 2
+
+[node name="SFX" type="HBoxContainer" parent="Panel/Settings/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Label" type="Label" parent="Panel/Settings/Rows/SFX"]
+custom_minimum_size = Vector2(108, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "SFX"
+
+[node name="Slider" type="HSlider" parent="Panel/Settings/Rows/SFX"]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("SliderTheme")
+
+[node name="Percent" type="Label" parent="Panel/Settings/Rows/SFX"]
+custom_minimum_size = Vector2(92, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5, 0.86, 0.94, 1)
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 2
+
+[node name="Back" type="Button" parent="Panel/Settings/Rows"]
+custom_minimum_size = Vector2(490, 82)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Back"
+
+[connection signal="pressed" from="Panel/Settings/Rows/Back" to="." method="_back"]
+[connection signal="pressed" from="Panel/Choices/NewGame" to="." method="_start"]
+[connection signal="pressed" from="Panel/Choices/Settings" to="." method="_settings"]
+[connection signal="pressed" from="Panel/Choices/Credits" to="." method="_credits"]
+[connection signal="pressed" from="Panel/Choices/Quit" to="." method="_quit"]
+[connection signal="pressed" from="Panel/Team/Back" to="." method="_back"]

@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/observatory/ladder.gd" id="ladder"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/cellar_ladder.png" id="sheet"]
+
+[sub_resource type="RectangleShape2D" id="reach"]
+size = Vector2(42, 46)
+
+[sub_resource type="RectangleShape2D" id="stone"]
+size = Vector2(30, 24)
+
+[node name="CellarLadder" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("ladder")
+
+[node name="LadderSprite" type="Sprite2D" parent="."]
+texture_filter = 2
+texture = ExtResource("sheet")
+position = Vector2(0, -42)
+region_enabled = true
+region_rect = Rect2(268, 0, 348, 887)
+scale = Vector2(0.1, 0.1)
+
+[node name="Reach" type="CollisionShape2D" parent="."]
+position = Vector2(0, 12)
+shape = SubResource("reach")
+
+[node name="Stone" type="StaticBody2D" parent="."]
+
+[node name="Barrier" type="CollisionShape2D" parent="Stone"]
+position = Vector2(0, -14)
+shape = SubResource("stone")
+
+[node name="Landing" type="Marker2D" parent="."]
+position = Vector2(0, 42)
+
+[node name="Rung" type="Marker2D" parent="."]
+position = Vector2(0, -45)
+
+[node name="LadderButton" type="TextureButton" parent="."]
+visible = false
+offset_left = -18.0
+offset_top = -86.0
+offset_right = 18.0
+offset_bottom = 2.0
+focus_mode = 0

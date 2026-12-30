@@ -1,0 +1,110 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/interior/InteriorTilesetsv2.png" id="stone"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/observatory/interior/celestial_inlays.png" id="stars"]
+
+[node name="HallDetails" type="Node2D"]
+
+[node name="Inlay1" type="Sprite2D" parent="."]
+position = Vector2(272, 240)
+texture = ExtResource("stars")
+hframes = 2
+frame = 0
+scale = Vector2(0.092, 0.092)
+modulate = Color(0.78,0.79,0.86,1)
+
+[node name="Inlay2" type="Sprite2D" parent="."]
+position = Vector2(1248, 240)
+texture = ExtResource("stars")
+hframes = 2
+frame = 1
+scale = Vector2(0.092, 0.092)
+modulate = Color(0.78,0.79,0.86,1)
+
+[node name="Inlay3" type="Sprite2D" parent="."]
+position = Vector2(256, 696)
+texture = ExtResource("stars")
+hframes = 2
+frame = 0
+scale = Vector2(0.092, 0.092)
+modulate = Color(0.78,0.79,0.86,1)
+
+[node name="Inlay4" type="Sprite2D" parent="."]
+position = Vector2(1264, 696)
+texture = ExtResource("stars")
+hframes = 2
+frame = 1
+scale = Vector2(0.092, 0.092)
+modulate = Color(0.78,0.79,0.86,1)
+
+[node name="Column1" type="Sprite2D" parent="."]
+position = Vector2(128, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column2" type="Sprite2D" parent="."]
+position = Vector2(416, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column3" type="Sprite2D" parent="."]
+position = Vector2(656, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column4" type="Sprite2D" parent="."]
+position = Vector2(880, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column5" type="Sprite2D" parent="."]
+position = Vector2(1104, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column6" type="Sprite2D" parent="."]
+position = Vector2(1392, 40)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column7" type="Sprite2D" parent="."]
+position = Vector2(96, 504)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column8" type="Sprite2D" parent="."]
+position = Vector2(416, 504)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column9" type="Sprite2D" parent="."]
+position = Vector2(640, 520)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column10" type="Sprite2D" parent="."]
+position = Vector2(896, 520)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column11" type="Sprite2D" parent="."]
+position = Vector2(1136, 488)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)
+
+[node name="Column12" type="Sprite2D" parent="."]
+position = Vector2(1392, 488)
+texture = ExtResource("stone")
+region_enabled = true
+region_rect = Rect2(64, 96, 16, 48)

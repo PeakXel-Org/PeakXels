@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://qop87ym8xjre"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/challenge_tablet.tscn" id="base"]
+[ext_resource type="Script" uid="uid://dhbsw51b6mmtb" path="res://scripts/tutorial/tablet_lock.gd" id="lock"]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/grid.svg" id="grid"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/gear.svg" id="gear"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/dot.svg" id="dot"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/dash.svg" id="dash"]
+[ext_resource type="Texture2D" path="res://assets/sprites/observatory/ring.svg" id="ring"]
+
+[node name="TabletLock" unique_id=642206480 instance=ExtResource("base")]
+script = ExtResource("lock")
+challenge_title = "Observatory door"
+question = "To open the door, hit the gear with a spark.\nWhat horizontal launch speed do you need?"
+value_label = "Launch speed"
+unit = "m/s"
+submit_text = "Launch"
+retry_text = "Launch"
+success_text = "Lock released. The observatory door is opening."
+
+
+[node name="Grid" type="Sprite2D" parent="Tablet/Diagram"]
+position = Vector2(242, 337)
+centered = false
+texture = ExtResource("grid")
+scale = Vector2(1, 0.77)
+
+[node name="RangeGuide" type="TextureRect" parent="Tablet/Diagram"]
+offset_left = 284.0
+offset_top = 366.0
+offset_right = 536.0
+offset_bottom = 368.0
+mouse_filter = 2
+stretch_mode = 1
+texture = ExtResource("dash")
+modulate = Color(0.39, 0.49, 0.6, 1)
+
+[node name="DropGuide" type="TextureRect" parent="Tablet/Diagram"]
+offset_left = 284.0
+offset_top = 366.0
+offset_right = 536.0
+offset_bottom = 368.0
+mouse_filter = 2
+stretch_mode = 1
+texture = ExtResource("dash")
+modulate = Color(0.39, 0.49, 0.6, 1)
+
+[node name="Launcher" type="Sprite2D" parent="Tablet/Diagram"]
+texture = ExtResource("gear")
+position = Vector2(284, 366)
+scale = Vector2(0.82, 0.82)
+modulate = Color(1, 0.85, 0.55, 1)
+
+[node name="Target" type="Sprite2D" parent="Tablet/Diagram"]
+texture = ExtResource("gear")
+position = Vector2(536, 487)
+scale = Vector2(0.95, 0.95)
+modulate = Color(1, 0.85, 0.55, 1)
+
+[node name="Halo" type="Sprite2D" parent="Tablet/Diagram"]
+texture = ExtResource("ring")
+position = Vector2(536, 487)
+scale = Vector2(0.18, 0.18)
+
+
+[node name="Spark" type="Sprite2D" parent="Tablet/Diagram"]
+texture = ExtResource("dot")
+position = Vector2(536, 487)
+scale = Vector2(1, 1)
+
+[node name="Trail" type="Node2D" parent="Tablet/Diagram"]
+
+[node name="Height" type="Label" parent="Tablet/Diagram"]
+offset_left = 246.0
+offset_top = 401.0
+offset_right = 350.0
+offset_bottom = 448.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.88, 0.93, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = ""
+horizontal_alignment = 0
+vertical_alignment = 1
+
+
+[node name="Equation" type="Label" parent="Tablet/Diagram"]
+offset_left = 242.0
+offset_top = 517.0
+offset_right = 790.0
+offset_bottom = 562.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.55, 1)
+theme_override_font_sizes/font_size = 24
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+
+[node name="Example" type="Label" parent="Tablet/Diagram"]
+offset_left = 822.0
+offset_top = 294.0
+offset_right = 1160.0
+offset_bottom = 529.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.88, 0.93, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+
+[node name="Measurements" type="Label" parent="Tablet/Diagram"]
+offset_left = 432.0
+offset_top = 239.0
+offset_right = 784.0
+offset_bottom = 265.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.53, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 2
+vertical_alignment = 1
+text = "Range    12 m          Fall time    2 s"
