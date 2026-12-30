@@ -1,0 +1,17 @@
+[gd_resource type="TileSet" format=3 uid="uid://cja3cc84v607k"]
+
+[ext_resource type="Texture2D" uid="uid://dpm4b018l4eus" path="res://assets/tilesets/observatory/interior/altars.png" id="sheet"]
+
+[sub_resource type="TileSetAtlasSource" id="pedestals"]
+resource_name = "Cellar altars"
+texture = ExtResource("sheet")
+texture_region_size = Vector2i(96, 96)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-19, -8, 19, -8, 22, 26, 18, 33, -18, 33, -22, 26)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(-4, 0)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -10, 32, -10, 35, 26, 29, 34, -29, 34, -35, 26)
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("pedestals")
