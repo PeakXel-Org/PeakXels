@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://orssau8nd3ay"]
+
+[ext_resource type="PackedScene" uid="uid://bsutewb75ckbw" path="res://scenes/system/context_clue/context_clue_base.tscn" id="1_cmg0n"]
+
+[node name="ContextClueBase" unique_id=1662042038 instance=ExtResource("1_cmg0n")]
