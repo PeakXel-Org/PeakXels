@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://bsutewb75ckbw"]
 
+[ext_resource type="Script" uid="uid://c5godl141s3e8" path="res://scripts/system/context_clue/context_clue.gd" id="1_b2fbf"]
+
 [node name="ContextClueBase" type="Node2D" unique_id=1662042038]
+script = ExtResource("1_b2fbf")
