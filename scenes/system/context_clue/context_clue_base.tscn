@@ -11,6 +11,8 @@ script = ExtResource("1_b2fbf")
 [node name="ClueSprite" type="Sprite2D" parent="." unique_id=1725705394]
 
 [node name="InteractionArea" type="Area2D" parent="." unique_id=666516252]
+collision_layer = 4
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1670331805]
 shape = SubResource("RectangleShape2D_htemk")
