@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bsutewb75ckbw"]
+
+[ext_resource type="Script" uid="uid://c5godl141s3e8" path="res://scripts/system/context_clue/context_clue.gd" id="1_b2fbf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_htemk"]
+size = Vector2(32, 32)
+
+[node name="ContextClueBase" type="Node2D" unique_id=1662042038]
+script = ExtResource("1_b2fbf")
+
+[node name="ClueSprite" type="Sprite2D" parent="." unique_id=1725705394]
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=666516252]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1670331805]
+shape = SubResource("RectangleShape2D_htemk")

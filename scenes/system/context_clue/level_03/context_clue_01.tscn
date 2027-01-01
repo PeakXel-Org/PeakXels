@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://533k0ex3cpgl"]
+
+[ext_resource type="PackedScene" uid="uid://bsutewb75ckbw" path="res://scenes/system/context_clue/context_clue_base.tscn" id="1_6c1tp"]
+
+[node name="ContextClueBase" unique_id=1662042038 instance=ExtResource("1_6c1tp")]
+clue_id = &"level_03_clue_01"
+clue_name = "Level 03 Context Clue 01"
+level_id = &"level_03"
